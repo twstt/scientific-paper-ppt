@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="234" viewBox="0 0 414 234">
+  <g id="header-rule"><rect x="13" y="25" width="387" height="2" fill="#103C96"/></g>
+  <g id="evidence-frames"><rect x="13" y="68" width="209" height="153" fill="none" stroke="#C6D9E8"/><rect x="228" y="68" width="172" height="153" fill="none" stroke="#C6D9E8"/></g>
+  <g id="blue-labels"><rect x="234" y="164" width="46" height="15" fill="#103C96"/><rect x="234" y="184" width="46" height="15" fill="#103C96"/></g>
+</svg>

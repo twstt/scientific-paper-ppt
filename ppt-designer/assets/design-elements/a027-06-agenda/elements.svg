@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="agenda-blue-field"><rect x="0" y="0" width="88" height="148" fill="#185694"/></g>
+  <g id="agenda-white-sheet"><rect x="30" y="18" width="218" height="116" fill="#FFF"/></g>
+  <g id="agenda-rows"><rect x="94" y="26" width="139" height="15" fill="#F4F4F4"/><rect x="94" y="47" width="139" height="15" fill="#F4F4F4"/><rect x="94" y="68" width="139" height="15" fill="#F4F4F4"/><rect x="94" y="89" width="139" height="15" fill="#F4F4F4"/><rect x="94" y="110" width="139" height="15" fill="#E4EEF8"/></g>
+</svg>

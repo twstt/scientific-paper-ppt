@@ -1,0 +1,119 @@
+{
+  "id": "a070-02-cover",
+  "name": "淡绿错层波形封面",
+  "source_asset": "A070.02",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应子页预览估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "header",
+      "name": "章节识别线与页眉标记",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "waves",
+      "name": "交错浅绿波形及深绿封底",
+      "bounds": [
+        0,
+        81,
+        242,
+        53
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "色签及引导箭",
+      "bounds": [
+        68,
+        87,
+        36,
+        7
+      ]
+    },
+    {
+      "id": "tab-1",
+      "name": "色签及引导箭",
+      "bounds": [
+        68,
+        97,
+        36,
+        7
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "内容位置线",
+      "bounds": [
+        39,
+        31,
+        168,
+        5
+      ]
+    },
+    {
+      "id": "note-1",
+      "name": "内容位置线",
+      "bounds": [
+        48,
+        52,
+        147,
+        5
+      ]
+    },
+    {
+      "id": "note-2",
+      "name": "内容位置线",
+      "bounds": [
+        109,
+        88,
+        69,
+        10
+      ]
+    },
+    {
+      "id": "note-3",
+      "name": "内容位置线",
+      "bounds": [
+        109,
+        98,
+        69,
+        10
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "waves",
+        "tab-0",
+        "tab-1",
+        "note-0",
+        "note-1",
+        "note-2",
+        "note-3"
+      ],
+      "relationship": "错层浅绿波形托住居中题组，底部深绿曲带锚定页面"
+    }
+  ],
+  "visual_balance": "错层浅绿波形托住居中题组，底部深绿曲带锚定页面"
+}

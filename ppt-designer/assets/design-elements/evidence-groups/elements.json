@@ -1,0 +1,146 @@
+{
+  "id": "evidence-groups",
+  "name": "细括线与成组证据",
+  "source": "../../../references/after-style/evidence-groups.jpg",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 820,
+    "height": 460,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考截图近似量取边界。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        348,
+        188,
+        142,
+        91
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        499,
+        151,
+        190,
+        103
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        350,
+        305,
+        114,
+        50
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        502,
+        285,
+        157,
+        69
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        682,
+        298,
+        99,
+        58
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "intro-box",
+      "name": "通栏信息细框与菱形",
+      "bounds": [
+        23,
+        58,
+        773,
+        71
+      ]
+    },
+    {
+      "id": "evidence-outline",
+      "name": "正文汇总细边",
+      "bounds": [
+        23,
+        141,
+        773,
+        228
+      ]
+    },
+    {
+      "id": "vertical-brace",
+      "name": "左栏蓝色细括线",
+      "bounds": [
+        34,
+        163,
+        9,
+        175
+      ]
+    },
+    {
+      "id": "evidence-tags",
+      "name": "各证据组蓝底标题",
+      "bounds": [
+        348,
+        151,
+        429,
+        152
+      ]
+    },
+    {
+      "id": "red-side-note",
+      "name": "右侧红描边竖卡",
+      "bounds": [
+        698,
+        152,
+        86,
+        100
+      ]
+    },
+    {
+      "id": "conclusion-band",
+      "name": "淡蓝通栏收束底",
+      "bounds": [
+        23,
+        379,
+        773,
+        58
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "intro-box",
+        "evidence-outline",
+        "vertical-brace",
+        "evidence-tags",
+        "red-side-note",
+        "conclusion-band"
+      ],
+      "relationship": "保留图框、组签与引导线的对齐和层次。"
+    }
+  ],
+  "visual_balance": "图位保留空心矩形，色条提示各自证据组。"
+}

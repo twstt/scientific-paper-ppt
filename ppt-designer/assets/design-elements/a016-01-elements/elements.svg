@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="green-marker"><rect x="4" y="0" width="7" height="16" fill="#167358"/></g>
+  <g id="stacked-class-labels"><rect x="11" y="24" width="43" height="18" fill="#167358"/><rect x="11" y="48" width="43" height="18" fill="#167358"/></g>
+  <g id="two-claim-rows"><rect x="10" y="22" width="242" height="21" fill="none" stroke="#CBDBD7" stroke-width=".7"/><rect x="10" y="46" width="242" height="21" fill="none" stroke="#CBDBD7" stroke-width=".7"/></g>
+  <g id="evidence-area-outline"><rect x="10" y="70" width="242" height="69" fill="none" stroke="#CBDBD7" stroke-width=".7"/></g>
+  <g id="right-claim-wash"><rect x="149" y="124" width="101" height="11" fill="#F7E8E6"/></g>
+</svg>

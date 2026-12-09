@@ -1,0 +1,232 @@
+{
+  "id": "a098-05-results",
+  "name": "七张证书与三枚下箭",
+  "source_asset": "A098.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        88,
+        81,
+        27
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        146,
+        88,
+        83,
+        27
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        9,
+        35,
+        28,
+        31
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        41,
+        35,
+        28,
+        31
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        73,
+        35,
+        28,
+        31
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        105,
+        35,
+        28,
+        31
+      ]
+    },
+    {
+      "id": "figure-7",
+      "kind": "picture",
+      "bounds": [
+        137,
+        35,
+        28,
+        31
+      ]
+    },
+    {
+      "id": "figure-8",
+      "kind": "picture",
+      "bounds": [
+        169,
+        35,
+        28,
+        31
+      ]
+    },
+    {
+      "id": "figure-9",
+      "kind": "picture",
+      "bounds": [
+        201,
+        35,
+        28,
+        31
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉下深蓝细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅边提要框",
+      "bounds": [
+        8,
+        18,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "documents",
+      "name": "七份证书的共用浅边框",
+      "bounds": [
+        7,
+        33,
+        226,
+        36
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左侧证据图外框",
+      "bounds": [
+        8,
+        74,
+        90,
+        52
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右侧证据图外框",
+      "bounds": [
+        143,
+        74,
+        91,
+        52
+      ]
+    },
+    {
+      "id": "left-tab",
+      "name": "左图上方浅蓝栏眉",
+      "bounds": [
+        9,
+        75,
+        88,
+        8
+      ]
+    },
+    {
+      "id": "right-tab",
+      "name": "右图上方浅蓝栏眉",
+      "bounds": [
+        144,
+        75,
+        89,
+        8
+      ]
+    },
+    {
+      "id": "arrow-0",
+      "name": "中缝三枚深蓝向下箭",
+      "bounds": [
+        103,
+        75,
+        10,
+        42
+      ]
+    },
+    {
+      "id": "arrow-1",
+      "name": "中缝三枚深蓝向下箭",
+      "bounds": [
+        116,
+        75,
+        10,
+        42
+      ]
+    },
+    {
+      "id": "arrow-2",
+      "name": "中缝三枚深蓝向下箭",
+      "bounds": [
+        129,
+        75,
+        10,
+        42
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "documents",
+        "left",
+        "right",
+        "left-tab",
+        "right-tab",
+        "arrow-0",
+        "arrow-1",
+        "arrow-2"
+      ],
+      "relationship": "顶部七张证书合为横带，下部两张图围住中轴。三枚蓝色下箭将视线从证书带送到页底。"
+    }
+  ],
+  "visual_balance": "顶部七张证书合为横带，下部两张图围住中轴。三枚蓝色下箭将视线从证书带送到页底。",
+  "has_picture_slots": true
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="green-title-rule"><rect x="10" y="15" width="242" height="1" fill="#187853"/></g>
+  <g id="intro-gray"><rect x="10" y="20" width="242" height="27" fill="#F2F4F4"/></g>
+  <g id="dual-color-inputs"><rect x="13" y="58" width="36" height="22" fill="#F8E8E6" stroke="#C99792" stroke-width=".6"/><rect x="54" y="58" width="39" height="22" fill="#E9F5EE" stroke="#8EB79F" stroke-width=".6"/></g>
+  <g id="dark-summary-slab"><rect x="13" y="85" width="118" height="21" fill="#187853"/></g>
+  <g id="light-footer-wash"><rect x="10" y="111" width="242" height="29" fill="#F2F4F4"/></g>
+</svg>

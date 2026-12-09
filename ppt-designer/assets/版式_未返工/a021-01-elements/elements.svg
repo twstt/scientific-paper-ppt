@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="chapter-chip"><rect x="10" y="0" width="17" height="17" fill="#094996"/></g>
+  <g id="blue-rule"><rect x="9" y="16" width="244" height="1" fill="#91AEC9"/></g>
+  <g id="split-gallery-frames"><rect x="9" y="48" width="116" height="63" fill="none" stroke="#D1E0E9" stroke-width=".65"/><rect x="128" y="48" width="124" height="63" fill="none" stroke="#D1E0E9" stroke-width=".65"/></g>
+  <g id="claim-summary-field"><rect x="9" y="113" width="243" height="25" fill="#F5F5F5"/></g>
+</svg>

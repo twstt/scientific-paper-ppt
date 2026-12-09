@@ -1,0 +1,135 @@
+{
+  "id": "radial-evidence",
+  "name": "环心与两翼证据",
+  "source": "../../../references/after-style/radial-evidence.jpg",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 850,
+    "height": 478,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考截图近似量取边界。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        35,
+        208,
+        199,
+        111
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        616,
+        208,
+        199,
+        111
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        386,
+        142,
+        75,
+        59
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        256,
+        333,
+        80,
+        83
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        518,
+        333,
+        74,
+        83
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "navy-header",
+      "name": "整幅深蓝页眉",
+      "bounds": [
+        0,
+        2,
+        850,
+        52
+      ]
+    },
+    {
+      "id": "side-card-pair",
+      "name": "两侧独立白底证据板",
+      "bounds": [
+        21,
+        141,
+        807,
+        318
+      ]
+    },
+    {
+      "id": "radial-core",
+      "name": "三色半透明交叠圆",
+      "bounds": [
+        293,
+        200,
+        260,
+        220
+      ]
+    },
+    {
+      "id": "orbit-routes",
+      "name": "外围浅灰弧形路线",
+      "bounds": [
+        269,
+        163,
+        319,
+        290
+      ]
+    },
+    {
+      "id": "vertical-card-labels",
+      "name": "两组五枚竖色签",
+      "bounds": [
+        40,
+        368,
+        770,
+        84
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "navy-header",
+        "side-card-pair",
+        "radial-core",
+        "orbit-routes",
+        "vertical-card-labels"
+      ],
+      "relationship": "保留图框、组签与引导线的对齐和层次。"
+    }
+  ],
+  "visual_balance": "图位保留空心矩形，色条提示各自证据组。"
+}

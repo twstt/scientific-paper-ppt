@@ -1,0 +1,105 @@
+{
+  "id": "hero-plus-validation",
+  "name": "主图与侧栏验证",
+  "source": "../../../references/after-style/hero-plus-validation.jpg",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 855,
+    "height": 480,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考截图近似量取边界。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        55,
+        154,
+        470,
+        215
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        563,
+        210,
+        225,
+        206
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "accent-rule",
+      "name": "页眉蓝线",
+      "bounds": [
+        73,
+        46,
+        760,
+        3
+      ]
+    },
+    {
+      "id": "outer-pane",
+      "name": "圆角薄蓝证据底框",
+      "bounds": [
+        25,
+        129,
+        806,
+        328
+      ]
+    },
+    {
+      "id": "blue-fold",
+      "name": "蓝色左栏折页签",
+      "bounds": [
+        24,
+        115,
+        297,
+        40
+      ]
+    },
+    {
+      "id": "divider-route",
+      "name": "虚线隔板和通行节点",
+      "bounds": [
+        529,
+        155,
+        24,
+        281
+      ]
+    },
+    {
+      "id": "red-ribbon",
+      "name": "验证区红色下折带",
+      "bounds": [
+        572,
+        147,
+        207,
+        33
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "accent-rule",
+        "outer-pane",
+        "blue-fold",
+        "divider-route",
+        "red-ribbon"
+      ],
+      "relationship": "保留图框、组签与引导线的对齐和层次。"
+    }
+  ],
+  "visual_balance": "图位保留空心矩形，色条提示各自证据组。"
+}

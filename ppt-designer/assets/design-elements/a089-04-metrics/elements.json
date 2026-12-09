@@ -1,0 +1,226 @@
+{
+  "id": "a089-04-metrics",
+  "name": "三栏指标板与圆形徽记",
+  "source_asset": "A089.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        28,
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        97,
+        55,
+        51,
+        58
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        161,
+        74,
+        33,
+        42
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        198,
+        74,
+        33,
+        42
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉双红竖记及浅细线",
+      "bounds": [
+        3,
+        2,
+        232,
+        14
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅边导语框",
+      "bounds": [
+        8,
+        18,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "area-0",
+      "name": "三栏独立浅边框",
+      "bounds": [
+        8,
+        37,
+        79,
+        89
+      ]
+    },
+    {
+      "id": "area-1",
+      "name": "三栏独立浅边框",
+      "bounds": [
+        91,
+        37,
+        62,
+        89
+      ]
+    },
+    {
+      "id": "area-2",
+      "name": "三栏独立浅边框",
+      "bounds": [
+        157,
+        37,
+        77,
+        89
+      ]
+    },
+    {
+      "id": "rail-0",
+      "name": "左侧分层浅红竖签",
+      "bounds": [
+        10,
+        42,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "rail-1",
+      "name": "左侧分层浅红竖签",
+      "bounds": [
+        10,
+        64,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "rail-2",
+      "name": "左侧分层浅红竖签",
+      "bounds": [
+        10,
+        86,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "rail-3",
+      "name": "左侧分层浅红竖签",
+      "bounds": [
+        10,
+        108,
+        13,
+        10
+      ]
+    },
+    {
+      "id": "badge-0",
+      "name": "双图上方红色圆章",
+      "bounds": [
+        170,
+        44,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "badge-1",
+      "name": "双图上方红色圆章",
+      "bounds": [
+        208,
+        44,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "右栏图上红色短底签",
+      "bounds": [
+        161,
+        64,
+        33,
+        6
+      ]
+    },
+    {
+      "id": "tab-1",
+      "name": "右栏图上红色短底签",
+      "bounds": [
+        198,
+        64,
+        33,
+        6
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页底细红线",
+      "bounds": [
+        0,
+        132,
+        242,
+        2
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "area-0",
+        "area-1",
+        "area-2",
+        "rail-0",
+        "rail-1",
+        "rail-2",
+        "rail-3",
+        "badge-0",
+        "badge-1",
+        "tab-0",
+        "tab-1",
+        "footer"
+      ],
+      "relationship": "三栏图证各自成组，左侧窄红签分层，右栏两枚圆章和成对图框形成对照。"
+    }
+  ],
+  "visual_balance": "三栏图证各自成组，左侧窄红签分层，右栏两枚圆章和成对图框形成对照。",
+  "has_picture_slots": true
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+  <g id="intro-box"><rect x="23" y="58" width="773" height="71" fill="none" stroke="#D3E2E9"/><path d="M45 71l9 9-9 9-9-9z" fill="#0E53A5"/></g>
+  <g id="evidence-outline"><rect x="23" y="141" width="773" height="228" fill="none" stroke="#D3E2E9"/></g>
+  <g id="vertical-brace"><path d="M43 164q-5 0-5 6v74q0 6-4 6 4 0 4 6v74q0 6 5 6" fill="none" stroke="#356DB4"/></g>
+  <g id="evidence-tags"><path d="M348 151h133v36H348z M349 282h109v21H349z M508 257h155v25H508z M679 260h98v35h-98z" fill="#0C4C9B"/></g>
+  <g id="red-side-note"><rect x="698" y="152" width="86" height="100" fill="#FCF3F3" stroke="#E3A6A6"/></g>
+  <g id="conclusion-band"><rect x="23" y="379" width="773" height="58" fill="#EAF2FB"/></g>
+</svg>

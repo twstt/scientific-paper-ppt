@@ -1,0 +1,160 @@
+{
+  "id": "a095-03-background",
+  "name": "左窄栏和右侧三图",
+  "source_asset": "A095.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        80,
+        46,
+        36
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        83,
+        61,
+        47,
+        41
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        134,
+        59,
+        43,
+        45
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        181,
+        61,
+        49,
+        41
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉下深蓝细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅蓝导语底",
+      "bounds": [
+        8,
+        18,
+        226,
+        11
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "通栏浅边说明框",
+      "bounds": [
+        8,
+        31,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "left",
+      "name": "背景说明与小图左框",
+      "bounds": [
+        8,
+        51,
+        63,
+        67
+      ]
+    },
+    {
+      "id": "right",
+      "name": "三幅图共用的右侧浅框",
+      "bounds": [
+        78,
+        51,
+        156,
+        67
+      ]
+    },
+    {
+      "id": "left-head",
+      "name": "左栏浅蓝说明签",
+      "bounds": [
+        9,
+        52,
+        61,
+        7
+      ]
+    },
+    {
+      "id": "right-head",
+      "name": "右栏浅蓝横向栏目底",
+      "bounds": [
+        79,
+        52,
+        154,
+        6
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "底部浅红归纳底",
+      "bounds": [
+        8,
+        120,
+        226,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "brief",
+        "left",
+        "right",
+        "left-head",
+        "right-head",
+        "closing"
+      ],
+      "relationship": "左侧说明下方留一张小图，右区三幅图以共同顶线串联，图上浅蓝短栏眉和图下浅红归纳带分层。"
+    }
+  ],
+  "visual_balance": "左侧说明下方留一张小图，右区三幅图以共同顶线串联，图上浅蓝短栏眉和图下浅红归纳带分层。",
+  "has_picture_slots": true
+}

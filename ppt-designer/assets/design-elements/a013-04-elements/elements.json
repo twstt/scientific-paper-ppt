@@ -1,0 +1,124 @@
+{
+  "id": "a013-04-elements",
+  "name": "红白方法对照",
+  "source_asset": "A013.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考截图中改后页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        101,
+        42,
+        27
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        58,
+        87,
+        38,
+        36
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        101,
+        100,
+        42,
+        29
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        157,
+        61,
+        92,
+        24
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        157,
+        91,
+        92,
+        24
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "red-rule",
+      "name": "红页眉细线",
+      "bounds": [
+        0,
+        15,
+        261,
+        1
+      ]
+    },
+    {
+      "id": "claim-frame",
+      "name": "通栏主张细框",
+      "bounds": [
+        9,
+        20,
+        244,
+        25
+      ]
+    },
+    {
+      "id": "pale-section-heads",
+      "name": "两枚浅红栏头",
+      "bounds": [
+        10,
+        50,
+        243,
+        15
+      ]
+    },
+    {
+      "id": "algorithm-steps",
+      "name": "底部四枚暗红小签",
+      "bounds": [
+        13,
+        127,
+        130,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "red-rule",
+        "claim-frame",
+        "pale-section-heads",
+        "algorithm-steps"
+      ],
+      "relationship": "页眉、图位和证据分组按原图对齐。"
+    }
+  ],
+  "visual_balance": "主题色主要用于栏头和局部强调。"
+}

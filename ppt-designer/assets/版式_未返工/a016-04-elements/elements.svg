@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="green-marker"><rect x="4" y="0" width="7" height="16" fill="#167358"/></g>
+  <g id="intro-chip"><rect x="12" y="23" width="11" height="10" fill="#167358"/><path d="M15 25l3 3-3 3h2l3-3-3-3z" fill="#FFF"/></g>
+  <g id="four-phase-cards"><rect x="12" y="48" width="57" height="25" fill="none" stroke="#CBDBD7" stroke-width=".7"/><rect x="76" y="48" width="57" height="25" fill="none" stroke="#CBDBD7" stroke-width=".7"/><rect x="138" y="48" width="57" height="25" fill="none" stroke="#CBDBD7" stroke-width=".7"/><rect x="195" y="48" width="57" height="25" fill="none" stroke="#CBDBD7" stroke-width=".7"/></g>
+  <g id="stage-connectors"><path d="M64 60h11v-3l6 4-6 4v-3H64z M119 60h11v-3l6 4-6 4v-3h-11z M175 60h11v-3l6 4-6 4v-3h-11z" fill="#6BB09A"/></g>
+  <g id="right-result-pills"><rect x="184" y="104" width="66" height="12" rx="6" fill="#167358"/><rect x="184" y="124" width="66" height="12" rx="6" fill="#167358"/></g>
+</svg>

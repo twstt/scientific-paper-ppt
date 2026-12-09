@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="478" viewBox="0 0 850 478">
+  <defs>
+    <linearGradient id="wash"><stop stop-color="#FFF"/><stop offset=".5" stop-color="#F8E5E5"/><stop offset="1" stop-color="#FFF"/></linearGradient>
+    <linearGradient id="blue-arrow" x2="0%" y2="100%"><stop stop-color="#025483"/><stop offset="1" stop-color="#025483" stop-opacity="0"/></linearGradient>
+    <linearGradient id="red-arrow" x2="0%" y2="100%"><stop stop-color="#BD141E"/><stop offset="1" stop-color="#BD141E" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g id="headline-wash"><rect x="43" y="58" width="773" height="34" fill="url(#wash)"/></g>
+  <g id="stage-frames"><rect x="43" y="104" width="119" height="100" fill="none" stroke="#025483" stroke-width="1"/><rect x="173" y="104" width="119" height="100" fill="none" stroke="#025483" stroke-width="1"/><rect x="304" y="104" width="119" height="100" fill="none" stroke="#025483" stroke-width="1"/><rect x="435" y="104" width="119" height="100" fill="none" stroke="#025483" stroke-width="1"/><rect x="566" y="104" width="119" height="100" fill="none" stroke="#025483" stroke-width="1"/><rect x="696" y="104" width="119" height="100" fill="none" stroke="#BD141E" stroke-width="1"/></g>
+  <g id="stage-heads"><rect x="43" y="104" width="119" height="33" fill="#025483"/><rect x="173" y="104" width="119" height="33" fill="#025483"/><rect x="304" y="104" width="119" height="33" fill="#025483"/><rect x="435" y="104" width="119" height="33" fill="#025483"/><rect x="566" y="104" width="119" height="33" fill="#025483"/><rect x="696" y="104" width="119" height="33" fill="#BD141E"/></g>
+  <g id="timeline-shaft"><path d="M43 243h767v-2l6 2.5-6 2.5v-2H43z" fill="#035584"/></g>
+  <g id="year-disks"><circle cx="103" cy="243" r="6" fill="#025483"/><circle cx="234" cy="243" r="6" fill="#025483"/><circle cx="364" cy="243" r="6" fill="#025483"/><circle cx="495" cy="243" r="6" fill="#025483"/><circle cx="626" cy="243" r="6" fill="#025483"/><circle cx="757" cy="243" r="6" fill="#BD141E"/></g>
+  <g id="upward-arrows"><path d="M103 216l14 14h-8v13h-12v-13h-8z" fill="url(#blue-arrow)"/><path d="M234 216l14 14h-8v13h-12v-13h-8z" fill="url(#blue-arrow)"/><path d="M364 216l14 14h-8v13h-12v-13h-8z" fill="url(#blue-arrow)"/><path d="M495 216l14 14h-8v13h-12v-13h-8z" fill="url(#blue-arrow)"/><path d="M626 216l14 14h-8v13h-12v-13h-8z" fill="url(#blue-arrow)"/><path d="M757 216l14 14h-8v13h-12v-13h-8z" fill="url(#red-arrow)"/></g>
+  <g id="vertical-evidence-tags"><path d="M43 277h27v117H43z M428 277h26v117h-26z" fill="#00679B"/></g>
+  <g id="bottom-takeaway"><rect x="43" y="400" width="773" height="35" fill="#025483"/></g>
+</svg>

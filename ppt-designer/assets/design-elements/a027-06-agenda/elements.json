@@ -1,0 +1,73 @@
+{
+  "id": "a027-06-agenda",
+  "name": "左深蓝与右侧汇报提纲",
+  "source_asset": "A027.06",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按合图中对应单页估算位置与配色。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        0,
+        0,
+        261,
+        148
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "agenda-blue-field",
+      "name": "左侧蓝色基底",
+      "bounds": [
+        0,
+        0,
+        88,
+        148
+      ]
+    },
+    {
+      "id": "agenda-white-sheet",
+      "name": "偏右白色提纲板",
+      "bounds": [
+        30,
+        18,
+        218,
+        116
+      ]
+    },
+    {
+      "id": "agenda-rows",
+      "name": "四淡一蓝的五行承托",
+      "bounds": [
+        94,
+        26,
+        139,
+        100
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "agenda-blue-field",
+        "agenda-white-sheet",
+        "agenda-rows"
+      ],
+      "relationship": "保留原页页眉、栏目与图框的相对位置。"
+    }
+  ],
+  "visual_balance": "主题色集中于导航和分组。"
+}

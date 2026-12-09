@@ -1,0 +1,192 @@
+{
+  "id": "a073-01-background",
+  "name": "左侧折角签与右侧四图",
+  "source_asset": "A073.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "从修改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        151,
+        55,
+        36,
+        23
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        191,
+        55,
+        36,
+        23
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        151,
+        82,
+        36,
+        39
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        191,
+        82,
+        36,
+        39
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "白底短标题记号与细线",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "box-0",
+      "name": "浅色分区框",
+      "bounds": [
+        7,
+        18,
+        228,
+        19
+      ]
+    },
+    {
+      "id": "box-1",
+      "name": "浅色分区框",
+      "bounds": [
+        7,
+        40,
+        228,
+        11
+      ]
+    },
+    {
+      "id": "box-2",
+      "name": "浅色分区框",
+      "bounds": [
+        7,
+        54,
+        138,
+        34
+      ]
+    },
+    {
+      "id": "box-3",
+      "name": "浅色分区框",
+      "bounds": [
+        7,
+        93,
+        138,
+        34
+      ]
+    },
+    {
+      "id": "box-4",
+      "name": "浅色分区框",
+      "bounds": [
+        149,
+        52,
+        82,
+        74
+      ]
+    },
+    {
+      "id": "tag-0",
+      "name": "蓝色或彩色引导签",
+      "bounds": [
+        8,
+        54,
+        90,
+        8
+      ]
+    },
+    {
+      "id": "tag-1",
+      "name": "蓝色或彩色引导签",
+      "bounds": [
+        8,
+        93,
+        90,
+        8
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "正文位置线",
+      "bounds": [
+        12,
+        23,
+        214,
+        8
+      ]
+    },
+    {
+      "id": "note-1",
+      "name": "正文位置线",
+      "bounds": [
+        12,
+        65,
+        116,
+        20
+      ]
+    },
+    {
+      "id": "note-2",
+      "name": "正文位置线",
+      "bounds": [
+        12,
+        104,
+        116,
+        20
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "box-0",
+        "box-1",
+        "box-2",
+        "box-3",
+        "box-4",
+        "tag-0",
+        "tag-1",
+        "note-0",
+        "note-1",
+        "note-2"
+      ],
+      "relationship": "双条目对照右侧四图"
+    }
+  ],
+  "visual_balance": "双条目对照右侧四图",
+  "has_picture_slots": true
+}

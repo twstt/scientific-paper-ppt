@@ -1,0 +1,137 @@
+{
+  "id": "a029-01-elements",
+  "name": "双栏比较与折角清单",
+  "source_asset": "A029.01",
+  "also_seen_in": [
+    "A029.03"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 497,
+    "height": 280,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "位置与颜色按改后截图估算",
+  "slots": [
+    {
+      "id": "comparison-table",
+      "kind": "picture",
+      "bounds": [
+        22,
+        95,
+        231,
+        48
+      ]
+    },
+    {
+      "id": "statistics-table",
+      "kind": "picture",
+      "bounds": [
+        22,
+        151,
+        231,
+        100
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "蓝色通栏",
+      "bounds": [
+        0,
+        0,
+        497,
+        30
+      ],
+      "role": "横向统领两栏"
+    },
+    {
+      "id": "panels",
+      "name": "白底双栏",
+      "bounds": [
+        14,
+        67,
+        461,
+        201
+      ],
+      "role": "左栏宽于右栏，右栏整体内缩"
+    },
+    {
+      "id": "corner-ribbon",
+      "name": "右上斜角装饰",
+      "bounds": [
+        456,
+        81,
+        19,
+        20
+      ],
+      "role": "压在右侧白卡顶角",
+      "shared_sources": [
+        "A029.01",
+        "A095.02"
+      ]
+    },
+    {
+      "id": "cross-column-arrows",
+      "name": "蓝色渐变箭头列",
+      "bounds": [
+        264,
+        106,
+        28,
+        125
+      ],
+      "role": "四枚等距箭头由左栏指向右栏"
+    },
+    {
+      "id": "number-discs",
+      "name": "清单圆形底标",
+      "bounds": [
+        303,
+        112,
+        16,
+        118
+      ],
+      "role": "蓝圆点沿右栏左边缘落位"
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header"
+      ],
+      "relationship": "横向统领两栏"
+    },
+    {
+      "elements": [
+        "panels"
+      ],
+      "relationship": "左栏宽于右栏，右栏整体内缩"
+    },
+    {
+      "elements": [
+        "corner-ribbon"
+      ],
+      "relationship": "压在右侧白卡顶角"
+    },
+    {
+      "elements": [
+        "cross-column-arrows"
+      ],
+      "relationship": "四枚等距箭头由左栏指向右栏"
+    },
+    {
+      "elements": [
+        "number-discs"
+      ],
+      "relationship": "蓝圆点沿右栏左边缘落位"
+    }
+  ],
+  "visual_balance": "沿标题和图文区域的相对位置摆放元素。"
+}

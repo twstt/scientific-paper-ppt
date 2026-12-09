@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="134" viewBox="0 0 242 134">
+<g id="header-accent"><path d="M3 3h12l4 4-4 4H3z" fill="#184e91"/><path d="M7 14h227" stroke="#a2bed9" stroke-width=".65"/></g>
+<g id="check-dots"><rect x="8" y="35" width="224" height="30" fill="#eef5fa"/><g fill="#ba2836"><circle cx="14" cy="40" r="1.4"/><circle cx="14" cy="47" r="1.4"/><circle cx="14" cy="54" r="1.4"/><circle cx="14" cy="61" r="1.4"/></g></g>
+<g id="evidence-caps"><path d="M8 67h104v6H8z" fill="#265e99"/><path d="M115 67h118v6H115z" fill="#174987"/></g>
+<g id="footer-fold"><path d="M229 128h13v6h-16z" fill="#184e91"/></g>
+</svg>

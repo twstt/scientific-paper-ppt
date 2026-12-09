@@ -1,0 +1,87 @@
+{
+  "id": "a066-04-solution",
+  "name": "双栏方案与下方说明区",
+  "source_asset": "A066.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按合图对应子页估算尺寸。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        73,
+        125,
+        59
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        144,
+        40,
+        103,
+        66
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "浅蓝页眉细线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ],
+      "reuse": {
+        "sample": "a063-01-basis",
+        "element": "title-rule"
+      }
+    },
+    {
+      "id": "frames",
+      "name": "资料与图位分区细框",
+      "bounds": [
+        10,
+        22,
+        241,
+        113
+      ]
+    },
+    {
+      "id": "bands",
+      "name": "蓝色栏目承托条",
+      "bounds": [
+        167,
+        109,
+        55,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "frames",
+        "bands"
+      ],
+      "relationship": "栏目底沿各资料区边缘对齐，证据图留在对应矩形内。"
+    }
+  ],
+  "visual_balance": "以蓝色标签和分区细框引导图组阅读。"
+}

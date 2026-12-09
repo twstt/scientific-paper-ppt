@@ -1,0 +1,94 @@
+{
+  "id": "a014-01-elements",
+  "name": "双行议题与左侧机制图",
+  "source_asset": "A014.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考截图中改后页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        40,
+        47,
+        50
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        13,
+        91,
+        47,
+        47
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "slanted-marker",
+      "name": "蓝页眉斜块",
+      "bounds": [
+        10,
+        4,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "topic-wash",
+      "name": "上方浅灰横板",
+      "bounds": [
+        9,
+        21,
+        243,
+        16
+      ]
+    },
+    {
+      "id": "group-pills",
+      "name": "四枚蓝色圆角组签",
+      "bounds": [
+        68,
+        43,
+        136,
+        60
+      ]
+    },
+    {
+      "id": "subtopic-boxes",
+      "name": "四枚浅红收束框",
+      "bounds": [
+        68,
+        72,
+        182,
+        64
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "slanted-marker",
+        "topic-wash",
+        "group-pills",
+        "subtopic-boxes"
+      ],
+      "relationship": "页眉、图位和证据分组按原图对齐。"
+    }
+  ],
+  "visual_balance": "主题色主要用于栏头和局部强调。"
+}

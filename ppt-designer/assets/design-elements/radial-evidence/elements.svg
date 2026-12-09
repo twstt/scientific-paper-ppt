@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="478" viewBox="0 0 850 478">
+  <g id="navy-header"><rect y="2" width="850" height="52" fill="#07388B"/></g>
+  <g id="side-card-pair"><path d="M21 141h225v318H21z M601 141h227v318H601z" fill="none" stroke="#D8E2E8"/></g>
+  <g id="radial-core"><circle cx="368" cy="279" r="75" fill="#B8E6D4" fill-opacity=".62"/><circle cx="478" cy="279" r="75" fill="#FADECD" fill-opacity=".62"/><circle cx="423" cy="345" r="75" fill="#CBD9EE" fill-opacity=".7"/></g>
+  <g id="orbit-routes"><path d="M269 277a119 119 0 0 1 99-106 M488 171a119 119 0 0 1 99 106 M337 417q85 67 162 2" fill="none" stroke="#CFD0D0" stroke-width="4"/><path d="M363 163l14 7-14 8z M485 163l-14 7 14 8z M494 413l15-7-2 15z" fill="#CFD0D0"/></g>
+  <g id="vertical-card-labels"><path d="M40 369h29v82H40z M123 369h29v82h-29z" fill="#B60B1B"/><path d="M81 369h29v82H81z M164 369h29v82h-29z M205 369h29v82h-29z M619 369h29v82h-29z M660 369h29v82h-29z M701 369h29v82h-29z M742 369h29v82h-29z M781 369h29v82h-29z" fill="#07388B"/></g>
+</svg>

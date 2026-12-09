@@ -1,0 +1,203 @@
+{
+  "id": "a091-03-tasks",
+  "name": "双栏内容板与下方五图",
+  "source_asset": "A091.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        10,
+        93,
+        42,
+        23
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        55,
+        93,
+        42,
+        23
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        100,
+        93,
+        42,
+        23
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        145,
+        93,
+        42,
+        23
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        190,
+        93,
+        42,
+        23
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉蓝色细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅蓝导语底",
+      "bounds": [
+        8,
+        18,
+        226,
+        10
+      ]
+    },
+    {
+      "id": "panel-0",
+      "name": "并列任务说明浅框",
+      "bounds": [
+        8,
+        36,
+        112,
+        51
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "贴近上缘的蓝色折角短签",
+      "bounds": [
+        40,
+        33,
+        48,
+        8
+      ]
+    },
+    {
+      "id": "lower-0",
+      "name": "任务组底部两格说明框",
+      "bounds": [
+        12,
+        60,
+        104,
+        23
+      ]
+    },
+    {
+      "id": "split-0",
+      "name": "说明框内浅蓝竖线",
+      "bounds": [
+        37,
+        60,
+        1,
+        23
+      ]
+    },
+    {
+      "id": "panel-1",
+      "name": "并列任务说明浅框",
+      "bounds": [
+        122,
+        36,
+        112,
+        51
+      ]
+    },
+    {
+      "id": "tab-1",
+      "name": "贴近上缘的蓝色折角短签",
+      "bounds": [
+        154,
+        33,
+        48,
+        8
+      ]
+    },
+    {
+      "id": "lower-1",
+      "name": "任务组底部两格说明框",
+      "bounds": [
+        126,
+        60,
+        104,
+        23
+      ]
+    },
+    {
+      "id": "split-1",
+      "name": "说明框内浅蓝竖线",
+      "bounds": [
+        151,
+        60,
+        1,
+        23
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "底部通栏深蓝结论带",
+      "bounds": [
+        8,
+        121,
+        226,
+        9
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "panel-0",
+        "tab-0",
+        "lower-0",
+        "split-0",
+        "panel-1",
+        "tab-1",
+        "lower-1",
+        "split-1",
+        "closing"
+      ],
+      "relationship": "左右两组任务各由一枚折角蓝签引入，四个浅边说明框成对分组。底部五图横带由深蓝结论条收束。"
+    }
+  ],
+  "visual_balance": "左右两组任务各由一枚折角蓝签引入，四个浅边说明框成对分组。底部五图横带由深蓝结论条收束。",
+  "has_picture_slots": true
+}

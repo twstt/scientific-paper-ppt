@@ -1,0 +1,114 @@
+{
+  "id": "a007-01-elements",
+  "name": "问题清单与下方两组图",
+  "source_asset": "A007.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "依据改后页截图估算坐标和配色。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        186,
+        43,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        14,
+        94,
+        76,
+        30
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        92,
+        94,
+        80,
+        30
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        183,
+        94,
+        66,
+        35
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "蓝色细横线",
+      "bounds": [
+        8,
+        16,
+        245,
+        1
+      ]
+    },
+    {
+      "id": "claim-wash",
+      "name": "浅灰通栏板",
+      "bounds": [
+        8,
+        21,
+        245,
+        20
+      ]
+    },
+    {
+      "id": "stacked-items",
+      "name": "中央三层细框",
+      "bounds": [
+        116,
+        43,
+        58,
+        45
+      ]
+    },
+    {
+      "id": "local-blue-ribbons",
+      "name": "右栏两段蓝底",
+      "bounds": [
+        181,
+        79,
+        69,
+        60
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "claim-wash",
+        "stacked-items",
+        "local-blue-ribbons"
+      ],
+      "relationship": "按参考页对齐色条和图位，分区细框留在图框外侧。"
+    }
+  ],
+  "visual_balance": "以主题蓝绿作为分组标记，主要图件留矩形位置。"
+}

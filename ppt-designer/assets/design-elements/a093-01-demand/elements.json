@@ -1,0 +1,162 @@
+{
+  "id": "a093-01-demand",
+  "name": "三节点竖轴与右侧三胶囊",
+  "source_asset": "A093.01",
+  "also_seen_in": [
+    "A093.03"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        189,
+        47,
+        41,
+        34
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        125,
+        95,
+        34,
+        24
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        161,
+        95,
+        34,
+        24
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        197,
+        95,
+        34,
+        24
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉蓝色细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏提要浅框",
+      "bounds": [
+        8,
+        18,
+        226,
+        17
+      ]
+    },
+    {
+      "id": "left",
+      "name": "年份时间轴浅边框",
+      "bounds": [
+        8,
+        40,
+        109,
+        87
+      ]
+    },
+    {
+      "id": "right",
+      "name": "流程与横图共用浅边框",
+      "bounds": [
+        119,
+        40,
+        115,
+        87
+      ]
+    },
+    {
+      "id": "axis",
+      "name": "时间轴的蓝竖线与三圆点",
+      "bounds": [
+        10,
+        48,
+        6,
+        67
+      ]
+    },
+    {
+      "id": "chip-0",
+      "name": "蓝红蓝流程胶囊签",
+      "bounds": [
+        123,
+        46,
+        62,
+        8
+      ]
+    },
+    {
+      "id": "chip-1",
+      "name": "蓝红蓝流程胶囊签",
+      "bounds": [
+        123,
+        61,
+        62,
+        8
+      ]
+    },
+    {
+      "id": "chip-2",
+      "name": "蓝红蓝流程胶囊签",
+      "bounds": [
+        123,
+        76,
+        62,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "left",
+        "right",
+        "axis",
+        "chip-0",
+        "chip-1",
+        "chip-2"
+      ],
+      "relationship": "左侧三节点时间轴承载年份，右侧蓝红蓝标签引向小图，底部三张照片沿同一高度对齐。"
+    }
+  ],
+  "visual_balance": "左侧三节点时间轴承载年份，右侧蓝红蓝标签引向小图，底部三张照片沿同一高度对齐。",
+  "has_picture_slots": true
+}

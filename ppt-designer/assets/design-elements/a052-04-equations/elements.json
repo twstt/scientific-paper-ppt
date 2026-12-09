@@ -1,0 +1,104 @@
+{
+  "id": "a052-04-equations",
+  "name": "双层方程与底部对照",
+  "source_asset": "A052.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按来源对应子页缩图估算坐标。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        102,
+        31,
+        77,
+        39
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        186,
+        31,
+        60,
+        78
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        117,
+        109,
+        129,
+        27
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "red-section-tag",
+      "name": "左上深红章节底",
+      "bounds": [
+        0,
+        0,
+        29,
+        17
+      ]
+    },
+    {
+      "id": "section-frames",
+      "name": "上层三列及页底双栏",
+      "bounds": [
+        10,
+        23,
+        241,
+        117
+      ]
+    },
+    {
+      "id": "red-caps",
+      "name": "左侧双枚暗红方法签",
+      "bounds": [
+        12,
+        25,
+        37,
+        50
+      ]
+    },
+    {
+      "id": "red-bottom-edge",
+      "name": "红色页底细线",
+      "bounds": [
+        0,
+        145,
+        261,
+        2
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "red-section-tag",
+        "section-frames",
+        "red-caps",
+        "red-bottom-edge"
+      ],
+      "relationship": "按来源版面保持图位和证据群边界，红色只在标题和局部栏目出现。"
+    }
+  ],
+  "visual_balance": "以红色标记栏目，证据图独立留位。"
+}

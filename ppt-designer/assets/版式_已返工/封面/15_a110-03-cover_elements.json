@@ -1,0 +1,64 @@
+{
+  "id": "a110-03-cover",
+  "name": "深蓝封面与下缘弧面",
+  "source_asset": "A110.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "title-field",
+      "name": "封面深蓝整幅标题板",
+      "bounds": [
+        0,
+        0,
+        242,
+        78
+      ]
+    },
+    {
+      "id": "folds",
+      "name": "标题板下方左右斜面",
+      "bounds": [
+        0,
+        64,
+        242,
+        14
+      ]
+    },
+    {
+      "id": "signature",
+      "name": "中轴浅蓝描边署名胶囊",
+      "bounds": [
+        90,
+        86,
+        62,
+        9
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-field",
+        "folds",
+        "signature"
+      ],
+      "relationship": "上半页以整幅深蓝色块放主副标题，蓝块底边两侧有浅斜面。下半页中间小胶囊托起署名信息。"
+    }
+  ],
+  "visual_balance": "上半页以整幅深蓝色块放主副标题，蓝块底边两侧有浅斜面。下半页中间小胶囊托起署名信息。"
+}

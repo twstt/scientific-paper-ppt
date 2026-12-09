@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="blue-title-rule"><rect x="10" y="16" width="241" height="1" fill="#0B5FA1"/></g>
+  <g id="light-intro"><rect x="10" y="22" width="241" height="28" fill="#EDF4F9"/></g>
+  <g id="two-framed-rows"><rect x="10" y="53" width="241" height="48" fill="none" stroke="#CDDEE9" stroke-width=".7"/><rect x="10" y="103" width="241" height="36" fill="none" stroke="#CDDEE9" stroke-width=".7"/></g>
+  <g id="paired-topic-ovals"><rect x="91" y="108" width="28" height="10" rx="5" fill="#0B5FA1"/><rect x="91" y="123" width="28" height="10" rx="5" fill="#0B5FA1"/></g>
+</svg>

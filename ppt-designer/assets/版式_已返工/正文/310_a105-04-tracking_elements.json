@@ -1,0 +1,181 @@
+{
+  "id": "a105-04-tracking",
+  "name": "三照上排与右侧证据",
+  "source_asset": "A105.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        10,
+        43,
+        36,
+        34
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        48,
+        43,
+        36,
+        34
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        86,
+        43,
+        36,
+        34
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        35,
+        99,
+        87,
+        23
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        181,
+        57,
+        49,
+        58
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉蓝色细线",
+      "bounds": [
+        7,
+        14,
+        228,
+        1
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "通栏提要浅边框",
+      "bounds": [
+        7,
+        17,
+        228,
+        16
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左侧上下两层图组外框",
+      "bounds": [
+        8,
+        36,
+        116,
+        91
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右侧独立图文区",
+      "bounds": [
+        127,
+        36,
+        107,
+        91
+      ]
+    },
+    {
+      "id": "head-0",
+      "name": "右栏两层深蓝短眉",
+      "bounds": [
+        127,
+        37,
+        107,
+        7
+      ]
+    },
+    {
+      "id": "head-1",
+      "name": "右栏两层深蓝短眉",
+      "bounds": [
+        127,
+        47,
+        107,
+        7
+      ]
+    },
+    {
+      "id": "mid",
+      "name": "左侧两层间浅蓝细线",
+      "bounds": [
+        8,
+        87,
+        116,
+        1
+      ]
+    },
+    {
+      "id": "caption-0",
+      "name": "左下短浅红图签",
+      "bounds": [
+        10,
+        95,
+        21,
+        8
+      ]
+    },
+    {
+      "id": "caption-1",
+      "name": "左下短浅红图签",
+      "bounds": [
+        10,
+        108,
+        21,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "left",
+        "right",
+        "head-0",
+        "head-1",
+        "mid",
+        "caption-0",
+        "caption-1"
+      ],
+      "relationship": "左边三幅图等高横排，下方接宽幅图组。右侧由两条蓝栏眉领起独立说明与窄图，形成上横下并列的阅读顺序。"
+    }
+  ],
+  "visual_balance": "左边三幅图等高横排，下方接宽幅图组。右侧由两条蓝栏眉领起独立说明与窄图，形成上横下并列的阅读顺序。",
+  "has_picture_slots": true
+}

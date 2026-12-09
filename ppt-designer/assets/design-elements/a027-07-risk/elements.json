@@ -1,0 +1,67 @@
+{
+  "id": "a027-07-risk",
+  "name": "风险评估表与蓝表头",
+  "source_asset": "A027.07",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按合图中对应单页估算位置与配色。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "蓝页眉细线",
+      "bounds": [
+        10,
+        16,
+        241,
+        1
+      ],
+      "reuse": {
+        "sample": "a027-05-topic-one",
+        "element": "title-rule"
+      }
+    },
+    {
+      "id": "blue-risk-header",
+      "name": "三列风险表头深蓝底",
+      "bounds": [
+        10,
+        48,
+        241,
+        12
+      ]
+    },
+    {
+      "id": "three-col-risk-grid",
+      "name": "三列四行风险表格",
+      "bounds": [
+        10,
+        60,
+        241,
+        79
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "blue-risk-header",
+        "three-col-risk-grid"
+      ],
+      "relationship": "保留原页页眉、栏目与图框的相对位置。"
+    }
+  ],
+  "visual_balance": "主题色集中于导航和分组。"
+}

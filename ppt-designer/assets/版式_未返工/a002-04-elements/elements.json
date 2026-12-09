@@ -1,0 +1,105 @@
+{
+  "id": "a002-04-elements",
+  "name": "绿红流程与浅灰概述",
+  "source_asset": "A002.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集中改后页画面估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        98,
+        53,
+        34,
+        29
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        145,
+        65,
+        104,
+        38
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "green-title-rule",
+      "name": "绿页眉细线",
+      "bounds": [
+        10,
+        15,
+        242,
+        1
+      ]
+    },
+    {
+      "id": "intro-gray",
+      "name": "概述浅底",
+      "bounds": [
+        10,
+        20,
+        242,
+        27
+      ]
+    },
+    {
+      "id": "dual-color-inputs",
+      "name": "红绿双色输入框",
+      "bounds": [
+        13,
+        58,
+        80,
+        22
+      ]
+    },
+    {
+      "id": "dark-summary-slab",
+      "name": "左侧深绿说明块",
+      "bounds": [
+        13,
+        85,
+        118,
+        21
+      ]
+    },
+    {
+      "id": "light-footer-wash",
+      "name": "底部浅灰说明底",
+      "bounds": [
+        10,
+        111,
+        242,
+        29
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "green-title-rule",
+        "intro-gray",
+        "dual-color-inputs",
+        "dark-summary-slab",
+        "light-footer-wash"
+      ],
+      "relationship": "按原图的页眉、承托底和图位对齐关系布置。"
+    }
+  ],
+  "visual_balance": "主要图文保持空位，色条和浅底提示分区。"
+}

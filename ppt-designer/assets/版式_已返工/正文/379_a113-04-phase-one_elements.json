@@ -1,0 +1,224 @@
+{
+  "id": "a113-04-phase-one",
+  "name": "左双窄板与右宽图",
+  "source_asset": "A113.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        52,
+        45,
+        34
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        11,
+        90,
+        21,
+        21
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        35,
+        90,
+        21,
+        21
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        64,
+        53,
+        45,
+        29
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        64,
+        89,
+        45,
+        27
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        119,
+        51,
+        112,
+        61
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉的双细蓝线",
+      "bounds": [
+        8,
+        13,
+        226,
+        3
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "标题下浅蓝引导底",
+      "bounds": [
+        8,
+        19,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "提要开头的菱形引导符",
+      "bounds": [
+        10,
+        21,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "panel-0",
+      "name": "宽窄有别的三块浅边证据板",
+      "bounds": [
+        8,
+        35,
+        51,
+        93
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "窄图列浅蓝栏眉",
+      "bounds": [
+        8,
+        35,
+        51,
+        8
+      ]
+    },
+    {
+      "id": "panel-1",
+      "name": "宽窄有别的三块浅边证据板",
+      "bounds": [
+        61,
+        35,
+        51,
+        93
+      ]
+    },
+    {
+      "id": "tab-1",
+      "name": "窄图列浅蓝栏眉",
+      "bounds": [
+        61,
+        35,
+        51,
+        8
+      ]
+    },
+    {
+      "id": "panel-2",
+      "name": "宽窄有别的三块浅边证据板",
+      "bounds": [
+        116,
+        35,
+        118,
+        93
+      ]
+    },
+    {
+      "id": "tab-2",
+      "name": "主图深蓝栏眉",
+      "bounds": [
+        116,
+        35,
+        118,
+        8
+      ]
+    },
+    {
+      "id": "caption-0",
+      "name": "主图下三枚浅红描边胶囊",
+      "bounds": [
+        119,
+        116,
+        34,
+        8
+      ]
+    },
+    {
+      "id": "caption-1",
+      "name": "主图下三枚浅红描边胶囊",
+      "bounds": [
+        157,
+        116,
+        34,
+        8
+      ]
+    },
+    {
+      "id": "caption-2",
+      "name": "主图下三枚浅红描边胶囊",
+      "bounds": [
+        195,
+        116,
+        34,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "lead",
+        "panel-0",
+        "tab-0",
+        "panel-1",
+        "tab-1",
+        "panel-2",
+        "tab-2",
+        "caption-0",
+        "caption-1",
+        "caption-2"
+      ],
+      "relationship": "左侧两列窄图靠共同顶线分层，右侧一块宽图承担主视线。右栏以深蓝栏眉区分层级，下缘三枚浅红胶囊对齐。"
+    }
+  ],
+  "visual_balance": "左侧两列窄图靠共同顶线分层，右侧一块宽图承担主视线。右栏以深蓝栏眉区分层级，下缘三枚浅红胶囊对齐。",
+  "has_picture_slots": true
+}

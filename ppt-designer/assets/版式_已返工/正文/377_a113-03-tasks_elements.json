@@ -1,0 +1,215 @@
+{
+  "id": "a113-03-tasks",
+  "name": "四列任务板和梯形底签",
+  "source_asset": "A113.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        64,
+        47,
+        34
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        68,
+        64,
+        47,
+        34
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        124,
+        64,
+        47,
+        34
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        180,
+        64,
+        49,
+        34
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉底部双细蓝线",
+      "bounds": [
+        8,
+        13,
+        226,
+        3
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "页眉下浅灰蓝提要底",
+      "bounds": [
+        8,
+        19,
+        226,
+        12
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "提要起笔菱形",
+      "bounds": [
+        10,
+        22,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "task-0",
+      "name": "四个任务同宽证据框",
+      "bounds": [
+        8,
+        35,
+        55,
+        73
+      ]
+    },
+    {
+      "id": "task-tab-0",
+      "name": "任务框上沿折角蓝签",
+      "bounds": [
+        8,
+        35,
+        42,
+        8
+      ]
+    },
+    {
+      "id": "task-1",
+      "name": "四个任务同宽证据框",
+      "bounds": [
+        64,
+        35,
+        55,
+        73
+      ]
+    },
+    {
+      "id": "task-tab-1",
+      "name": "任务框上沿折角蓝签",
+      "bounds": [
+        64,
+        35,
+        42,
+        8
+      ]
+    },
+    {
+      "id": "task-2",
+      "name": "四个任务同宽证据框",
+      "bounds": [
+        120,
+        35,
+        55,
+        73
+      ]
+    },
+    {
+      "id": "task-tab-2",
+      "name": "任务框上沿折角蓝签",
+      "bounds": [
+        120,
+        35,
+        42,
+        8
+      ]
+    },
+    {
+      "id": "task-3",
+      "name": "四个任务同宽证据框",
+      "bounds": [
+        176,
+        35,
+        55,
+        73
+      ]
+    },
+    {
+      "id": "task-tab-3",
+      "name": "任务框上沿折角蓝签",
+      "bounds": [
+        176,
+        35,
+        42,
+        8
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "底部核心问题的通栏浅框",
+      "bounds": [
+        8,
+        111,
+        226,
+        15
+      ]
+    },
+    {
+      "id": "closing-tag",
+      "name": "底部左端深蓝竖签",
+      "bounds": [
+        8,
+        111,
+        17,
+        15
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "lead",
+        "task-0",
+        "task-tab-0",
+        "task-1",
+        "task-tab-1",
+        "task-2",
+        "task-tab-2",
+        "task-3",
+        "task-tab-3",
+        "closing",
+        "closing-tag"
+      ],
+      "relationship": "上方四枚折角签分别领起任务。四图沿同一顶线排齐，图下说明各自成组。页脚一枚深蓝竖签领起跨栏总结。"
+    }
+  ],
+  "visual_balance": "上方四枚折角签分别领起任务。四图沿同一顶线排齐，图下说明各自成组。页脚一枚深蓝竖签领起跨栏总结。",
+  "has_picture_slots": true
+}

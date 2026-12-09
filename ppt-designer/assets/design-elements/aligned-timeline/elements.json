@@ -1,0 +1,182 @@
+{
+  "id": "aligned-timeline",
+  "name": "六阶段轴与两组三联证据",
+  "source": "../../../references/after-style/aligned-timeline.jpg",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 850,
+    "height": 478,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "截图中图形与图位按像素近似量取。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        77,
+        285,
+        109,
+        105
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        207,
+        285,
+        99,
+        105
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        323,
+        285,
+        91,
+        105
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        460,
+        285,
+        104,
+        105
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        580,
+        285,
+        105,
+        105
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        695,
+        285,
+        115,
+        105
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "headline-wash",
+      "name": "浅红居中渐隐底带",
+      "bounds": [
+        43,
+        58,
+        773,
+        34
+      ],
+      "role": "横跨标题下方，浅红在中央聚焦"
+    },
+    {
+      "id": "stage-frames",
+      "name": "六个独立阶段框",
+      "bounds": [
+        43,
+        104,
+        774,
+        101
+      ],
+      "role": "六框沿横轴对齐"
+    },
+    {
+      "id": "stage-heads",
+      "name": "五蓝一红阶段色头",
+      "bounds": [
+        43,
+        104,
+        774,
+        33
+      ],
+      "role": "前五阶段统一蓝底，末段强调为红"
+    },
+    {
+      "id": "timeline-shaft",
+      "name": "蓝色右指时间轴",
+      "bounds": [
+        43,
+        240,
+        773,
+        7
+      ],
+      "role": "细轴沿阶段节点横贯整页"
+    },
+    {
+      "id": "year-disks",
+      "name": "时间轴节点",
+      "bounds": [
+        97,
+        237,
+        666,
+        12
+      ],
+      "role": "节点与上方阶段框居中对齐"
+    },
+    {
+      "id": "upward-arrows",
+      "name": "时间节点上指箭头",
+      "bounds": [
+        89,
+        216,
+        682,
+        27
+      ],
+      "role": "箭头从圆点上方指向卡片"
+    },
+    {
+      "id": "vertical-evidence-tags",
+      "name": "两枚竖向蓝底图组签",
+      "bounds": [
+        43,
+        277,
+        411,
+        117
+      ],
+      "role": "分别贴两组三图左侧"
+    },
+    {
+      "id": "bottom-takeaway",
+      "name": "深蓝结论底带",
+      "bounds": [
+        43,
+        400,
+        773,
+        35
+      ],
+      "role": "对齐起止边界，承托整页结论"
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "stage-frames",
+        "timeline-shaft",
+        "upward-arrows",
+        "year-disks"
+      ],
+      "relationship": "每个节点、上指箭头和阶段框中心在同一条竖线上。末段沿用同款构造，通过换红强调。"
+    }
+  ],
+  "visual_balance": "以阶段轴贯穿页宽，以红色末段框作为主要强调。"
+}

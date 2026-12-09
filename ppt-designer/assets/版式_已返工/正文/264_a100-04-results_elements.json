@@ -1,0 +1,159 @@
+{
+  "id": "a100-04-results",
+  "name": "蓝红双胶囊与七证书横列",
+  "source_asset": "A100.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        15,
+        70,
+        39,
+        43
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        57,
+        70,
+        39,
+        43
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        99,
+        70,
+        39,
+        43
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        141,
+        70,
+        39,
+        43
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        183,
+        70,
+        39,
+        43
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "通栏蓝色页眉",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "通栏提要浅框",
+      "bounds": [
+        8,
+        18,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "tag-0",
+      "name": "两枚分色胶囊签",
+      "bounds": [
+        11,
+        35,
+        51,
+        8
+      ]
+    },
+    {
+      "id": "tag-1",
+      "name": "两枚分色胶囊签",
+      "bounds": [
+        11,
+        46,
+        51,
+        8
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "五份文件共用的大浅框",
+      "bounds": [
+        8,
+        60,
+        226,
+        57
+      ]
+    },
+    {
+      "id": "tab",
+      "name": "证据框上方居中浅蓝签",
+      "bounds": [
+        98,
+        59,
+        46,
+        7
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "通栏深蓝结论带",
+      "bounds": [
+        0,
+        120,
+        242,
+        12
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "tag-0",
+        "tag-1",
+        "evidence",
+        "tab",
+        "closing"
+      ],
+      "relationship": "上方蓝红胶囊区分两段说明，中央五份文件在同一浅边框内等高排列，底部蓝带统一收住。"
+    }
+  ],
+  "visual_balance": "上方蓝红胶囊区分两段说明，中央五份文件在同一浅边框内等高排列，底部蓝带统一收住。",
+  "has_picture_slots": true
+}

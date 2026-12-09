@@ -1,0 +1,86 @@
+{
+  "id": "a078-03-cover",
+  "name": "顶端圆角签与底部深蓝信息区",
+  "source_asset": "A078.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按修改后对应子页预览估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "head",
+      "name": "顶部下圆角题签",
+      "bounds": [
+        66,
+        0,
+        110,
+        10
+      ]
+    },
+    {
+      "id": "title",
+      "name": "居中两行标题位置",
+      "bounds": [
+        15,
+        27,
+        212,
+        31
+      ]
+    },
+    {
+      "id": "subtitle",
+      "name": "内容行与局部强调",
+      "bounds": [
+        48,
+        66,
+        146,
+        5
+      ]
+    },
+    {
+      "id": "name",
+      "name": "圆角分区标签",
+      "bounds": [
+        89,
+        78,
+        64,
+        10
+      ]
+    },
+    {
+      "id": "base",
+      "name": "深蓝底屏",
+      "bounds": [
+        0,
+        93,
+        242,
+        41
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "head",
+        "title",
+        "subtitle",
+        "name",
+        "base"
+      ],
+      "relationship": "页面顶部的窄蓝题签与底部深蓝信息台形成呼应，中部为居中标题和圆角姓名牌。"
+    }
+  ],
+  "visual_balance": "页面顶部的窄蓝题签与底部深蓝信息台形成呼应，中部为居中标题和圆角姓名牌。"
+}

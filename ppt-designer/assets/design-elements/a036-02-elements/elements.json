@@ -1,0 +1,76 @@
+{
+  "id": "a036-02-elements",
+  "name": "浅灰封面板与斜边蓝线",
+  "source_asset": "A036.02",
+  "also_seen_in": [
+    "A048.02"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后页截图近似估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        0,
+        0,
+        261,
+        148
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "white-main-panel",
+      "name": "浅白标题正文面",
+      "bounds": [
+        16,
+        30,
+        229,
+        56
+      ]
+    },
+    {
+      "id": "sloped-title-line",
+      "name": "斜边浅蓝衬片",
+      "bounds": [
+        10,
+        86,
+        241,
+        7
+      ]
+    },
+    {
+      "id": "blue-lead-pill",
+      "name": "蓝色负责人小胶囊",
+      "bounds": [
+        88,
+        98,
+        50,
+        11
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "white-main-panel",
+        "sloped-title-line",
+        "blue-lead-pill"
+      ],
+      "relationship": "保留参考页局部标签与其证据区的关联。"
+    }
+  ],
+  "visual_balance": "主要图位留为矩形，蓝色集中于页眉、栏签和收束。"
+}

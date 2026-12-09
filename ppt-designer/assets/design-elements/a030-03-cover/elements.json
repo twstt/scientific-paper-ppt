@@ -1,0 +1,62 @@
+{
+  "id": "a030-03-cover",
+  "name": "白底蓝字与缺口页脚",
+  "source_asset": "A030.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按原图中对应子页估算坐标。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        0,
+        0,
+        261,
+        148
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-notched-footer",
+      "name": "带中心缺口的蓝色页脚",
+      "bounds": [
+        0,
+        142,
+        261,
+        6
+      ]
+    },
+    {
+      "id": "nameplate",
+      "name": "居中蓝色署名胶囊",
+      "bounds": [
+        100,
+        96,
+        62,
+        12
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-notched-footer",
+        "nameplate"
+      ],
+      "relationship": "采用截图中同组对齐与相邻栏宽。"
+    }
+  ],
+  "visual_balance": "深蓝标记标题与小组，主体证据图保留空心矩形框。"
+}

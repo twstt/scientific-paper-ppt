@@ -1,0 +1,240 @@
+{
+  "id": "a092-02-target",
+  "name": "三栏图证与六格底签",
+  "source_asset": "A092.02",
+  "also_seen_in": [
+    "A092.04"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        91,
+        55,
+        22
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        86,
+        63,
+        70,
+        45
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        176,
+        91,
+        55,
+        22
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉双蓝竖标与浅底",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅边提要框",
+      "bounds": [
+        8,
+        18,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "area-0",
+      "name": "三块独立图文面板",
+      "bounds": [
+        8,
+        40,
+        62,
+        76
+      ]
+    },
+    {
+      "id": "title-0",
+      "name": "分区浅色标题底",
+      "bounds": [
+        8,
+        40,
+        62,
+        8
+      ]
+    },
+    {
+      "id": "area-1",
+      "name": "三块独立图文面板",
+      "bounds": [
+        78,
+        40,
+        86,
+        76
+      ]
+    },
+    {
+      "id": "title-1",
+      "name": "分区浅色标题底",
+      "bounds": [
+        78,
+        40,
+        86,
+        8
+      ]
+    },
+    {
+      "id": "area-2",
+      "name": "三块独立图文面板",
+      "bounds": [
+        172,
+        40,
+        62,
+        76
+      ]
+    },
+    {
+      "id": "title-2",
+      "name": "分区浅色标题底",
+      "bounds": [
+        172,
+        40,
+        62,
+        8
+      ]
+    },
+    {
+      "id": "pill-0",
+      "name": "两端证据入场蓝胶囊",
+      "bounds": [
+        14,
+        78,
+        50,
+        7
+      ]
+    },
+    {
+      "id": "pill-1",
+      "name": "两端证据入场蓝胶囊",
+      "bounds": [
+        178,
+        78,
+        50,
+        7
+      ]
+    },
+    {
+      "id": "closing-0",
+      "name": "六枚浅蓝结论短卡",
+      "bounds": [
+        8,
+        119,
+        36,
+        10
+      ]
+    },
+    {
+      "id": "closing-1",
+      "name": "六枚浅蓝结论短卡",
+      "bounds": [
+        46,
+        119,
+        36,
+        10
+      ]
+    },
+    {
+      "id": "closing-2",
+      "name": "六枚浅蓝结论短卡",
+      "bounds": [
+        84,
+        119,
+        36,
+        10
+      ]
+    },
+    {
+      "id": "closing-3",
+      "name": "六枚浅蓝结论短卡",
+      "bounds": [
+        122,
+        119,
+        36,
+        10
+      ]
+    },
+    {
+      "id": "closing-4",
+      "name": "六枚浅蓝结论短卡",
+      "bounds": [
+        160,
+        119,
+        36,
+        10
+      ]
+    },
+    {
+      "id": "closing-5",
+      "name": "六枚浅蓝结论短卡",
+      "bounds": [
+        198,
+        119,
+        36,
+        10
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "area-0",
+        "title-0",
+        "area-1",
+        "title-1",
+        "area-2",
+        "title-2",
+        "pill-0",
+        "pill-1",
+        "closing-0",
+        "closing-1",
+        "closing-2",
+        "closing-3",
+        "closing-4",
+        "closing-5"
+      ],
+      "relationship": "左右证据板围住中央宽图，浅红顶签将视线引向中间。页脚六枚浅蓝标签与三段图证的横向结构呼应。"
+    }
+  ],
+  "visual_balance": "左右证据板围住中央宽图，浅红顶签将视线引向中间。页脚六枚浅蓝标签与三段图证的横向结构呼应。",
+  "has_picture_slots": true
+}

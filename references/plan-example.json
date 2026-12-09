@@ -1,0 +1,84 @@
+{
+  "source": "George et al., Nature Communications 17, 4803 (2026), doi:10.1038/s41467-026-71468-y；此为单页示例",
+  "expected_result_pages": 1,
+  "slides": [
+    {
+      "page": 1,
+      "kind": "result",
+      "chapter": "研究结果",
+      "basis": {
+        "id": "A055.01",
+        "svg": "assets/design-elements/a055-01-control/elements.svg",
+        "observation": "study-all-albums.csv / A055.01",
+        "structure": "以对照类 SVG 为基底，保留主区与辅助区层级；此文件仅展示填表方法"
+      },
+      "groups": [
+        {
+          "claim": "LNA 修饰组的终点肿瘤重量低于未修饰组。",
+          "mode": "paraphrase",
+          "source": "Results；Fig. 3d 及图注",
+          "boundary": "OVCAR8 裸鼠，每组 7 只；动物模型",
+          "figures": [
+            {
+              "panel": "Fig. 3d",
+              "original": true,
+              "source": "PDF p.7，Fig. 3d",
+              "role": "主要定量证据",
+              "comparison": "siCont-LNA、siFXR1、siFXR1-LNA",
+              "priority": "primary",
+              "contribution": "比较终点肿瘤重量",
+              "must_read": "三组名称、重量单位和显著性标记",
+              "box": [
+                0.08,
+                0.24,
+                0.4,
+                0.46
+              ],
+              "asset": "images/crop-fig-3d.png"
+            }
+          ],
+          "id": "tumor_endpoint"
+        }
+      ],
+      "layout": {
+        "focal": "终点瘤重主图",
+        "relationship": "同一比较的图和结论就近",
+        "skeleton": "主证据区配合结论区",
+        "adaptation": "将结论放在靠近实际原图的位置，按原图比例分配空间",
+        "if_sparse": "先收紧图文间距；仅在核对来源后补具有独立价值的体内证据",
+        "if_crowded": "保留终点主图与单位，优先移除重复结论或可选图",
+        "spacing": "同组图与结论间隔小于本组与其他实验间隔",
+        "reading_order": [
+          "tumor_endpoint",
+          "组内结论"
+        ],
+        "regions": [
+          {
+            "purpose": "原始定量主图",
+            "box": [
+              0.08,
+              0.24,
+              0.4,
+              0.46
+            ]
+          },
+          {
+            "purpose": "原文结论和比较范围",
+            "box": [
+              0.52,
+              0.26,
+              0.35,
+              0.31
+            ]
+          }
+        ],
+        "focal_panels": [
+          "Fig. 3d"
+        ]
+      }
+    }
+  ],
+  "pilot_pages": [
+    1
+  ]
+}

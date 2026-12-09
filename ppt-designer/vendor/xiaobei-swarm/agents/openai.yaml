@@ -1,0 +1,8 @@
+interface:
+  display_name: "小北在读研 · PowerPoint 蜂群绘图"
+  short_description: "多 Agent 蜂群协同操作 PowerPoint，逐层重建可编辑科研图"
+  brand_color: "#2563EB"
+  default_prompt: "用 $xiaobei-skill-rebuild-image-in-powerpoint-swarm 启动蜂群模式，在 PowerPoint 里协同重绘这张参考图。保留原图的分区、文字和箭头关系，交付可继续编辑的 PPT。"
+
+policy:
+  allow_implicit_invocation: true

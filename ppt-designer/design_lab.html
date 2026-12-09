@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>PPT 设计工作台（蓝白风格）</title>
+<style>
+  :root{
+    /* 蓝白风格色板 —— 唯一风格 */
+    --navy:#13294A; --blue:#2A78C8; --blue-l1:#A3B4C8; --blue-l2:#D2D9DE; --blue-l3:#F0F2F4;
+    --white:#FFFFFF; --ink:#16212B; --ink2:#4E5A65; --ink3:#7A8590; --red:#B5402F;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#2B2F33;font-family:"Microsoft YaHei",sans-serif;padding:24px;}
+  h1{color:#E8ECEF;font-size:18px;margin-bottom:4px;}
+  .sub{color:#9AA6AF;font-size:12px;margin-bottom:20px;}
+  .label{color:#E8ECEF;font-size:14px;font-weight:bold;margin:26px 0 8px;}
+  /* 页面画布：1280×720 设计稿，0.72 缩放显示 */
+  .frame{width:922px;height:518px;overflow:hidden;border:1px solid #555;margin-bottom:8px;background:#fff;}
+  .page{width:1280px;height:720px;transform:scale(0.72);transform-origin:top left;background:#fff;position:relative;}
+  /* ---- 色板 ---- */
+  .swatches{display:flex;gap:10px;flex-wrap:wrap;}
+  .sw{width:150px;border-radius:6px;overflow:hidden;background:#fff;}
+  .sw .c{height:44px;}
+  .sw .t{padding:6px 8px;font-size:11px;color:#333;line-height:1.5;}
+  /* ---- 封面（白底极简：大标题居中 + 汇报人/日期右下） ---- */
+  .cover-title{position:absolute;top:300px;width:100%;text-align:center;color:var(--ink);font-size:44px;font-weight:bold;letter-spacing:3px;}
+  .cover-presenter{position:absolute;right:40px;top:548px;color:var(--ink);font-size:18px;border:1px solid var(--blue-l2);border-radius:20px;padding:10px 32px;}
+  .cover-date{position:absolute;right:40px;top:610px;color:var(--ink2);font-size:16px;}
+  /* ---- 目录 ---- */
+  .toc-title{position:absolute;left:64px;top:64px;font-size:26px;font-weight:bold;color:var(--ink);}
+  .toc-rule{position:absolute;left:64px;top:106px;width:120px;height:4px;background:var(--blue);}
+  .toc-item{position:absolute;left:64px;width:1152px;display:flex;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid #EDF0F2;}
+  .toc-no{width:52px;height:52px;border-radius:12px;background:var(--blue-l3);color:var(--blue);font-size:20px;font-weight:bold;display:flex;align-items:center;justify-content:center;}
+  .toc-name{font-size:19px;font-weight:bold;color:var(--ink);}
+  /* ---- 正文页：博主式简洁页头（只有当前章节） ---- */
+  .hdr{position:absolute;top:0;left:0;width:1280px;height:70px;background:#fff;}
+  .hdr-chap{position:absolute;left:40px;top:18px;background:var(--navy);color:#fff;font-size:13px;font-weight:bold;border-radius:14px;padding:6px 18px;}
+  .hdr-title{position:absolute;left:176px;top:16px;color:var(--ink);font-size:20px;font-weight:bold;}
+  .hdr-note{position:absolute;right:40px;top:26px;color:var(--ink3);font-size:11px;}
+  .hdr-rule{position:absolute;left:0;top:64px;width:1280px;height:6px;background:var(--navy);}
+  .body-demo{position:absolute;left:40px;top:96px;width:1200px;}
+  .demo-conclusion{width:100%;height:56px;border:1px solid #CCC;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--ink);background:#fff;}
+  u.red{text-decoration:none;border-bottom:2px solid var(--red);color:var(--red);font-weight:bold;padding-bottom:1px;}
+  .demo-cols{display:flex;gap:52px;margin-top:32px;}
+  .demo-fig{width:65%;height:400px;background:#F4F6F8;border:1px solid #D9DEE3;border-radius:4px;padding:16px;color:var(--ink3);font-size:12px;}
+  .demo-fig .figblock{background:#E5E9EC;border-radius:3px;margin-top:12px;padding:10px;color:var(--ink2);font-size:12px;font-weight:bold;}
+  .demo-fig .ph{height:22px;background:#D2D9DE;border-radius:2px;margin-top:10px;}
+  .demo-points{flex:1;display:flex;flex-direction:column;gap:28px;}
+  .pt{display:flex;gap:14px;}
+  .pt-num{width:34px;height:34px;border-radius:50%;border:1.5px dashed var(--blue);background:#fff;color:var(--blue);font-weight:bold;font-size:15px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .pt-pill{display:inline-block;background:var(--blue);color:#fff;font-size:13px;font-weight:bold;border-radius:15px;padding:6px 0;width:150px;text-align:center;}
+  .pt p{font-size:12.5px;color:var(--ink);line-height:1.65;margin-top:8px;}
+  .pageno{position:absolute;right:40px;bottom:12px;color:var(--ink3);font-size:10px;}
+</style>
+</head>
+<body>
+<h1>PPT 设计工作台</h1>
+<div class="sub">蓝白风格（唯一风格） · 1280×720 · 边说边改，此处数值即最终 SVG 参数</div>
+
+<div class="label">① 色板（全 skill 唯一色板）</div>
+<div class="swatches">
+  <div class="sw"><div class="c" style="background:#13294A"></div><div class="t">主深蓝 #13294A<br>标题条/主视觉</div></div>
+  <div class="sw"><div class="c" style="background:#2A78C8"></div><div class="t">中蓝 #2A78C8<br>胶囊/时间轴/圆圈</div></div>
+  <div class="sw"><div class="c" style="background:#A3B4C8"></div><div class="t">浅蓝 #A3B4C8<br>深底次级文字</div></div>
+  <div class="sw"><div class="c" style="background:#D2D9DE"></div><div class="t">灰蓝 #D2D9DE<br>占位块</div></div>
+  <div class="sw"><div class="c" style="background:#F0F2F4"></div><div class="t">浅底 #F0F2F4<br>浅色容器</div></div>
+  <div class="sw"><div class="c" style="background:#16212B"></div><div class="t">墨 #16212B<br>主文字</div></div>
+  <div class="sw"><div class="c" style="background:#B5402F"></div><div class="t">红 #B5402F<br>唯一强调 ≤3处/屏</div></div>
+</div>
+
+<div class="label">② 封面（白底极简：大标题居中 + 汇报人/日期右下）</div>
+<div class="frame"><div class="page">
+  <div class="cover-title">III 型超敏反应</div>
+  <div class="cover-presenter">汇报人：张三</div>
+  <div class="cover-date">2026 年 12 月</div>
+</div></div>
+
+<div class="label">③ 目录（正常设置：编号胶囊 + 章名 + 小节）</div>
+<div class="frame"><div class="page">
+  <div class="toc-title">目 录</div>
+  <div class="toc-rule"></div>
+  <div class="toc-item" style="top:150px"><div class="toc-no">01</div><div class="toc-name">基本概念</div></div>
+  <div class="toc-item" style="top:270px"><div class="toc-no">02</div><div class="toc-name">发生机制</div></div>
+  <div class="toc-item" style="top:390px"><div class="toc-no">03</div><div class="toc-name">常见疾病</div></div>
+  <div class="toc-item" style="top:510px"><div class="toc-no">04</div><div class="toc-name">诊断与防治</div></div>
+</div></div>
+
+<div class="label">④ 正文页（博主式简洁页头：章节胶囊 + 标题 + 全宽粗线）——以「2.3 IC 的沉积与损伤」为例</div>
+<div class="frame"><div class="page">
+  <div class="hdr">
+    <div class="hdr-chap">02 发生机制</div>
+    <div class="hdr-title">2.3 免疫复合物的沉积与损伤</div>
+    <div class="hdr-note">免疫学课堂 · III 型超敏反应</div>
+    <div class="hdr-rule"></div>
+  </div>
+  <div class="body-demo">
+    <div class="demo-conclusion">III 型超敏反应的核心是<u class="red">中等大小免疫复合物沉积</u>，损伤来自补体激活与<u class="red">中性粒细胞浸润</u></div>
+    <div class="demo-cols">
+      <div class="demo-fig">示意图占位：IC 沉积 → 补体激活 → 中性粒细胞浸润
+        <div class="figblock">a. IC 沉积于肾小球基底膜<div class="ph"></div><div class="ph" style="width:85%"></div></div>
+        <div class="figblock">b. 补体经典途径激活级联<div class="ph"></div><div class="ph" style="width:78%"></div></div>
+        <div class="figblock">c. 中性粒细胞"无效吞噬" → 纤维素样坏死<div class="ph"></div><div class="ph" style="width:90%"></div></div>
+      </div>
+      <div class="demo-points">
+        <div class="pt"><div class="pt-num">1</div><div><span class="pt-pill">IC 的形成前提</span><p>持续性感染、自身抗原或反复吸入抗原使<span style="color:var(--red);font-weight:bold">抗原持续存在</span>，IC 大量形成而未被清除</p></div></div>
+        <div class="pt"><div class="pt-num">2</div><div><span class="pt-pill">沉积的关键</span><p>抗原:抗体近等价带形成 <span style="color:var(--red);font-weight:bold">19S–22S 中等大小 IC</span>，嵌于血流高湍流处基底膜</p></div></div>
+        <div class="pt"><div class="pt-num">3</div><div><span class="pt-pill">损伤的执行者</span><p>C3a/C5a 趋化中性粒细胞聚集，无效吞噬释放<span style="color:var(--red);font-weight:bold">溶酶体酶</span>致组织坏死</p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pageno">设计稿 · P.03</div>
+</div></div>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+{
+  "id": "a092-04-fusion",
+  "name": "双层图组与右侧回折箭头",
+  "source_asset": "A092.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        9,
+        43,
+        25,
+        22
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        9,
+        87,
+        25,
+        22
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        43,
+        54,
+        47,
+        17
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        94,
+        54,
+        54,
+        17
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        43,
+        90,
+        47,
+        20
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        94,
+        90,
+        54,
+        20
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "双蓝竖标与浅色页眉",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏提要浅框",
+      "bounds": [
+        8,
+        18,
+        226,
+        16
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "上下两组协同证据浅框",
+      "bounds": [
+        39,
+        40,
+        114,
+        76
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "深蓝分区栏眉",
+      "bounds": [
+        40,
+        76,
+        112,
+        8
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "右端独立说明浅框",
+      "bounds": [
+        158,
+        54,
+        74,
+        51
+      ]
+    },
+    {
+      "id": "right-title",
+      "name": "深蓝分区栏眉",
+      "bounds": [
+        160,
+        54,
+        70,
+        8
+      ]
+    },
+    {
+      "id": "note",
+      "name": "右区并列说明底",
+      "bounds": [
+        160,
+        67,
+        70,
+        15
+      ]
+    },
+    {
+      "id": "loop",
+      "name": "沿外沿回转的蓝色连接线",
+      "bounds": [
+        151,
+        39,
+        75,
+        83
+      ]
+    },
+    {
+      "id": "left-arrow",
+      "name": "左侧两图之间竖向蓝箭",
+      "bounds": [
+        17,
+        67,
+        11,
+        17
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "深蓝分区栏眉",
+      "bounds": [
+        39,
+        117,
+        114,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "evidence",
+        "middle",
+        "notes",
+        "right-title",
+        "note",
+        "loop",
+        "left-arrow",
+        "closing"
+      ],
+      "relationship": "左侧一对小图与中部两层双图组成对照，右边浅蓝说明由外沿回线接入，形成上下循环。"
+    }
+  ],
+  "visual_balance": "左侧一对小图与中部两层双图组成对照，右边浅蓝说明由外沿回线接入，形成上下循环。",
+  "has_picture_slots": true
+}

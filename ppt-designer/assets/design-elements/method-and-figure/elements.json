@@ -1,0 +1,440 @@
+{
+  "id": "method-and-figure",
+  "name": "研究方法与示意图",
+  "source": "../../../references/after-style/method-and-figure.jpg",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 855,
+    "height": 480,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "位置根据截图手工测量。颜色为截图取样和近似值。",
+  "slots": [
+    {
+      "id": "title",
+      "bounds": [
+        24,
+        8,
+        470,
+        36
+      ]
+    },
+    {
+      "id": "header-copy",
+      "bounds": [
+        62,
+        66,
+        710,
+        28
+      ]
+    },
+    {
+      "id": "intro-copy",
+      "bounds": [
+        108,
+        103,
+        640,
+        26
+      ]
+    },
+    {
+      "id": "method-copy-and-flow",
+      "bounds": [
+        26,
+        145,
+        449,
+        311
+      ]
+    },
+    {
+      "id": "right-figure",
+      "bounds": [
+        489,
+        145,
+        351,
+        311
+      ],
+      "style": "保留图件自身轮廓，周围留白"
+    }
+  ],
+  "elements": [
+    {
+      "id": "header-rule",
+      "name": "标题细线",
+      "bounds": [
+        23,
+        47.5,
+        811,
+        3
+      ],
+      "stroke": "#185348",
+      "line_width": 3,
+      "role": "隔开标题和主题色带"
+    },
+    {
+      "id": "header-band",
+      "name": "横向渐变色带",
+      "bounds": [
+        0,
+        63,
+        855,
+        35
+      ],
+      "fill": {
+        "type": "linear-gradient",
+        "direction": "left-to-right",
+        "stops": [
+          [
+            0,
+            "#0F584A"
+          ],
+          [
+            0.43,
+            "#287265"
+          ],
+          [
+            0.68,
+            "#4D847B"
+          ],
+          [
+            1,
+            "#FFFFFF"
+          ]
+        ]
+      },
+      "role": "承托页内主题"
+    },
+    {
+      "id": "double-chevron",
+      "name": "双燕尾符号",
+      "bounds": [
+        27,
+        72,
+        25,
+        16
+      ],
+      "fill": [
+        "#9FC6BC",
+        "#B1D2CA"
+      ],
+      "opacity": [
+        0.46,
+        0.69
+      ],
+      "role": "置于色带内左端，引向主题文字"
+    },
+    {
+      "id": "intro-band",
+      "name": "浅粉过渡底带",
+      "bounds": [
+        0,
+        102,
+        855,
+        29
+      ],
+      "fill": {
+        "type": "linear-gradient",
+        "direction": "left-to-right",
+        "stops": [
+          [
+            0,
+            "#FFFFFF"
+          ],
+          [
+            0.52,
+            "#FBF2F1"
+          ],
+          [
+            1,
+            "#FFFFFF"
+          ]
+        ]
+      },
+      "role": "为页眉与正文之间的导语提供弱底色"
+    },
+    {
+      "id": "method-outline",
+      "name": "方法区浅描边",
+      "bounds": [
+        26,
+        145,
+        449,
+        311
+      ],
+      "stroke": "#EDF0EE",
+      "line_width": 1,
+      "role": "限定左栏范围"
+    },
+    {
+      "id": "folded-tab",
+      "name": "折角页签",
+      "bounds": [
+        15,
+        132,
+        106,
+        37
+      ],
+      "fill": [
+        "#115B4B",
+        "#0A4036"
+      ],
+      "role": "压在左栏上沿，右上半圆角，左下有深色折边"
+    },
+    {
+      "id": "grouping-brackets",
+      "name": "细括线",
+      "bounds": [
+        122,
+        220,
+        113,
+        113
+      ],
+      "stroke": "#6A9A91",
+      "line_width": 1,
+      "role": "连接输入与竖排模块，并把同列模块归组"
+    },
+    {
+      "id": "input-tag",
+      "name": "浅绿输入标签",
+      "bounds": [
+        43,
+        261,
+        79,
+        30
+      ],
+      "fill": "#DEF9F4",
+      "stroke": "#C3ECE3",
+      "role": "置于流程起点"
+    },
+    {
+      "id": "stacked-cards",
+      "name": "纵向三小框",
+      "bounds": [
+        156,
+        207,
+        63,
+        137
+      ],
+      "fill": "#FFFFFF",
+      "stroke": "#EFF1EF",
+      "instances": [
+        [
+          156,
+          207,
+          63,
+          24
+        ],
+        [
+          156,
+          264,
+          63,
+          24
+        ],
+        [
+          156,
+          320,
+          63,
+          24
+        ]
+      ],
+      "role": "以等宽和基线排列归组"
+    },
+    {
+      "id": "paired-vertical-arrows",
+      "name": "上下细箭头对",
+      "bounds": [
+        178,
+        237,
+        17,
+        78
+      ],
+      "fill": "#185D4F",
+      "role": "放在三框之间，表示相邻层关系"
+    },
+    {
+      "id": "green-flow-arrows",
+      "name": "绿色短箭头",
+      "bounds": [
+        241,
+        238,
+        16,
+        76
+      ],
+      "fill": "#185D4F",
+      "role": "连接左侧纵向分组与双项模块"
+    },
+    {
+      "id": "dashed-boundary",
+      "name": "细红虚线框",
+      "bounds": [
+        259,
+        215,
+        92,
+        122
+      ],
+      "stroke": "#C7423E",
+      "line_width": 1,
+      "dash": [
+        3,
+        2
+      ],
+      "role": "将一对相关项圈成一组"
+    },
+    {
+      "id": "pink-cards",
+      "name": "两片浅红底板",
+      "bounds": [
+        267,
+        230,
+        76,
+        91
+      ],
+      "fill": "#F9E5E6",
+      "stroke": "#E9B0AE",
+      "instances": [
+        [
+          267,
+          230,
+          76,
+          30
+        ],
+        [
+          267,
+          291,
+          76,
+          30
+        ]
+      ],
+      "role": "放入虚线框，承托同级内容"
+    },
+    {
+      "id": "plus-marker",
+      "name": "连接加号",
+      "bounds": [
+        296,
+        266,
+        19,
+        19
+      ],
+      "fill": "#B9100E",
+      "role": "位于两片底板之间，表达组合"
+    },
+    {
+      "id": "red-output-arrow",
+      "name": "红色输出短箭头",
+      "bounds": [
+        346,
+        268,
+        19,
+        16
+      ],
+      "fill": "#BD1916",
+      "role": "从虚线组接向输出节点"
+    },
+    {
+      "id": "output-oval",
+      "name": "深绿椭圆节点",
+      "bounds": [
+        366,
+        250,
+        96,
+        52
+      ],
+      "fill": "#0E5849",
+      "role": "流程终点，用实色建立强调"
+    },
+    {
+      "id": "methods-band",
+      "name": "薄荷色承托条",
+      "bounds": [
+        27,
+        358,
+        447,
+        97
+      ],
+      "fill": {
+        "type": "linear-gradient",
+        "direction": "left-to-right",
+        "stops": [
+          [
+            0,
+            "#EBFCF9"
+          ],
+          [
+            0.72,
+            "#F3FCFA"
+          ],
+          [
+            1,
+            "#FFFFFF"
+          ]
+        ]
+      },
+      "role": "承托方法短语和补充说明"
+    },
+    {
+      "id": "bullet-dots",
+      "name": "三枚并列圆点",
+      "bounds": [
+        65.7,
+        373.7,
+        258.6,
+        8.6
+      ],
+      "fill": "#112E29",
+      "role": "分隔承托条中的三个并列条目"
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header-rule",
+        "header-band",
+        "double-chevron",
+        "intro-band"
+      ],
+      "relationship": "细线在上，色带在下，双燕尾嵌在色带内。"
+    },
+    {
+      "elements": [
+        "method-outline",
+        "folded-tab"
+      ],
+      "relationship": "页签压住方法区左上边缘，深色折边向下略露。"
+    },
+    {
+      "elements": [
+        "input-tag",
+        "grouping-brackets",
+        "stacked-cards",
+        "paired-vertical-arrows",
+        "green-flow-arrows"
+      ],
+      "relationship": "由浅色输入沿细括线进入纵向组，再沿短箭头向右读。"
+    },
+    {
+      "elements": [
+        "dashed-boundary",
+        "pink-cards",
+        "plus-marker",
+        "red-output-arrow",
+        "output-oval"
+      ],
+      "relationship": "虚线包住两项和加号，箭头从组的右侧接向深色输出节点。"
+    },
+    {
+      "elements": [
+        "methods-band",
+        "bullet-dots"
+      ],
+      "relationship": "浅底贴左栏下沿，三个圆点沿同一基线等距排布。"
+    }
+  ],
+  "visual_balance": "页眉深绿建立统一层级。正文左栏用小尺寸元素表达关系。右栏大图提供主要视觉重量。暗红只标左栏的组合与输出方向。"
+}

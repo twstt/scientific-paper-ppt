@@ -1,0 +1,62 @@
+{
+  "id": "a043-03-cover",
+  "name": "校园主图封面与蓝色两翼",
+  "source_asset": "A043.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按来源中独立页或合图对应子页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        0,
+        0,
+        261,
+        148
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-cover-wings",
+      "name": "两侧蓝色上扬弧翼",
+      "bounds": [
+        0,
+        49,
+        261,
+        63
+      ]
+    },
+    {
+      "id": "bottom-arc-rim",
+      "name": "白蓝双弧页底",
+      "bounds": [
+        0,
+        134,
+        261,
+        14
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-cover-wings",
+        "bottom-arc-rim"
+      ],
+      "relationship": "按参考页恢复图带、色签和分区框对齐。"
+    }
+  ],
+  "visual_balance": "色条辅助定位，图位按矩形留空。"
+}

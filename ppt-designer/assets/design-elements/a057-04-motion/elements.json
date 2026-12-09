@@ -1,0 +1,117 @@
+{
+  "id": "a057-04-motion",
+  "name": "横向五段流程图",
+  "source_asset": "A057.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按合图对应子页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        14,
+        52,
+        44,
+        55
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        62,
+        52,
+        45,
+        55
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        111,
+        52,
+        45,
+        55
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        160,
+        52,
+        44,
+        55
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        208,
+        52,
+        40,
+        55
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "heading",
+      "name": "页眉细线与箭头",
+      "bounds": [
+        0,
+        3,
+        261,
+        13
+      ],
+      "reuse": {
+        "sample": "a057-01-review",
+        "element": "heading"
+      }
+    },
+    {
+      "id": "frames",
+      "name": "浅蓝图文细框",
+      "bounds": [
+        11,
+        22,
+        239,
+        117
+      ]
+    },
+    {
+      "id": "caps",
+      "name": "分区蓝色题签",
+      "bounds": [
+        12,
+        120,
+        38,
+        14
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "heading",
+        "frames",
+        "caps"
+      ],
+      "relationship": "栏目标题和图文分区延续参考页相对位置。"
+    }
+  ],
+  "visual_balance": "深蓝提供分组引导，图位留空。"
+}

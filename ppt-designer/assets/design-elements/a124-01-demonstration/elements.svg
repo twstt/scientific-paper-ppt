@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="134" viewBox="0 0 242 134">
+<g id="header"><path d="M4 4h5v10H4zM7 14.5h227" fill="#154d98" stroke="#154d98" stroke-width=".65"/></g>
+<g id="claim"><path d="M8 29h225v21H8z" fill="#edf4fa"/><path d="M8 29h19v21H8z" fill="#174f99"/></g>
+<g id="caps"><path d="M8 68h51v8H8zm56 0h51v8H64z" fill="#194f95"/><path d="M125 56h30v6h-30zm32 0h30v6h-30zm32 0h30v6h-30z" fill="#dfedf7"/></g>
+<g id="arrow"><path d="M224 55l4 8h-2v57h-4V63h-2z" fill="#447aaf"/></g>
+</svg>

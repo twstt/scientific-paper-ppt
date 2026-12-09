@@ -1,0 +1,104 @@
+{
+  "id": "a134-03-outcomes",
+  "name": "上方结论清单与下方三联图带",
+  "source_asset": "A134.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        74,
+        47,
+        45
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        61,
+        74,
+        98,
+        45
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        162,
+        74,
+        68,
+        45
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header-accent",
+      "name": "左上斜角签与页眉细线",
+      "bounds": [
+        3,
+        3,
+        231,
+        12
+      ]
+    },
+    {
+      "id": "check-dots",
+      "name": "浅蓝内容带上的四枚红点",
+      "bounds": [
+        8,
+        35,
+        224,
+        30
+      ]
+    },
+    {
+      "id": "evidence-caps",
+      "name": "下方一窄一宽的双题带",
+      "bounds": [
+        8,
+        67,
+        225,
+        6
+      ]
+    },
+    {
+      "id": "footer-fold",
+      "name": "右下深蓝折角",
+      "bounds": [
+        226,
+        128,
+        16,
+        6
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header-accent",
+        "check-dots",
+        "evidence-caps",
+        "footer-fold"
+      ],
+      "relationship": "上半页用红点建立纵向阅读，下半页三图由双题带组织，中间图位最宽。"
+    }
+  ],
+  "visual_balance": "上半页用红点建立纵向阅读，下半页三图由双题带组织，中间图位最宽。"
+}

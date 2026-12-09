@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="489" height="275" viewBox="0 0 489 275">
+  <defs><linearGradient id="blue-fade"><stop stop-color="#6DA4D7" stop-opacity="0"/><stop offset="1" stop-color="#1963AD"/></linearGradient><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#E4EDFB"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+  <g id="header-mark"><rect x="14" y="6" width="6" height="18" fill="#193B68"/><rect x="23" y="27" width="450" height="2" fill="#193B68"/></g>
+  <g id="hanging-tab"><path d="M85 35h97l-5 22H90z" fill="#193B68"/></g>
+  <g id="folded-panel-tabs"><path d="M14 130h88v18H14z M247 130h88v18h-88z" fill="#193B68"/><path d="M102 130l5 5h-5z M335 130l5 5h-5z" fill="#0E294D"/></g>
+  <g id="thin-panels"><path d="M78 40h395v83H78z M14 134h226v99H14z M247 134h226v99H247z" fill="none" stroke="#C4C5C8"/></g>
+  <g id="footer"><rect x="14" y="240" width="459" height="21" fill="#193B68"/></g>
+</svg>

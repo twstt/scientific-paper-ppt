@@ -1,0 +1,166 @@
+{
+  "id": "a070-04-timeline",
+  "name": "中轴贯穿的研究时间线",
+  "source_asset": "A070.04",
+  "also_seen_in": [
+    "A070.01",
+    "A070.02"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应子页预览估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "header",
+      "name": "章节识别线与页眉标记",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "box-0",
+      "name": "浅色分区",
+      "bounds": [
+        10,
+        41,
+        52,
+        15
+      ]
+    },
+    {
+      "id": "box-1",
+      "name": "浅色分区",
+      "bounds": [
+        10,
+        71,
+        52,
+        16
+      ]
+    },
+    {
+      "id": "box-2",
+      "name": "浅色分区",
+      "bounds": [
+        64,
+        25,
+        52,
+        28
+      ]
+    },
+    {
+      "id": "box-3",
+      "name": "浅色分区",
+      "bounds": [
+        64,
+        86,
+        52,
+        26
+      ]
+    },
+    {
+      "id": "box-4",
+      "name": "浅色分区",
+      "bounds": [
+        118,
+        41,
+        52,
+        15
+      ]
+    },
+    {
+      "id": "box-5",
+      "name": "浅色分区",
+      "bounds": [
+        118,
+        71,
+        52,
+        16
+      ]
+    },
+    {
+      "id": "box-6",
+      "name": "浅色分区",
+      "bounds": [
+        172,
+        25,
+        52,
+        28
+      ]
+    },
+    {
+      "id": "box-7",
+      "name": "浅色分区",
+      "bounds": [
+        172,
+        86,
+        52,
+        26
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "色签及引导箭",
+      "bounds": [
+        8,
+        58,
+        225,
+        12
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "内容位置线",
+      "bounds": [
+        13,
+        121,
+        205,
+        5
+      ]
+    },
+    {
+      "id": "timeline-ticks",
+      "name": "箭带中的年份分隔与事件连线",
+      "bounds": [
+        21,
+        54,
+        189,
+        20
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "box-0",
+        "box-1",
+        "box-2",
+        "box-3",
+        "box-4",
+        "box-5",
+        "box-6",
+        "box-7",
+        "tab-0",
+        "note-0",
+        "timeline-ticks"
+      ],
+      "relationship": "通栏中轴箭串起等距年份，事件卡在中轴两侧交错排列"
+    }
+  ],
+  "visual_balance": "通栏中轴箭串起等距年份，事件卡在中轴两侧交错排列"
+}

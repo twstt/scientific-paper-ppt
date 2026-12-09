@@ -1,0 +1,136 @@
+{
+  "id": "a132-05-summary",
+  "name": "三栏技术归纳与双色竖签",
+  "source_asset": "A132.05",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        154,
+        42,
+        28,
+        18
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        185,
+        42,
+        22,
+        18
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        209,
+        42,
+        22,
+        18
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        153,
+        74,
+        76,
+        20
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        153,
+        106,
+        76,
+        19
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header-accent",
+      "name": "左上章节蓝签与细线",
+      "bounds": [
+        0,
+        0,
+        234,
+        15
+      ]
+    },
+    {
+      "id": "caps",
+      "name": "三栏宽窄不同的深蓝题带",
+      "bounds": [
+        23,
+        18,
+        209,
+        10
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "左蓝纵签与右红纵签",
+      "bounds": [
+        8,
+        45,
+        227,
+        67
+      ]
+    },
+    {
+      "id": "lanes",
+      "name": "窄栏的冷暖分组底纹",
+      "bounds": [
+        23,
+        31,
+        98,
+        91
+      ]
+    },
+    {
+      "id": "evidence-rail",
+      "name": "右列三枚短签及间隔线",
+      "bounds": [
+        127,
+        34,
+        102,
+        66
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header-accent",
+        "caps",
+        "sides",
+        "lanes",
+        "evidence-rail"
+      ],
+      "relationship": "左右短竖签框住三栏，前两栏由错落底纹分组，右侧用三段证据轨道贯通。"
+    }
+  ],
+  "visual_balance": "左右短竖签框住三栏，前两栏由错落底纹分组，右侧用三段证据轨道贯通。",
+  "has_picture_slots": true
+}

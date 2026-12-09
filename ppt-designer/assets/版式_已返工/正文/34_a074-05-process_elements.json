@@ -1,0 +1,161 @@
+{
+  "id": "a074-05-process",
+  "name": "双栏工艺与双图位",
+  "source_asset": "A074.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按修改后对应子页预览等比估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        16,
+        54,
+        46,
+        43
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        81,
+        54,
+        49,
+        43
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        148,
+        36,
+        81,
+        55
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "双竖蓝标记与细线",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "board-0",
+      "name": "浅蓝边框分区",
+      "bounds": [
+        7,
+        36,
+        129,
+        69
+      ]
+    },
+    {
+      "id": "board-1",
+      "name": "浅蓝边框分区",
+      "bounds": [
+        141,
+        30,
+        94,
+        77
+      ]
+    },
+    {
+      "id": "board-2",
+      "name": "浅蓝边框分区",
+      "bounds": [
+        7,
+        110,
+        228,
+        17
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "蓝色标签",
+      "bounds": [
+        11,
+        114,
+        45,
+        9
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "内容行位置",
+      "bounds": [
+        36,
+        22,
+        164,
+        4
+      ]
+    },
+    {
+      "id": "note-1",
+      "name": "内容行位置",
+      "bounds": [
+        12,
+        40,
+        121,
+        8
+      ]
+    },
+    {
+      "id": "note-2",
+      "name": "内容行位置",
+      "bounds": [
+        60,
+        114,
+        163,
+        8
+      ]
+    },
+    {
+      "id": "down",
+      "name": "双图之间的长向下箭头",
+      "bounds": [
+        65,
+        53,
+        12,
+        47
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "board-0",
+        "board-1",
+        "board-2",
+        "tab-0",
+        "note-0",
+        "note-1",
+        "note-2",
+        "down"
+      ],
+      "relationship": "左侧双图用长下箭组织过程，右侧较大的对照图形成重心"
+    }
+  ],
+  "visual_balance": "左侧双图用长下箭组织过程，右侧较大的对照图形成重心",
+  "has_picture_slots": true
+}

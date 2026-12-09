@@ -1,0 +1,80 @@
+{
+  "id": "a050-02-aim-one",
+  "name": "圆形机制图与右栏参数表",
+  "source_asset": "A050.02",
+  "also_seen_in": [
+    "A050.01"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "图集中对应子页归一化近似尺寸。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        45,
+        96,
+        84
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "页眉蓝色细线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ],
+      "reuse": {
+        "sample": "a049-06-materials",
+        "element": "title-rule"
+      }
+    },
+    {
+      "id": "section-frames",
+      "name": "左图及右侧参数细框",
+      "bounds": [
+        9,
+        43,
+        242,
+        97
+      ]
+    },
+    {
+      "id": "section-tabs",
+      "name": "右栏多层蓝色栏头",
+      "bounds": [
+        10,
+        44,
+        241,
+        95
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "section-frames",
+        "section-tabs"
+      ],
+      "relationship": "按原图证据区、栏签与引导底的位置对齐。"
+    }
+  ],
+  "visual_balance": "主题蓝集中于可复用栏签，图片以独立矩形框留位。"
+}

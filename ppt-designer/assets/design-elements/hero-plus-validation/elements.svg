@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="855" height="480" viewBox="0 0 855 480">
+  <g id="accent-rule"><path d="M73 47.5h760" stroke="#14669F" stroke-width="2"/></g>
+  <g id="outer-pane"><rect x="25" y="129" width="806" height="328" rx="5" fill="none" stroke="#DCEAF4" stroke-width="3"/></g>
+  <g id="blue-fold"><path d="M24 115h283a14 14 0 0 1 14 14v19H24z" fill="#0664A8"/><path d="M24 148h13v7z" fill="#064676"/></g>
+  <g id="divider-route"><path d="M541 156v280" stroke="#5795BD" stroke-dasharray="4 3"/><circle cx="541" cy="293" r="11" fill="white" stroke="#5795BD"/><path d="M537 287l8 6-8 6z" fill="#14669F"/></g>
+  <g id="red-ribbon"><rect x="572" y="147" width="207" height="26" fill="#B90E13"/><path d="M572 173h207l-18 7H590z" fill="#F5DFDF"/></g>
+</svg>

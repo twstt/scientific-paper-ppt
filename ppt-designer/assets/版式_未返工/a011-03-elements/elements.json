@@ -1,0 +1,104 @@
+{
+  "id": "a011-03-elements",
+  "name": "设计图与算法框",
+  "source_asset": "A011.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集改后页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        22,
+        90,
+        75,
+        46
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        106,
+        104,
+        46,
+        30
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        170,
+        65,
+        75,
+        48
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "蓝灰标题细线",
+      "bounds": [
+        9,
+        16,
+        244,
+        1
+      ]
+    },
+    {
+      "id": "intro-gray",
+      "name": "浅灰导语板",
+      "bounds": [
+        8,
+        22,
+        244,
+        24
+      ]
+    },
+    {
+      "id": "pair-evidence",
+      "name": "左宽右窄边框",
+      "bounds": [
+        10,
+        51,
+        241,
+        89
+      ]
+    },
+    {
+      "id": "sloped-tag",
+      "name": "蓝色斜边算法体签",
+      "bounds": [
+        186,
+        50,
+        43,
+        12
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "intro-gray",
+        "pair-evidence",
+        "sloped-tag"
+      ],
+      "relationship": "按原图的上下信息层级和左右配图关系放置各组件。"
+    }
+  ],
+  "visual_balance": "以标题细线和局部色块区分图文。"
+}

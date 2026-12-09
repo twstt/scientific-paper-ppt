@@ -1,0 +1,114 @@
+{
+  "id": "a124-01-demonstration",
+  "name": "左双图与右横图双排",
+  "source_asset": "A124.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        80,
+        47,
+        34
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        66,
+        80,
+        48,
+        34
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        125,
+        64,
+        92,
+        21
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        125,
+        96,
+        92,
+        22
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "蓝色页眉角签与细线",
+      "bounds": [
+        4,
+        4,
+        230,
+        11
+      ]
+    },
+    {
+      "id": "claim",
+      "name": "开头蓝签与浅蓝主张带",
+      "bounds": [
+        8,
+        29,
+        225,
+        21
+      ]
+    },
+    {
+      "id": "caps",
+      "name": "左侧双短签与右上三段浅签",
+      "bounds": [
+        8,
+        56,
+        211,
+        21
+      ]
+    },
+    {
+      "id": "arrow",
+      "name": "右侧纵向引导",
+      "bounds": [
+        220,
+        55,
+        8,
+        65
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "claim",
+        "caps",
+        "arrow"
+      ],
+      "relationship": "左侧并列小图，右侧两张宽图沿竖向导线对齐。"
+    }
+  ],
+  "visual_balance": "左侧并列小图，右侧两张宽图沿竖向导线对齐。"
+}

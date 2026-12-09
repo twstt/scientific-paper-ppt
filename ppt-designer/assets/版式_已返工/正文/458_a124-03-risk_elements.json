@@ -1,0 +1,104 @@
+{
+  "id": "a124-03-risk",
+  "name": "三栏地图与右下盾签",
+  "source_asset": "A124.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        43,
+        65,
+        34
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        87,
+        43,
+        65,
+        34
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        163,
+        43,
+        65,
+        34
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "蓝色页眉角签与细线",
+      "bounds": [
+        4,
+        4,
+        230,
+        11
+      ]
+    },
+    {
+      "id": "caps",
+      "name": "三个深蓝胶囊题签",
+      "bounds": [
+        17,
+        32,
+        200,
+        8
+      ]
+    },
+    {
+      "id": "trays",
+      "name": "三列细边与红色风险强调",
+      "bounds": [
+        8,
+        40,
+        226,
+        61
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "底部说明区与蓝色盾签",
+      "bounds": [
+        8,
+        105,
+        226,
+        23
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "caps",
+        "trays",
+        "footer"
+      ],
+      "relationship": "三幅地图先并列展示，下方说明与各图对齐，右下盾签收束。"
+    }
+  ],
+  "visual_balance": "三幅地图先并列展示，下方说明与各图对齐，右下盾签收束。"
+}

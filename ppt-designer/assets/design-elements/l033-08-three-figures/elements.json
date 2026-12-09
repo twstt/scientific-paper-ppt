@@ -1,0 +1,128 @@
+{
+  "id": "l033-08-three-figures",
+  "name": "三联图与双向发散",
+  "source_asset": "L033.08",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 850,
+    "height": 385,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "由 L033.08 中间页截图归一化估算",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        57,
+        145,
+        230,
+        112
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        314,
+        145,
+        222,
+        112
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        563,
+        145,
+        230,
+        112
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "thin-rule",
+      "name": "页眉深绿细线",
+      "bounds": [
+        0,
+        42,
+        850,
+        3
+      ],
+      "role": "分开页眉和主体"
+    },
+    {
+      "id": "intro-panel",
+      "name": "浅灰绿导语底",
+      "bounds": [
+        26,
+        57,
+        798,
+        49
+      ],
+      "role": "承托开场概述"
+    },
+    {
+      "id": "center-fade-bands",
+      "name": "双端渐隐绿带",
+      "bounds": [
+        26,
+        115,
+        798,
+        196
+      ],
+      "role": "居中承托上下两个区段标题"
+    },
+    {
+      "id": "three-figure-frames",
+      "name": "三联浅灰图框",
+      "bounds": [
+        57,
+        145,
+        736,
+        112
+      ],
+      "role": "三张图同高对齐，中间图承接左右关系"
+    },
+    {
+      "id": "mirrored-arrows",
+      "name": "镜像外指渐变箭头",
+      "bounds": [
+        288,
+        195,
+        274,
+        22
+      ],
+      "role": "从中间图向两侧发散，箭头在图框间留白内"
+    },
+    {
+      "id": "closing-panel",
+      "name": "底部浅描边板",
+      "bounds": [
+        26,
+        317,
+        798,
+        49
+      ],
+      "role": "承托第二段要点"
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "three-figure-frames",
+        "mirrored-arrows"
+      ],
+      "relationship": "图框水平对齐，两枚箭头分置中央图框两侧，箭头从中央向外。"
+    }
+  ],
+  "visual_balance": "中间图为关系起点，外围内容等高排列。"
+}

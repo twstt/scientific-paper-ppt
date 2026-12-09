@@ -1,0 +1,82 @@
+{
+  "id": "a056-04-problem",
+  "name": "三列模拟证据",
+  "source_asset": "A056.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按来源中的改后页或对应子页截图估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        14,
+        48,
+        83,
+        74
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        101,
+        48,
+        93,
+        74
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        197,
+        48,
+        49,
+        74
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "content-frames",
+      "name": "图文分区细框",
+      "bounds": [
+        10,
+        21,
+        241,
+        119
+      ]
+    },
+    {
+      "id": "blue-bands",
+      "name": "相应内容区的蓝色短签和色条",
+      "bounds": [
+        10,
+        17,
+        241,
+        123
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "content-frames",
+        "blue-bands"
+      ],
+      "relationship": "保留图文边界和栏目之间的原图位置关系。"
+    }
+  ],
+  "visual_balance": "蓝色标记章节和各组图文关系。"
+}

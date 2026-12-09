@@ -1,0 +1,73 @@
+{
+  "id": "a025-04-elements",
+  "name": "项目负责人及两层介绍",
+  "source_asset": "A025.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考截图对应子页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        24,
+        25,
+        39
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "pale-id-panel",
+      "name": "姓名与简介淡蓝板",
+      "bounds": [
+        43,
+        22,
+        208,
+        42
+      ]
+    },
+    {
+      "id": "two-bio-boxes",
+      "name": "两层履历框",
+      "bounds": [
+        10,
+        68,
+        241,
+        72
+      ]
+    },
+    {
+      "id": "small-bio-tags",
+      "name": "蓝色履历组签",
+      "bounds": [
+        11,
+        66,
+        31,
+        48
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "pale-id-panel",
+        "two-bio-boxes",
+        "small-bio-tags"
+      ],
+      "relationship": "保留组签、图位与页边线的相对位置。"
+    }
+  ],
+  "visual_balance": "主题色落实到页眉、分区签和底部结论。"
+}

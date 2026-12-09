@@ -1,0 +1,84 @@
+{
+  "id": "a049-04-focus",
+  "name": "左侧三层难点与右侧多图",
+  "source_asset": "A049.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考图对应单页近似量取。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        99,
+        61,
+        149,
+        73
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-rule",
+      "name": "蓝色页眉细线",
+      "bounds": [
+        9,
+        16,
+        244,
+        1
+      ]
+    },
+    {
+      "id": "two-left-topic-bands",
+      "name": "两枚左侧深蓝色条",
+      "bounds": [
+        11,
+        45,
+        72,
+        61
+      ]
+    },
+    {
+      "id": "focus-outlines",
+      "name": "左说明右成果边框",
+      "bounds": [
+        10,
+        44,
+        241,
+        95
+      ]
+    },
+    {
+      "id": "science-caption",
+      "name": "上边浅蓝科学问题底",
+      "bounds": [
+        10,
+        22,
+        241,
+        16
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-rule",
+        "two-left-topic-bands",
+        "focus-outlines",
+        "science-caption"
+      ],
+      "relationship": "按每页的栏头、边界和图组位置恢复布局。"
+    }
+  ],
+  "visual_balance": "主图保留矩形框，深蓝辅助识别组间结构。"
+}

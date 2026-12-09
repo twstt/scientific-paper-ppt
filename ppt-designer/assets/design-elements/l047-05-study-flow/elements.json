@@ -1,0 +1,107 @@
+{
+  "id": "l047-05-study-flow",
+  "name": "三栏研究思路与纵向节点",
+  "source_asset": "L047.05",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 226,
+    "height": 127,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按第三页截图估算，复杂图组以矩形占位。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        35,
+        76,
+        63,
+        48
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        101,
+        76,
+        57,
+        48
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        165,
+        76,
+        57,
+        48
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "number-tab",
+      "name": "深蓝章节签",
+      "bounds": [
+        0,
+        0,
+        23,
+        16
+      ],
+      "role": "置在页眉左端"
+    },
+    {
+      "id": "vertical-nodes",
+      "name": "蓝蓝红纵向连线节点",
+      "bounds": [
+        9,
+        32,
+        14,
+        80
+      ],
+      "role": "同轴三节点，最后一级换红"
+    },
+    {
+      "id": "center-boundary",
+      "name": "中央红细框",
+      "bounds": [
+        90,
+        30,
+        70,
+        96
+      ],
+      "role": "强调并列三栏中的中央栏"
+    },
+    {
+      "id": "column-tabs",
+      "name": "横排三枚淡蓝条",
+      "bounds": [
+        34,
+        37,
+        188,
+        10
+      ],
+      "role": "三栏共享统一的短小标题底"
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "vertical-nodes",
+        "center-boundary",
+        "column-tabs"
+      ],
+      "relationship": "左侧纵向节点引导阅读，右侧三栏同行，红细框强调中央。"
+    }
+  ],
+  "visual_balance": "蓝色建立导航，红色只强调最后一级和中央证据。"
+}

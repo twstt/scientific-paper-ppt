@@ -1,0 +1,129 @@
+{
+  "id": "a079-04-flow",
+  "name": "左右方法证据板",
+  "source_asset": "A079.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按修改后对应子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        47,
+        100,
+        47
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        128,
+        47,
+        102,
+        47
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "深蓝通栏",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "页首两行",
+      "bounds": [
+        9,
+        23,
+        213,
+        10
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左侧证据框",
+      "bounds": [
+        7,
+        37,
+        110,
+        74
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右侧证据框",
+      "bounds": [
+        124,
+        37,
+        111,
+        74
+      ]
+    },
+    {
+      "id": "left-note",
+      "name": "左图结论线",
+      "bounds": [
+        12,
+        101,
+        97,
+        5
+      ]
+    },
+    {
+      "id": "right-note",
+      "name": "右图结论线",
+      "bounds": [
+        129,
+        101,
+        96,
+        5
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "通栏结论双拼",
+      "bounds": [
+        8,
+        117,
+        226,
+        10
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "left",
+        "right",
+        "left-note",
+        "right-note",
+        "footer"
+      ],
+      "relationship": "并列证据板用同级边框控制宽度，板底各自收束，页脚另设一条贯通的对照带。"
+    }
+  ],
+  "visual_balance": "并列证据板用同级边框控制宽度，板底各自收束，页脚另设一条贯通的对照带。",
+  "has_picture_slots": true
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="title-rule"><rect x="8" y="16" width="245" height="1" fill="#245D98"/></g>
+  <g id="claim-wash"><rect x="8" y="21" width="245" height="20" fill="#F2F3F4"/></g>
+  <g id="stacked-items"><rect x="116" y="43" width="58" height="13" fill="none" stroke="#D5DEE4" stroke-width=".6"/><rect x="116" y="59" width="58" height="13" fill="none" stroke="#D5DEE4" stroke-width=".6"/><rect x="116" y="75" width="58" height="13" fill="none" stroke="#D5DEE4" stroke-width=".6"/></g>
+  <g id="local-blue-ribbons"><rect x="181" y="79" width="69" height="8" fill="#245D98"/><rect x="181" y="131" width="69" height="8" fill="#245D98"/></g>
+</svg>

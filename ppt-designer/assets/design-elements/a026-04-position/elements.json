@@ -1,0 +1,94 @@
+{
+  "id": "a026-04-position",
+  "name": "两栏定位与内侧绿色标识",
+  "source_asset": "A026.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考截图对应子页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        60,
+        87,
+        35
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        106,
+        67,
+        122,
+        55
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "green-rail",
+      "name": "绿色标题竖块",
+      "bounds": [
+        8,
+        0,
+        6,
+        16
+      ]
+    },
+    {
+      "id": "two-position-panes",
+      "name": "左右定位薄框",
+      "bounds": [
+        9,
+        47,
+        242,
+        91
+      ]
+    },
+    {
+      "id": "roofed-green-heads",
+      "name": "两枚上沿绿色斜签",
+      "bounds": [
+        25,
+        44,
+        172,
+        10
+      ]
+    },
+    {
+      "id": "right-green-rail",
+      "name": "图区右侧竖向绿签",
+      "bounds": [
+        231,
+        54,
+        16,
+        66
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "green-rail",
+        "two-position-panes",
+        "roofed-green-heads",
+        "right-green-rail"
+      ],
+      "relationship": "保留组签、图位与页边线的相对位置。"
+    }
+  ],
+  "visual_balance": "主题色落实到页眉、分区签和底部结论。"
+}

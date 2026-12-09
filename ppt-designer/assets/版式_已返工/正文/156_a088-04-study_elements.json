@@ -1,0 +1,160 @@
+{
+  "id": "a088-04-study",
+  "name": "双栏图证与右侧三段标注",
+  "source_asset": "A088.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        75,
+        37,
+        25
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        51,
+        75,
+        37,
+        25
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        91,
+        75,
+        36,
+        25
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        144,
+        52,
+        70,
+        59
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "斜切页眉蓝标与细蓝线",
+      "bounds": [
+        4,
+        3,
+        230,
+        13
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏提要浅框",
+      "bounds": [
+        8,
+        18,
+        226,
+        17
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左侧说明与三图浅框",
+      "bounds": [
+        8,
+        39,
+        124,
+        75
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右侧宽图证据浅框",
+      "bounds": [
+        140,
+        39,
+        94,
+        75
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "右边窄浅蓝提示签",
+      "bounds": [
+        216,
+        49,
+        16,
+        8
+      ]
+    },
+    {
+      "id": "note-1",
+      "name": "右边窄浅蓝提示签",
+      "bounds": [
+        216,
+        72,
+        16,
+        8
+      ]
+    },
+    {
+      "id": "note-2",
+      "name": "右边窄浅蓝提示签",
+      "bounds": [
+        216,
+        95,
+        16,
+        8
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "通栏浅蓝归纳带",
+      "bounds": [
+        8,
+        117,
+        226,
+        11
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "left",
+        "right",
+        "note-0",
+        "note-1",
+        "note-2",
+        "closing"
+      ],
+      "relationship": "左侧三幅等高小图在条目之后排成横带。右侧宽图旁沿右缘留三枚细标签，整体在同一个导语和底端归纳之间展开。"
+    }
+  ],
+  "visual_balance": "左侧三幅等高小图在条目之后排成横带。右侧宽图旁沿右缘留三枚细标签，整体在同一个导语和底端归纳之间展开。",
+  "has_picture_slots": true
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="header-line"><path d="M9 16h243" stroke="#165A99"/></g>
+  <g id="matrix"><path d="M10 46h88v93H10z M101 46h74v45h-74z M178 46h74v45h-74z M101 95h48v44h-48z M152 95h48v44h-48z M203 95h49v44h-49z" fill="none" stroke="#CBDDEA"/></g>
+  <g id="steps"><path d="M101 95h44l5 4.5-5 4.5h-44z" fill="#145A9D"/><path d="M152 95h44l5 4.5-5 4.5h-44z" fill="#145A9D"/><path d="M203 95h44l5 4.5-5 4.5h-44z" fill="#145A9D"/></g>
+</svg>

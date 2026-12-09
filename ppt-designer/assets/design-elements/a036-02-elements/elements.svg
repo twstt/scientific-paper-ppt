@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="white-main-panel"><rect x="16" y="30" width="229" height="56" fill="#FBFCFC"/></g>
+  <g id="sloped-title-line"><path d="M10 93l12-7h217l12 7z" fill="#EAF2FA" stroke="#B1C9E0" stroke-width=".6"/></g>
+  <g id="blue-lead-pill"><rect x="88" y="98" width="50" height="11" rx="5.5" fill="#1557A0"/></g>
+</svg>

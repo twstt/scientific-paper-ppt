@@ -1,0 +1,97 @@
+{
+  "id": "a064-04-signal",
+  "name": "信号左右对照",
+  "source_asset": "A064.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应子页或改后页截图估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        65,
+        55,
+        25,
+        29
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        11,
+        109,
+        45,
+        22
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        137,
+        83,
+        108,
+        52
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "蓝色页眉细线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ],
+      "reuse": {
+        "sample": "a063-01-basis",
+        "element": "title-rule"
+      }
+    },
+    {
+      "id": "frames",
+      "name": "图文分区细框",
+      "bounds": [
+        10,
+        22,
+        241,
+        114
+      ]
+    },
+    {
+      "id": "bands",
+      "name": "蓝色栏目与总结带",
+      "bounds": [
+        10,
+        22,
+        241,
+        117
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "frames",
+        "bands"
+      ],
+      "relationship": "栏签、图带和框线依原页对齐。"
+    }
+  ],
+  "visual_balance": "保留证据区的图位大小和排列。"
+}

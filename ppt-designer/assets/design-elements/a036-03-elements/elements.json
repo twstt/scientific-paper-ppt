@@ -1,0 +1,84 @@
+{
+  "id": "a036-03-elements",
+  "name": "中央任务链与四角问题卡",
+  "source_asset": "A036.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后页截图近似估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        124,
+        88,
+        66,
+        30
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "four-science-tags",
+      "name": "两侧四枚蓝色问题题签",
+      "bounds": [
+        10,
+        21,
+        241,
+        82
+      ]
+    },
+    {
+      "id": "four-outer-cards",
+      "name": "两侧四张窄说明框",
+      "bounds": [
+        9,
+        21,
+        243,
+        117
+      ]
+    },
+    {
+      "id": "center-task-stack",
+      "name": "中央一宽两窄的任务框",
+      "bounds": [
+        62,
+        21,
+        138,
+        116
+      ]
+    },
+    {
+      "id": "center-task-link",
+      "name": "两支任务间蓝箭头",
+      "bounds": [
+        113,
+        62,
+        24,
+        9
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "four-science-tags",
+        "four-outer-cards",
+        "center-task-stack",
+        "center-task-link"
+      ],
+      "relationship": "保留参考页局部标签与其证据区的关联。"
+    }
+  ],
+  "visual_balance": "主要图位留为矩形，蓝色集中于页眉、栏签和收束。"
+}

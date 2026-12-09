@@ -1,0 +1,120 @@
+{
+  "id": "a152-01-elements",
+  "name": "资料页悬挂标签",
+  "source_asset": "A152.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 489,
+    "height": 275,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "位置与颜色按改后截图估算",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        16,
+        41,
+        58,
+        77
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header-mark",
+      "name": "页眉竖块与细线",
+      "bounds": [
+        14,
+        6,
+        459,
+        25
+      ],
+      "role": "竖块贴标题左侧，横线托住页眉"
+    },
+    {
+      "id": "hanging-tab",
+      "name": "梯形悬挂标签",
+      "bounds": [
+        85,
+        35,
+        97,
+        23
+      ],
+      "role": "标签上宽下窄，压住资料框上沿"
+    },
+    {
+      "id": "folded-panel-tabs",
+      "name": "双栏折耳标签",
+      "bounds": [
+        14,
+        130,
+        326,
+        19
+      ],
+      "role": "两张资料框各有平头长条，右端露出小折耳"
+    },
+    {
+      "id": "thin-panels",
+      "name": "浅灰资料边框",
+      "bounds": [
+        14,
+        40,
+        459,
+        193
+      ],
+      "role": "上栏让出头像位，下栏等宽并排"
+    },
+    {
+      "id": "footer",
+      "name": "深蓝通栏底",
+      "bounds": [
+        14,
+        240,
+        459,
+        21
+      ],
+      "role": "与双栏外边缘齐平"
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header-mark"
+      ],
+      "relationship": "竖块贴标题左侧，横线托住页眉"
+    },
+    {
+      "elements": [
+        "hanging-tab"
+      ],
+      "relationship": "标签上宽下窄，压住资料框上沿"
+    },
+    {
+      "elements": [
+        "folded-panel-tabs"
+      ],
+      "relationship": "两张资料框各有平头长条，右端露出小折耳"
+    },
+    {
+      "elements": [
+        "thin-panels"
+      ],
+      "relationship": "上栏让出头像位，下栏等宽并排"
+    },
+    {
+      "elements": [
+        "footer"
+      ],
+      "relationship": "与双栏外边缘齐平"
+    }
+  ],
+  "visual_balance": "沿标题和图文区域的相对位置摆放元素。"
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="title-rule"><rect x="9" y="16" width="244" height="1" fill="#8AA6C0"/></g>
+  <g id="intro-gray"><rect x="8" y="22" width="244" height="24" fill="#F4F4F4"/></g>
+  <g id="pair-evidence"><rect x="10" y="51" width="146" height="89" fill="none" stroke="#CFDCE5" stroke-width=".65"/><rect x="163" y="51" width="88" height="89" fill="none" stroke="#CFDCE5" stroke-width=".65"/></g>
+  <g id="sloped-tag"><path d="M191 50h38l-4 12h-39z" fill="#265A91"/></g>
+</svg>

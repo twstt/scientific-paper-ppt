@@ -1,0 +1,179 @@
+{
+  "id": "a075-05-exchange",
+  "name": "左右证据板与通栏条",
+  "source_asset": "A075.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按修改后对应子页预览等比估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        40,
+        33,
+        41
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        48,
+        40,
+        55,
+        41
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        12,
+        86,
+        90,
+        29
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        111,
+        55,
+        31,
+        50
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        146,
+        55,
+        32,
+        50
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        181,
+        55,
+        32,
+        50
+      ]
+    },
+    {
+      "id": "figure-7",
+      "kind": "picture",
+      "bounds": [
+        217,
+        55,
+        12,
+        50
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "白底章节栏与深蓝细线",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "board-0",
+      "name": "浅蓝分区轮廓",
+      "bounds": [
+        7,
+        34,
+        99,
+        94
+      ]
+    },
+    {
+      "id": "board-1",
+      "name": "浅蓝分区轮廓",
+      "bounds": [
+        109,
+        34,
+        126,
+        94
+      ]
+    },
+    {
+      "id": "tag-0",
+      "name": "蓝色或浅底标签",
+      "bounds": [
+        7,
+        26,
+        228,
+        8
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "说明行位置",
+      "bounds": [
+        74,
+        20,
+        94,
+        4
+      ]
+    },
+    {
+      "id": "note-1",
+      "name": "说明行位置",
+      "bounds": [
+        113,
+        40,
+        111,
+        8
+      ]
+    },
+    {
+      "id": "note-2",
+      "name": "说明行位置",
+      "bounds": [
+        112,
+        113,
+        111,
+        12
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "board-0",
+        "board-1",
+        "tag-0",
+        "note-0",
+        "note-1",
+        "note-2"
+      ],
+      "relationship": "左右证据板共用一条蓝色导语，左侧先并排再通栏，右侧按窄列对齐"
+    }
+  ],
+  "visual_balance": "左右证据板共用一条蓝色导语，左侧先并排再通栏，右侧按窄列对齐",
+  "has_picture_slots": true
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="134" viewBox="0 0 242 134">
+<g id="header-accent"><path d="M0 1h26v12H0zM7 14h227" fill="#144d9b" stroke="#144d9b" stroke-width=".65"/></g>
+<g id="caps"><path d="M23 18h42v10H23zm45 0h53v10H68zm56 0h108v10H124z" fill="#154b92"/></g>
+<g id="sides"><path d="M8 45h7v67H8z" fill="#1856a2"/><path d="M228 61h7v33h-7z" fill="#bb2637"/></g>
+<g id="lanes"><path d="M23 31h42v24H23zm0 31h42v24H23zm0 31h42v29H23z" fill="#eaf2fa"/><path d="M70 43h49v10H70zm0 13h49v10H70zm0 13h49v10H70z" fill="#f6e9e9"/></g>
+<g id="evidence-rail"><path d="M127 34h24v7h-24zm0 30h24v7h-24zm0 30h24v7h-24z" fill="#1959a4"/><path d="M126 61h103m-103 31h103" stroke="#b9cce2" stroke-width=".7"/></g>
+</svg>

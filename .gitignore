@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.sqlite*
+style-memory.snapshot.json
+.venv/
+private-addons/
+working/
+screening/
+trial_render/
+review_workspace/
+stage[1-7]_*.json
+workflow_steps.json
+plan_ok.json
+*.log

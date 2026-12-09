@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="red-section-tag"><rect x="0" y="0" width="29" height="17" fill="#982529"/></g>
+  <g id="section-frames"><rect x="10" y="23" width="88" height="80" fill="none" stroke="#DFCACA" stroke-width=".65"/><rect x="101" y="23" width="81" height="80" fill="none" stroke="#DFCACA" stroke-width=".65"/><rect x="185" y="23" width="66" height="80" fill="none" stroke="#DFCACA" stroke-width=".65"/><rect x="10" y="106" width="104" height="34" fill="none" stroke="#DFCACA" stroke-width=".65"/><rect x="117" y="106" width="134" height="34" fill="none" stroke="#DFCACA" stroke-width=".65"/></g>
+  <g id="red-caps"><rect x="12" y="25" width="37" height="9" fill="#982529"/><rect x="12" y="66" width="37" height="9" fill="#982529"/></g>
+  <g id="red-bottom-edge"><rect x="0" y="145" width="261" height="2" fill="#982529"/></g>
+</svg>

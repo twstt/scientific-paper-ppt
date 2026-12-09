@@ -1,0 +1,94 @@
+{
+  "id": "a024-06-open-question",
+  "name": "研究问题的左右证据区",
+  "source_asset": "A024.06",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "来自图集中对应单页，按截图近似量取。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        57,
+        90,
+        41
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        115,
+        85,
+        132,
+        35
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-title-rule",
+      "name": "通栏标题细线",
+      "bounds": [
+        10,
+        16,
+        241,
+        1
+      ]
+    },
+    {
+      "id": "intro-edge",
+      "name": "概述通栏框",
+      "bounds": [
+        10,
+        22,
+        241,
+        23
+      ]
+    },
+    {
+      "id": "question-columns",
+      "name": "左窄右宽问题边框",
+      "bounds": [
+        10,
+        48,
+        241,
+        91
+      ]
+    },
+    {
+      "id": "blue-index-dot",
+      "name": "右侧起始圆点",
+      "bounds": [
+        114,
+        49,
+        10,
+        10
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-title-rule",
+        "intro-edge",
+        "question-columns",
+        "blue-index-dot"
+      ],
+      "relationship": "保持原页栏宽、色条和图框的位置关系。"
+    }
+  ],
+  "visual_balance": "主题色只占页眉、分区标记和小面积标题底。"
+}

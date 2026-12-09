@@ -1,0 +1,96 @@
+{
+  "id": "a053-01-research-one",
+  "name": "分析矩阵及右栏案例",
+  "source_asset": "A053.01",
+  "also_seen_in": [
+    "A053.03"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 414,
+    "height": 234,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应子页截图估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        40,
+        78,
+        184,
+        135
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        295,
+        83,
+        100,
+        31
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        295,
+        124,
+        100,
+        31
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header-rule",
+      "name": "蓝色页眉细线",
+      "bounds": [
+        13,
+        25,
+        387,
+        2
+      ]
+    },
+    {
+      "id": "evidence-frames",
+      "name": "分区薄框",
+      "bounds": [
+        13,
+        33,
+        388,
+        188
+      ]
+    },
+    {
+      "id": "blue-labels",
+      "name": "深蓝区域标题底",
+      "bounds": [
+        13,
+        38,
+        387,
+        182
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header-rule",
+        "evidence-frames",
+        "blue-labels"
+      ],
+      "relationship": "栏头对应下方图文分区，证据图按参考图位留框。"
+    }
+  ],
+  "visual_balance": "蓝色区分栏目，主题证据置于正文。"
+}

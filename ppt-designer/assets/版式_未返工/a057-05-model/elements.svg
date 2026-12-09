@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="heading"><path d="M0 15h261" stroke="#1D4C86"/><path d="M9 4h5l4 4-4 4H9z" fill="#15448B"/></g>
+  <g id="frames"><rect x="11" y="22" width="239" height="20" fill="none" stroke="#CEDDEA" stroke-width=".65"/><rect x="11" y="48" width="175" height="90" fill="none" stroke="#CEDDEA" stroke-width=".65"/><rect x="190" y="48" width="60" height="90" fill="none" stroke="#CEDDEA" stroke-width=".65"/></g>
+  <g id="caps"><rect x="195" y="54" width="51" height="10" fill="#15448B"/><rect x="195" y="73" width="51" height="10" fill="#15448B"/><rect x="195" y="92" width="51" height="10" fill="#15448B"/><rect x="195" y="111" width="51" height="10" fill="#15448B"/></g>
+</svg>

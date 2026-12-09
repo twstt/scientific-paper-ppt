@@ -1,0 +1,155 @@
+{
+  "id": "a128-03-results",
+  "name": "左右两组证据与纵向图带",
+  "source_asset": "A128.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        71,
+        103,
+        47
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        128,
+        43,
+        63,
+        76
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        196,
+        48,
+        34,
+        12
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        196,
+        62,
+        34,
+        12
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        196,
+        76,
+        34,
+        12
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        196,
+        90,
+        34,
+        12
+      ]
+    },
+    {
+      "id": "figure-7",
+      "kind": "picture",
+      "bounds": [
+        196,
+        104,
+        34,
+        12
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "绿色页眉细线",
+      "bounds": [
+        7,
+        14,
+        227,
+        1
+      ]
+    },
+    {
+      "id": "divider",
+      "name": "两组证据分隔与右图托板",
+      "bounds": [
+        119,
+        23,
+        115,
+        101
+      ]
+    },
+    {
+      "id": "left-cap",
+      "name": "左栏横向绿色图题带",
+      "bounds": [
+        8,
+        63,
+        108,
+        7
+      ]
+    },
+    {
+      "id": "sequence",
+      "name": "右栏上沿红色双箭",
+      "bounds": [
+        157,
+        31,
+        40,
+        7
+      ]
+    },
+    {
+      "id": "summary",
+      "name": "右组下沿淡红结论窄带",
+      "bounds": [
+        126,
+        120,
+        105,
+        6
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "divider",
+        "left-cap",
+        "sequence",
+        "summary"
+      ],
+      "relationship": "左图由短色签引入，右侧主图与纵向证据列相邻，上方红色箭头标出阅读方向。"
+    }
+  ],
+  "visual_balance": "左图由短色签引入，右侧主图与纵向证据列相邻，上方红色箭头标出阅读方向。"
+}

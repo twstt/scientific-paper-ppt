@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="heading"><path d="M0 15h261" stroke="#1D4C86"/><path d="M9 4h5l4 4-4 4H9z" fill="#15448B"/></g>
+  <g id="hero-cap"><path d="M92 25l3-5h69l4 5-4 5H95z" fill="#15448B"/></g>
+  <g id="group-outline"><rect x="9" y="25" width="242" height="50" fill="none" stroke="#CCDDEA"/></g>
+  <g id="stacked-tags"><path d="M13 79h30v9H13z M13 95h30v9H13z" fill="#15448B"/></g>
+</svg>

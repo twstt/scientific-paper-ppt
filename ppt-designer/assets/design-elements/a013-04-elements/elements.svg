@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="red-rule"><rect x="0" y="15" width="261" height="1" fill="#AB2425"/></g>
+  <g id="claim-frame"><rect x="9" y="20" width="244" height="25" fill="none" stroke="#DFC6C6" stroke-width=".7"/></g>
+  <g id="pale-section-heads"><rect x="10" y="50" width="134" height="15" fill="#F5E7E6"/><rect x="150" y="50" width="103" height="15" fill="#F5E7E6"/></g>
+  <g id="algorithm-steps"><rect x="13" y="127" width="30" height="8" fill="#AB2425"/><rect x="46" y="127" width="30" height="8" fill="#AB2425"/><rect x="79" y="127" width="30" height="8" fill="#AB2425"/><rect x="112" y="127" width="30" height="8" fill="#AB2425"/></g>
+</svg>

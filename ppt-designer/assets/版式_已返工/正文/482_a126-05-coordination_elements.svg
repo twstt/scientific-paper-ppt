@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="134" viewBox="0 0 242 134">
+<g id="header"><path d="M5 3h24v10H5zM7 14h227" fill="#144c98" stroke="#144c98" stroke-width=".65"/></g>
+<g id="intro"><path d="M0 18h242v15H0z" fill="#124c98"/></g>
+<g id="caps"><path d="M9 43h109v8H9zm114 0h110v8H123z" fill="#dceaf7"/></g>
+<g id="tray"><path d="M8 42h226v76H8zm113 0v76" fill="none" stroke="#b7cbe1" stroke-width=".65"/></g>
+<g id="closing"><path d="M9 119h224v7H9z" fill="#f3e2e5"/></g>
+</svg>

@@ -1,0 +1,114 @@
+{
+  "id": "a043-06-training",
+  "name": "人才培养三层说明与实验图带",
+  "source_asset": "A043.06",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集中对应改后页估算边界。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        85,
+        25,
+        19
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        13,
+        111,
+        25,
+        14
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        118,
+        85,
+        27,
+        18
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        159,
+        83,
+        87,
+        50
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "training-title-pill",
+      "name": "居中培养蓝胶囊",
+      "bounds": [
+        97,
+        21,
+        66,
+        10
+      ]
+    },
+    {
+      "id": "training-note-outline",
+      "name": "上段培养说明框",
+      "bounds": [
+        10,
+        35,
+        241,
+        47
+      ]
+    },
+    {
+      "id": "left-training-labels",
+      "name": "三排左侧淡蓝短签",
+      "bounds": [
+        13,
+        37,
+        22,
+        38
+      ]
+    },
+    {
+      "id": "thin-footer",
+      "name": "深蓝细页脚",
+      "bounds": [
+        0,
+        145,
+        261,
+        2
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "training-title-pill",
+        "training-note-outline",
+        "left-training-labels",
+        "thin-footer"
+      ],
+      "relationship": "依图组、标题和内容区原位置组织。"
+    }
+  ],
+  "visual_balance": "证据图为中心，栏头和编号引导阅读。"
+}

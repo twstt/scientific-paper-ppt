@@ -1,0 +1,216 @@
+{
+  "id": "a099-05-technical",
+  "name": "双栏图阵与红色通栏",
+  "source_asset": "A099.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        31,
+        83,
+        72,
+        36
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        110,
+        84,
+        61,
+        35
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        174,
+        84,
+        54,
+        35
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉下方浅蓝细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅蓝提要带",
+      "bounds": [
+        8,
+        18,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "red-bridge",
+      "name": "跨页红色强调带",
+      "bounds": [
+        8,
+        33,
+        226,
+        9
+      ]
+    },
+    {
+      "id": "upper-left",
+      "name": "左侧短签说明区",
+      "bounds": [
+        8,
+        46,
+        104,
+        33
+      ]
+    },
+    {
+      "id": "upper-right",
+      "name": "右侧短签说明区",
+      "bounds": [
+        115,
+        46,
+        119,
+        33
+      ]
+    },
+    {
+      "id": "left-0",
+      "name": "左区层叠浅蓝短签",
+      "bounds": [
+        10,
+        47,
+        22,
+        7
+      ]
+    },
+    {
+      "id": "left-1",
+      "name": "左区层叠浅蓝短签",
+      "bounds": [
+        10,
+        58,
+        22,
+        7
+      ]
+    },
+    {
+      "id": "left-2",
+      "name": "左区层叠浅蓝短签",
+      "bounds": [
+        10,
+        69,
+        22,
+        7
+      ]
+    },
+    {
+      "id": "right-0",
+      "name": "右区横排浅蓝节点",
+      "bounds": [
+        119,
+        51,
+        29,
+        8
+      ]
+    },
+    {
+      "id": "right-1",
+      "name": "右区横排浅蓝节点",
+      "bounds": [
+        154,
+        51,
+        29,
+        8
+      ]
+    },
+    {
+      "id": "right-2",
+      "name": "右区横排浅蓝节点",
+      "bounds": [
+        189,
+        51,
+        29,
+        8
+      ]
+    },
+    {
+      "id": "left-rail",
+      "name": "下部图组左侧浅蓝窄签",
+      "bounds": [
+        8,
+        83,
+        18,
+        36
+      ]
+    },
+    {
+      "id": "separator",
+      "name": "上下证据之间浅蓝细线",
+      "bounds": [
+        8,
+        81,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "页脚蓝色细线",
+      "bounds": [
+        0,
+        132,
+        242,
+        2
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "red-bridge",
+        "upper-left",
+        "upper-right",
+        "left-0",
+        "left-1",
+        "left-2",
+        "right-0",
+        "right-1",
+        "right-2",
+        "left-rail",
+        "separator",
+        "footer"
+      ],
+      "relationship": "红色通栏先提出技术重点。上半页两组短签与窄竖签组织说明，下部三个不等宽图框沿同一顶线形成证据带。"
+    }
+  ],
+  "visual_balance": "红色通栏先提出技术重点。上半页两组短签与窄竖签组织说明，下部三个不等宽图框沿同一顶线形成证据带。",
+  "has_picture_slots": true
+}

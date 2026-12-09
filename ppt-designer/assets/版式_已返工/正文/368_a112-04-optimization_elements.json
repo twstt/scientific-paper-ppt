@@ -1,0 +1,192 @@
+{
+  "id": "a112-04-optimization",
+  "name": "宽窄三栏与蓝色双向箭",
+  "source_asset": "A112.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        10,
+        49,
+        22,
+        22
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        10,
+        74,
+        22,
+        22
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        10,
+        99,
+        22,
+        25
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        124,
+        53,
+        48,
+        17
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        138,
+        101,
+        32,
+        22
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉的双细蓝线",
+      "bounds": [
+        8,
+        13,
+        226,
+        3
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅灰蓝导语底",
+      "bounds": [
+        8,
+        19,
+        226,
+        16
+      ]
+    },
+    {
+      "id": "lead-tag",
+      "name": "导语左端蓝胶囊",
+      "bounds": [
+        9,
+        22,
+        29,
+        8
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左侧竖排小图浅框",
+      "bounds": [
+        8,
+        39,
+        29,
+        88
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "中部关系图整体边框",
+      "bounds": [
+        40,
+        39,
+        134,
+        88
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "右侧独立说明板",
+      "bounds": [
+        179,
+        39,
+        55,
+        88
+      ]
+    },
+    {
+      "id": "cluster",
+      "name": "紫、蓝、灰三枚相切关系圆",
+      "bounds": [
+        72,
+        59,
+        68,
+        62
+      ]
+    },
+    {
+      "id": "link",
+      "name": "跨右栏的双向长箭头",
+      "bounds": [
+        169,
+        83,
+        63,
+        10
+      ]
+    },
+    {
+      "id": "right-tab",
+      "name": "右栏上方浅蓝短栏眉",
+      "bounds": [
+        180,
+        42,
+        52,
+        7
+      ]
+    },
+    {
+      "id": "base",
+      "name": "页底细蓝线",
+      "bounds": [
+        0,
+        132,
+        242,
+        2
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "lead-tag",
+        "left",
+        "middle",
+        "notes",
+        "cluster",
+        "link",
+        "right-tab",
+        "base"
+      ],
+      "relationship": "左侧竖图带交代上下文，中部三个相切色圆汇聚视线，右边用深蓝双向箭头衔接说明。图框避开圆组与长箭。"
+    }
+  ],
+  "visual_balance": "左侧竖图带交代上下文，中部三个相切色圆汇聚视线，右边用深蓝双向箭头衔接说明。图框避开圆组与长箭。",
+  "has_picture_slots": true
+}

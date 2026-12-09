@@ -1,0 +1,83 @@
+{
+  "id": "a031-04-elements",
+  "name": "左窄右宽研究成果",
+  "source_asset": "A031.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按来源中的改后页或单独封面估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        23,
+        73,
+        86
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        91,
+        23,
+        156,
+        86
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-rule",
+      "name": "深蓝页眉细线",
+      "bounds": [
+        9,
+        16,
+        244,
+        1
+      ]
+    },
+    {
+      "id": "dual-achievement-outlines",
+      "name": "两栏成果区边框",
+      "bounds": [
+        9,
+        21,
+        242,
+        90
+      ]
+    },
+    {
+      "id": "split-takeaway-bands",
+      "name": "左右两栏蓝色结论底",
+      "bounds": [
+        10,
+        113,
+        241,
+        25
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-rule",
+        "dual-achievement-outlines",
+        "split-takeaway-bands"
+      ],
+      "relationship": "按照截图中证据栏、图签和页脚的上下关系布置。"
+    }
+  ],
+  "visual_balance": "正文图位独立，蓝色色块限定在标题、分组和结语。"
+}

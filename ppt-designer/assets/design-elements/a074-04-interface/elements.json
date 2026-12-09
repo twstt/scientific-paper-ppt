@@ -1,0 +1,170 @@
+{
+  "id": "a074-04-interface",
+  "name": "三行弧括号与左右双板",
+  "source_asset": "A074.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        31,
+        67,
+        71,
+        48
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        127,
+        44,
+        30,
+        20
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        160,
+        44,
+        30,
+        20
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        195,
+        44,
+        30,
+        20
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        125,
+        69,
+        104,
+        51
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "双竖蓝标记与细线",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "board-0",
+      "name": "浅蓝边框分区",
+      "bounds": [
+        7,
+        31,
+        106,
+        97
+      ]
+    },
+    {
+      "id": "board-1",
+      "name": "浅蓝边框分区",
+      "bounds": [
+        117,
+        31,
+        118,
+        97
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "蓝色标签",
+      "bounds": [
+        79,
+        59,
+        26,
+        8
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "内容行位置",
+      "bounds": [
+        19,
+        22,
+        206,
+        4
+      ]
+    },
+    {
+      "id": "note-1",
+      "name": "内容行位置",
+      "bounds": [
+        14,
+        44,
+        59,
+        12
+      ]
+    },
+    {
+      "id": "note-2",
+      "name": "内容行位置",
+      "bounds": [
+        14,
+        120,
+        93,
+        4
+      ]
+    },
+    {
+      "id": "note-3",
+      "name": "内容行位置",
+      "bounds": [
+        130,
+        123,
+        93,
+        4
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "board-0",
+        "board-1",
+        "tab-0",
+        "note-0",
+        "note-1",
+        "note-2",
+        "note-3"
+      ],
+      "relationship": "左侧由短标签和示意图展开，右栏先排三格结构细节，再接通宽结构图"
+    }
+  ],
+  "visual_balance": "左侧由短标签和示意图展开，右栏先排三格结构细节，再接通宽结构图",
+  "has_picture_slots": true
+}

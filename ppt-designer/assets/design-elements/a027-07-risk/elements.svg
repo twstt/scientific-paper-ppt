@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="title-rule"><rect x="10" y="16" width="241" height="1" fill="#185694"/></g>
+  <g id="blue-risk-header"><rect x="10" y="48" width="241" height="12" fill="#185694"/></g>
+  <g id="three-col-risk-grid"><rect x="10" y="60" width="241" height="79" fill="none" stroke="#CFDEE8" stroke-width=".65"/><path d="M51 60v79 M213 60v79 M10 79h241 M10 99h241 M10 119h241" stroke="#D9E4EC" stroke-width=".6"/></g>
+</svg>

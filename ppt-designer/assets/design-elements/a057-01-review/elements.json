@@ -1,0 +1,137 @@
+{
+  "id": "a057-01-review",
+  "name": "三联研究图与三联论文证据",
+  "source_asset": "A057.01",
+  "also_seen_in": [
+    "A057.03"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后页截图估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        44,
+        73,
+        27
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        94,
+        44,
+        73,
+        27
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        175,
+        44,
+        73,
+        27
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        14,
+        109,
+        78,
+        28
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        99,
+        109,
+        73,
+        28
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        179,
+        109,
+        68,
+        28
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "heading",
+      "name": "页眉细线和起始箭头",
+      "bounds": [
+        0,
+        3,
+        261,
+        13
+      ]
+    },
+    {
+      "id": "hero-cap",
+      "name": "中置斜角蓝签",
+      "bounds": [
+        92,
+        20,
+        76,
+        10
+      ]
+    },
+    {
+      "id": "group-outline",
+      "name": "横向展图区细框",
+      "bounds": [
+        9,
+        25,
+        242,
+        50
+      ]
+    },
+    {
+      "id": "stacked-tags",
+      "name": "成果行蓝色引导签",
+      "bounds": [
+        13,
+        79,
+        30,
+        27
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "heading",
+        "hero-cap",
+        "group-outline",
+        "stacked-tags"
+      ],
+      "relationship": "中央页签压在研究图带上缘，下方论文图按三列对齐。"
+    }
+  ],
+  "visual_balance": "深蓝标记主要阅读起点。"
+}

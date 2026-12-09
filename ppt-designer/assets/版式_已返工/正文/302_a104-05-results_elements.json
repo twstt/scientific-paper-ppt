@@ -1,0 +1,150 @@
+{
+  "id": "a104-05-results",
+  "name": "左表右文档阵与蓝结尾条",
+  "source_asset": "A104.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        163,
+        68,
+        29,
+        13
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        197,
+        68,
+        31,
+        13
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        163,
+        85,
+        65,
+        28
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉下方蓝色细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "通栏提要细框",
+      "bounds": [
+        8,
+        18,
+        226,
+        14
+      ]
+    },
+    {
+      "id": "table",
+      "name": "左侧成果表浅边框",
+      "bounds": [
+        8,
+        42,
+        147,
+        85
+      ]
+    },
+    {
+      "id": "table-title",
+      "name": "表顶部浅蓝栏眉",
+      "bounds": [
+        8,
+        43,
+        147,
+        9
+      ]
+    },
+    {
+      "id": "rules",
+      "name": "表身细蓝行列分隔线",
+      "bounds": [
+        8,
+        52,
+        147,
+        75
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "右侧文件和佐证浅框",
+      "bounds": [
+        159,
+        42,
+        75,
+        85
+      ]
+    },
+    {
+      "id": "evidence-head",
+      "name": "右区浅蓝说明签",
+      "bounds": [
+        160,
+        52,
+        73,
+        9
+      ]
+    },
+    {
+      "id": "evidence-foot",
+      "name": "右区深蓝底签",
+      "bounds": [
+        160,
+        118,
+        73,
+        7
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "table",
+        "table-title",
+        "rules",
+        "evidence",
+        "evidence-head",
+        "evidence-foot"
+      ],
+      "relationship": "左宽右窄，左侧以表格呈现成果条目，右侧聚合上排小图和下方宽图，蓝色短签收住证据栏。"
+    }
+  ],
+  "visual_balance": "左宽右窄，左侧以表格呈现成果条目，右侧聚合上排小图和下方宽图，蓝色短签收住证据栏。",
+  "has_picture_slots": true
+}

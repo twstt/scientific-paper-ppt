@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="385" viewBox="0 0 850 385">
+  <defs>
+    <linearGradient id="fade"><stop stop-color="#34795F" stop-opacity="0"/><stop offset=".4" stop-color="#34795F"/><stop offset=".6" stop-color="#34795F"/><stop offset="1" stop-color="#34795F" stop-opacity="0"/></linearGradient>
+    <linearGradient id="arrow"><stop stop-color="#075942"/><stop offset="1" stop-color="#075942" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g id="thin-rule"><rect x="0" y="42" width="850" height="3" fill="#075942"/></g>
+  <g id="intro-panel"><rect x="26" y="57" width="798" height="49" fill="#F0F4F3"/><path d="M42 66l5 5-5 5-5-5z" fill="#111111"/></g>
+  <g id="center-fade-bands"><rect x="26" y="115" width="798" height="23" fill="url(#fade)"/><rect x="26" y="288" width="798" height="23" fill="url(#fade)"/></g>
+  <g id="three-figure-frames"><path d="M57 145h230v112H57z M314 145h222v112H314z M563 145h230v112H563z" fill="none" stroke="#D2D2D2" stroke-width=".5"/></g>
+  <g id="mirrored-arrows"><path d="M289 206q7-4 9-10v4q8-1 15-5v22q-7-4-15-5v4q-2-6-9-10z" fill="url(#arrow)"/><path d="M289 206q7-4 9-10v4q8-1 15-5v22q-7-4-15-5v4q-2-6-9-10z" transform="translate(850 0) scale(-1 1)" fill="url(#arrow)"/></g>
+  <g id="closing-panel"><rect x="26" y="317" width="798" height="49" fill="#F7F7F7" stroke="#E5F4EF" stroke-width=".5"/></g>
+</svg>

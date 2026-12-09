@@ -1,0 +1,67 @@
+{
+  "id": "a063-05-risks",
+  "name": "上下两张风险表",
+  "source_asset": "A063.05",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按合图子页估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "浅蓝页眉细线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ],
+      "reuse": {
+        "sample": "a063-01-basis",
+        "element": "title-rule"
+      }
+    },
+    {
+      "id": "frames",
+      "name": "资料区细框",
+      "bounds": [
+        10,
+        24,
+        241,
+        116
+      ]
+    },
+    {
+      "id": "bands",
+      "name": "栏目色条与承托底",
+      "bounds": [
+        10,
+        24,
+        241,
+        73
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "frames",
+        "bands"
+      ],
+      "relationship": "各栏目和图位对齐，主题条对应所属证据或说明。"
+    }
+  ],
+  "visual_balance": "借助栏目和图组的对齐安排阅读顺序。"
+}

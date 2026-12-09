@@ -1,0 +1,162 @@
+{
+  "id": "a096-03-architecture",
+  "name": "左右流程图与右侧三格",
+  "source_asset": "A096.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        58,
+        78,
+        61
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        101,
+        68,
+        88,
+        48
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉左端深蓝竖标与细线",
+      "bounds": [
+        7,
+        1,
+        227,
+        15
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅边提要框",
+      "bounds": [
+        8,
+        18,
+        226,
+        15
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左侧图解浅框",
+      "bounds": [
+        8,
+        42,
+        86,
+        82
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "中部宽图及说明浅框",
+      "bounds": [
+        97,
+        42,
+        96,
+        82
+      ]
+    },
+    {
+      "id": "left-title",
+      "name": "左区浅红说明横带",
+      "bounds": [
+        9,
+        43,
+        84,
+        9
+      ]
+    },
+    {
+      "id": "arrow",
+      "name": "中部深蓝向上箭头",
+      "bounds": [
+        101,
+        47,
+        9,
+        16
+      ]
+    },
+    {
+      "id": "aside-0",
+      "name": "右侧浅蓝短说明签",
+      "bounds": [
+        197,
+        45,
+        37,
+        12
+      ]
+    },
+    {
+      "id": "aside-1",
+      "name": "右侧浅蓝短说明签",
+      "bounds": [
+        197,
+        64,
+        37,
+        12
+      ]
+    },
+    {
+      "id": "aside-2",
+      "name": "右侧浅蓝短说明签",
+      "bounds": [
+        197,
+        83,
+        37,
+        12
+      ]
+    },
+    {
+      "id": "aside-3",
+      "name": "右侧浅蓝短说明签",
+      "bounds": [
+        197,
+        102,
+        37,
+        12
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "left",
+        "middle",
+        "left-title",
+        "arrow",
+        "aside-0",
+        "aside-1",
+        "aside-2",
+        "aside-3"
+      ],
+      "relationship": "左右图板宽度接近，蓝色上箭置于第二组左上方。最右侧纵向短签独立领起四段说明。"
+    }
+  ],
+  "visual_balance": "左右图板宽度接近，蓝色上箭置于第二组左上方。最右侧纵向短签独立领起四段说明。",
+  "has_picture_slots": true
+}

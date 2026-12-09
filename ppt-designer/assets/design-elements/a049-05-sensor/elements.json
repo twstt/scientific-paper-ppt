@@ -1,0 +1,103 @@
+{
+  "id": "a049-05-sensor",
+  "name": "上下交错的传感器图组",
+  "source_asset": "A049.05",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按参考图对应单页近似量取。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        15,
+        63,
+        121,
+        45
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        180,
+        33,
+        66,
+        22
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        143,
+        103,
+        48,
+        31
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        194,
+        103,
+        53,
+        31
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-rule",
+      "name": "蓝色页眉细线",
+      "bounds": [
+        9,
+        16,
+        244,
+        1
+      ]
+    },
+    {
+      "id": "five-sensor-fields",
+      "name": "上部两行与下部双区外框",
+      "bounds": [
+        10,
+        23,
+        241,
+        116
+      ]
+    },
+    {
+      "id": "blue-sensor-badges",
+      "name": "双圆标与右部竖签",
+      "bounds": [
+        64,
+        23,
+        91,
+        71
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-rule",
+        "five-sensor-fields",
+        "blue-sensor-badges"
+      ],
+      "relationship": "按每页的栏头、边界和图组位置恢复布局。"
+    }
+  ],
+  "visual_balance": "主图保留矩形框，深蓝辅助识别组间结构。"
+}

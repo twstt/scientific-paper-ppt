@@ -1,0 +1,99 @@
+{
+  "id": "a173-02-elements",
+  "name": "蓝橙交替四段圆环",
+  "source_asset": "A173.02",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 274,
+    "height": 155,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后页缩图估算；同一证据格内的小图按组合占位。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        15,
+        55,
+        68,
+        21
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        180,
+        56,
+        74,
+        20
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        15,
+        117,
+        108,
+        22
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        150,
+        117,
+        111,
+        22
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "four-sector-ring",
+      "name": "蓝橙交替四段圆环",
+      "bounds": [
+        102,
+        49,
+        69,
+        69
+      ],
+      "role": "双色外环围住中央结论位"
+    },
+    {
+      "id": "four-evidence-fields",
+      "name": "四块浅底内容区",
+      "bounds": [
+        7,
+        22,
+        260,
+        123
+      ],
+      "role": "四块内容框按圆环中心分区"
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "four-sector-ring"
+      ],
+      "relationship": "双色外环围住中央结论位"
+    },
+    {
+      "elements": [
+        "four-evidence-fields"
+      ],
+      "relationship": "四块内容框按圆环中心分区"
+    }
+  ],
+  "visual_balance": "主轴或环心建立第一阅读位置，其余内容围绕该位置排列。"
+}

@@ -1,0 +1,229 @@
+{
+  "id": "a101-05-approach",
+  "name": "左层级板与右侧曲线图",
+  "source_asset": "A101.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        133,
+        43,
+        96,
+        70
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "左端斜切页签与浅蓝页眉",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅边提要框",
+      "bounds": [
+        8,
+        19,
+        226,
+        16
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左侧方案区浅框",
+      "bounds": [
+        8,
+        38,
+        119,
+        76
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右侧宽图证据浅框",
+      "bounds": [
+        131,
+        38,
+        102,
+        76
+      ]
+    },
+    {
+      "id": "roof",
+      "name": "蓝色屋顶形栏目顶签",
+      "bounds": [
+        9,
+        39,
+        117,
+        10
+      ]
+    },
+    {
+      "id": "module-0",
+      "name": "横排模块浅色签",
+      "bounds": [
+        10,
+        54,
+        17,
+        12
+      ]
+    },
+    {
+      "id": "module-1",
+      "name": "横排模块浅色签",
+      "bounds": [
+        30,
+        54,
+        17,
+        12
+      ]
+    },
+    {
+      "id": "module-2",
+      "name": "横排模块浅色签",
+      "bounds": [
+        50,
+        54,
+        17,
+        12
+      ]
+    },
+    {
+      "id": "module-3",
+      "name": "横排模块浅色签",
+      "bounds": [
+        70,
+        54,
+        17,
+        12
+      ]
+    },
+    {
+      "id": "module-4",
+      "name": "横排模块浅色签",
+      "bounds": [
+        90,
+        54,
+        17,
+        12
+      ]
+    },
+    {
+      "id": "module-5",
+      "name": "横排模块浅色签",
+      "bounds": [
+        110,
+        54,
+        17,
+        12
+      ]
+    },
+    {
+      "id": "tag-0",
+      "name": "模块下四色说明短签",
+      "bounds": [
+        10,
+        77,
+        25,
+        7
+      ]
+    },
+    {
+      "id": "tag-1",
+      "name": "模块下四色说明短签",
+      "bounds": [
+        39,
+        77,
+        25,
+        7
+      ]
+    },
+    {
+      "id": "tag-2",
+      "name": "模块下四色说明短签",
+      "bounds": [
+        68,
+        77,
+        25,
+        7
+      ]
+    },
+    {
+      "id": "tag-3",
+      "name": "模块下四色说明短签",
+      "bounds": [
+        97,
+        77,
+        25,
+        7
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "左侧下缘深蓝横签",
+      "bounds": [
+        9,
+        91,
+        117,
+        8
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "通栏浅蓝归纳带",
+      "bounds": [
+        8,
+        119,
+        226,
+        9
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "left",
+        "right",
+        "roof",
+        "module-0",
+        "module-1",
+        "module-2",
+        "module-3",
+        "module-4",
+        "module-5",
+        "tag-0",
+        "tag-1",
+        "tag-2",
+        "tag-3",
+        "stripe",
+        "closing"
+      ],
+      "relationship": "左边用屋顶形蓝条、并列模块和底部蓝带分层，右边独立宽图。四色短签分隔模块类型，底部浅蓝带联结左右。"
+    }
+  ],
+  "visual_balance": "左边用屋顶形蓝条、并列模块和底部蓝带分层，右边独立宽图。四色短签分隔模块类型，底部浅蓝带联结左右。",
+  "has_picture_slots": true
+}

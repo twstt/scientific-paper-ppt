@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="green-rail"><rect x="8" y="0" width="6" height="16" fill="#197A54"/></g>
+  <g id="left-oval-labels"><rect x="11" y="24" width="46" height="10" rx="5" fill="#197A54"/><rect x="11" y="54" width="46" height="10" rx="5" fill="#197A54"/></g>
+  <g id="three-photo-panes"><rect x="10" y="81" width="79" height="55" fill="none" stroke="#CDDDE1" stroke-width=".7"/><rect x="91" y="81" width="79" height="55" fill="none" stroke="#CDDDE1" stroke-width=".7"/><rect x="173" y="81" width="79" height="55" fill="none" stroke="#CDDDE1" stroke-width=".7"/></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="title-rule"><rect x="9" y="16" width="243" height="1" fill="#123F9B"/></g>
+  <g id="section-frames"><rect x="9" y="21" width="242" height="25" fill="none" stroke="#CFDDE9" stroke-width=".7"/><rect x="10" y="74" width="58" height="53" fill="none" stroke="#CFDDE9" stroke-width=".7"/><rect x="71" y="74" width="58" height="53" fill="none" stroke="#CFDDE9" stroke-width=".7"/><rect x="132" y="74" width="58" height="53" fill="none" stroke="#CFDDE9" stroke-width=".7"/><rect x="193" y="74" width="58" height="53" fill="none" stroke="#CFDDE9" stroke-width=".7"/></g>
+  <g id="section-tabs"><rect x="10" y="69" width="58" height="13" fill="#123F9B"/><rect x="71" y="69" width="58" height="13" fill="#123F9B"/><rect x="132" y="69" width="58" height="13" fill="#123F9B"/><rect x="193" y="69" width="58" height="13" fill="#123F9B"/></g>
+  <g id="section-washes"><rect x="10" y="128" width="241" height="12" fill="#EDF4FA"/></g>
+</svg>

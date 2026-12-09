@@ -1,0 +1,52 @@
+{
+  "id": "a055-01-technology",
+  "name": "两栏彩色技术对照",
+  "source_asset": "A055.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按原图对应子页估算，合图中的细碎图按组留位。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "blue-bars",
+      "name": "蓝色栏头或承托色条",
+      "bounds": [
+        10,
+        54,
+        241,
+        75
+      ]
+    },
+    {
+      "id": "frames",
+      "name": "证据区浅色细框",
+      "bounds": [
+        10,
+        24,
+        241,
+        92
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-bars",
+        "frames"
+      ],
+      "relationship": "蓝色色条和细框对齐其所属证据区。"
+    }
+  ],
+  "visual_balance": "以证据栏宽度和蓝条建立阅读顺序。"
+}

@@ -1,0 +1,162 @@
+{
+  "id": "a096-04-demand-two",
+  "name": "中央环图与两翼双图",
+  "source_asset": "A096.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        57,
+        53,
+        35
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        177,
+        57,
+        53,
+        35
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉左端深蓝竖标与细线",
+      "bounds": [
+        7,
+        1,
+        227,
+        15
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅边提要框",
+      "bounds": [
+        8,
+        18,
+        226,
+        15
+      ]
+    },
+    {
+      "id": "panel-0",
+      "name": "左右两侧照片浅框",
+      "bounds": [
+        8,
+        42,
+        61,
+        70
+      ]
+    },
+    {
+      "id": "upper-0",
+      "name": "照片上方蓝色题签",
+      "bounds": [
+        8,
+        42,
+        61,
+        8
+      ]
+    },
+    {
+      "id": "lower-0",
+      "name": "照片下方蓝色题签",
+      "bounds": [
+        8,
+        96,
+        61,
+        8
+      ]
+    },
+    {
+      "id": "panel-1",
+      "name": "左右两侧照片浅框",
+      "bounds": [
+        173,
+        42,
+        61,
+        70
+      ]
+    },
+    {
+      "id": "upper-1",
+      "name": "照片上方蓝色题签",
+      "bounds": [
+        173,
+        42,
+        61,
+        8
+      ]
+    },
+    {
+      "id": "lower-1",
+      "name": "照片下方蓝色题签",
+      "bounds": [
+        173,
+        96,
+        61,
+        8
+      ]
+    },
+    {
+      "id": "cycle",
+      "name": "中央红蓝两段环形箭头",
+      "bounds": [
+        88,
+        51,
+        65,
+        57
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "通栏浅红结语底",
+      "bounds": [
+        8,
+        118,
+        226,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "panel-0",
+        "upper-0",
+        "lower-0",
+        "panel-1",
+        "upper-1",
+        "lower-1",
+        "cycle",
+        "closing"
+      ],
+      "relationship": "中央双色环夹在左、右证据板之间，左右图框同高，各用上下深蓝短签区分。通栏浅红归纳底收尾。"
+    }
+  ],
+  "visual_balance": "中央双色环夹在左、右证据板之间，左右图框同高，各用上下深蓝短签区分。通栏浅红归纳底收尾。",
+  "has_picture_slots": true
+}

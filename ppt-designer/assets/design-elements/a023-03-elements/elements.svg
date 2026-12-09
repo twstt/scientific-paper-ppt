@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="two-header-ticks"><path d="M7 4h6v12H7z M15 4h2v12h-2z" fill="#1668A4"/></g>
+  <g id="timeline-three-dots"><path d="M57 38h193" stroke="#0B5FA1"/><path d="M87 38h.01 M153 38h.01 M220 38h.01" stroke="#0B5FA1" stroke-width="7" stroke-linecap="round"/></g>
+  <g id="left-badges"><rect x="12" y="44" width="39" height="10" fill="#EAF3FA"/><rect x="12" y="57" width="39" height="10" fill="#EAF3FA"/><rect x="12" y="70" width="39" height="10" fill="#EAF3FA"/></g>
+  <g id="mechanism-section"><rect x="12" y="89" width="68" height="9" fill="#0B5FA1"/></g>
+</svg>

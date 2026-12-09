@@ -1,0 +1,141 @@
+{
+  "id": "a102-03-architecture",
+  "name": "蓝色阶梯环配右侧三列",
+  "source_asset": "A102.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉浅蓝细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "双行通栏提要浅框",
+      "bounds": [
+        8,
+        18,
+        226,
+        16
+      ]
+    },
+    {
+      "id": "levels",
+      "name": "左侧三个阶梯状蓝色梯形",
+      "bounds": [
+        13,
+        49,
+        89,
+        62
+      ]
+    },
+    {
+      "id": "panel-0",
+      "name": "右侧三列说明框",
+      "bounds": [
+        106,
+        45,
+        41,
+        68
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "分区胶囊短签",
+      "bounds": [
+        108,
+        40,
+        37,
+        7
+      ]
+    },
+    {
+      "id": "panel-1",
+      "name": "右侧三列说明框",
+      "bounds": [
+        149,
+        45,
+        41,
+        68
+      ]
+    },
+    {
+      "id": "tab-1",
+      "name": "分区胶囊短签",
+      "bounds": [
+        151,
+        40,
+        37,
+        7
+      ]
+    },
+    {
+      "id": "panel-2",
+      "name": "右侧三列说明框",
+      "bounds": [
+        192,
+        45,
+        41,
+        68
+      ]
+    },
+    {
+      "id": "tab-2",
+      "name": "分区胶囊短签",
+      "bounds": [
+        194,
+        40,
+        37,
+        7
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "底部浅蓝归纳带",
+      "bounds": [
+        8,
+        118,
+        226,
+        10
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "levels",
+        "panel-0",
+        "tab-0",
+        "panel-1",
+        "tab-1",
+        "panel-2",
+        "tab-2",
+        "closing"
+      ],
+      "relationship": "左侧三层蓝色斜面作为视觉起点，右侧三列胶囊栏眉对应说明。通栏浅蓝底带把左右归在一起。"
+    }
+  ],
+  "visual_balance": "左侧三层蓝色斜面作为视觉起点，右侧三列胶囊栏眉对应说明。通栏浅蓝底带把左右归在一起。"
+}

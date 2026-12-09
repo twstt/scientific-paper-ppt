@@ -1,0 +1,260 @@
+{
+  "id": "a103-04-target",
+  "name": "多层流程卡与右侧三红签",
+  "source_asset": "A103.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        64,
+        67,
+        26
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        87,
+        64,
+        67,
+        26
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        162,
+        64,
+        67,
+        26
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "斜切蓝角标和蓝色细线",
+      "bounds": [
+        4,
+        3,
+        230,
+        13
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "通栏提要浅边框",
+      "bounds": [
+        8,
+        18,
+        226,
+        17
+      ]
+    },
+    {
+      "id": "section",
+      "name": "左上深蓝分节短签",
+      "bounds": [
+        8,
+        38,
+        35,
+        8
+      ]
+    },
+    {
+      "id": "upper-0",
+      "name": "三组证据浅边框",
+      "bounds": [
+        8,
+        48,
+        74,
+        44
+      ]
+    },
+    {
+      "id": "title-0",
+      "name": "浅蓝组题签",
+      "bounds": [
+        8,
+        48,
+        74,
+        8
+      ]
+    },
+    {
+      "id": "upper-1",
+      "name": "三组证据浅边框",
+      "bounds": [
+        83,
+        48,
+        74,
+        44
+      ]
+    },
+    {
+      "id": "title-1",
+      "name": "浅蓝组题签",
+      "bounds": [
+        83,
+        48,
+        74,
+        8
+      ]
+    },
+    {
+      "id": "upper-2",
+      "name": "三组证据浅边框",
+      "bounds": [
+        158,
+        48,
+        74,
+        44
+      ]
+    },
+    {
+      "id": "title-2",
+      "name": "浅蓝组题签",
+      "bounds": [
+        158,
+        48,
+        74,
+        8
+      ]
+    },
+    {
+      "id": "start-0",
+      "name": "左端蓝色短签",
+      "bounds": [
+        8,
+        96,
+        20,
+        7
+      ]
+    },
+    {
+      "id": "end-0",
+      "name": "右端红色短签",
+      "bounds": [
+        180,
+        96,
+        52,
+        7
+      ]
+    },
+    {
+      "id": "link-0",
+      "name": "朝向右端的浅蓝短箭",
+      "bounds": [
+        165,
+        96,
+        13,
+        7
+      ]
+    },
+    {
+      "id": "start-1",
+      "name": "左端蓝色短签",
+      "bounds": [
+        8,
+        107,
+        20,
+        7
+      ]
+    },
+    {
+      "id": "end-1",
+      "name": "右端红色短签",
+      "bounds": [
+        180,
+        107,
+        52,
+        7
+      ]
+    },
+    {
+      "id": "link-1",
+      "name": "朝向右端的浅蓝短箭",
+      "bounds": [
+        165,
+        107,
+        13,
+        7
+      ]
+    },
+    {
+      "id": "start-2",
+      "name": "左端蓝色短签",
+      "bounds": [
+        8,
+        118,
+        20,
+        7
+      ]
+    },
+    {
+      "id": "end-2",
+      "name": "右端红色短签",
+      "bounds": [
+        180,
+        118,
+        52,
+        7
+      ]
+    },
+    {
+      "id": "link-2",
+      "name": "朝向右端的浅蓝短箭",
+      "bounds": [
+        165,
+        118,
+        13,
+        7
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "section",
+        "upper-0",
+        "title-0",
+        "upper-1",
+        "title-1",
+        "upper-2",
+        "title-2",
+        "start-0",
+        "end-0",
+        "link-0",
+        "start-1",
+        "end-1",
+        "link-1",
+        "start-2",
+        "end-2",
+        "link-2"
+      ],
+      "relationship": "三幅例图等高并列。下方三行各从左侧蓝签起笔，沿浅色短箭指向右侧红签。"
+    }
+  ],
+  "visual_balance": "三幅例图等高并列。下方三行各从左侧蓝签起笔，沿浅色短箭指向右侧红签。",
+  "has_picture_slots": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "a060-01-basis",
+  "name": "三列分项与递进箭头",
+  "source_asset": "A060.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后页截图估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "header-line",
+      "name": "蓝色页眉细线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ]
+    },
+    {
+      "id": "matrix",
+      "name": "不等高三栏资料框",
+      "bounds": [
+        10,
+        46,
+        242,
+        93
+      ]
+    },
+    {
+      "id": "steps",
+      "name": "下半区三枚斜边步骤签",
+      "bounds": [
+        101,
+        95,
+        151,
+        9
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header-line",
+        "matrix",
+        "steps"
+      ],
+      "relationship": "水平色带定位信息组，细框对齐对应栏位。"
+    }
+  ],
+  "visual_balance": "以蓝色栏签和下方横带引导阅读。"
+}

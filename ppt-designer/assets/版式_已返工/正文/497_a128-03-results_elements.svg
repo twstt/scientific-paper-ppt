@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="134" viewBox="0 0 242 134">
+<g id="header"><path d="M7 14.5h227" stroke="#518c7f" stroke-width=".65"/></g>
+<g id="divider"><path d="M119 23v101m4-87h111v87H123z" fill="none" stroke="#b2cbbf" stroke-width=".7"/></g>
+<g id="left-cap"><rect x="8" y="63" width="108" height="7" fill="#1b6a5c"/></g>
+<g id="sequence"><path d="M157 33h8v-2l5 3.5-5 3.5v-2h-8zm27 0h8v-2l5 3.5-5 3.5v-2h-8z" fill="#b6383e"/></g>
+<g id="summary"><rect x="126" y="120" width="105" height="6" fill="#f3e5e4"/></g>
+</svg>

@@ -1,0 +1,73 @@
+{
+  "id": "a062-03-results",
+  "name": "两层成果表配右侧证书",
+  "source_asset": "A062.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后页或多页合图估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        177,
+        32,
+        59,
+        66
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "navy-header",
+      "name": "深蓝通栏页眉",
+      "bounds": [
+        0,
+        0,
+        261,
+        16
+      ]
+    },
+    {
+      "id": "frames",
+      "name": "双栏资料细框",
+      "bounds": [
+        10,
+        22,
+        241,
+        88
+      ]
+    },
+    {
+      "id": "bands",
+      "name": "局部深蓝栏签",
+      "bounds": [
+        10,
+        22,
+        155,
+        57
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "navy-header",
+        "frames",
+        "bands"
+      ],
+      "relationship": "通栏页眉定位，图文框沿两栏及证据图位置对齐。"
+    }
+  ],
+  "visual_balance": "用深蓝页眉统一页面，内容区以独立矩形留图位。"
+}

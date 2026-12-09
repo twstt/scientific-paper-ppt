@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="training-title-pill"><rect x="97" y="21" width="66" height="10" rx="5" fill="#104E92"/></g>
+  <g id="training-note-outline"><rect x="10" y="35" width="241" height="47" fill="none" stroke="#CCDFEA" stroke-width=".65"/></g>
+  <g id="left-training-labels"><rect x="13" y="37" width="22" height="9" fill="#ECF5FA"/><rect x="13" y="50" width="22" height="9" fill="#ECF5FA"/><rect x="13" y="63" width="22" height="9" fill="#ECF5FA"/></g>
+  <g id="thin-footer"><rect x="0" y="145" width="261" height="2" fill="#104E92"/></g>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "a024-03-cover",
+  "name": "细蓝页脚封面",
+  "source_asset": "A024.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "来自图集中对应单页，按截图近似量取。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        0,
+        0,
+        261,
+        148
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "low-blue-rim",
+      "name": "底部蓝色双弧",
+      "bounds": [
+        0,
+        120,
+        261,
+        28
+      ]
+    },
+    {
+      "id": "frosted-title-plinth",
+      "name": "标题下浅蓝斜边承托",
+      "bounds": [
+        19,
+        87,
+        223,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "low-blue-rim",
+        "frosted-title-plinth"
+      ],
+      "relationship": "保持原页栏宽、色条和图框的位置关系。"
+    }
+  ],
+  "visual_balance": "主题色只占页眉、分区标记和小面积标题底。"
+}

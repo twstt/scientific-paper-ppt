@@ -1,0 +1,87 @@
+{
+  "id": "a049-06-benefits",
+  "name": "经济效益说明及两幅图",
+  "source_asset": "A049.06",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "图集中对应子页归一化近似尺寸。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        87,
+        67,
+        57,
+        66
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        151,
+        67,
+        96,
+        67
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "页眉蓝色细线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ],
+      "reuse": {
+        "sample": "a049-06-materials",
+        "element": "title-rule"
+      }
+    },
+    {
+      "id": "section-frames",
+      "name": "开头说明与底部三栏",
+      "bounds": [
+        9,
+        24,
+        242,
+        116
+      ]
+    },
+    {
+      "id": "section-tabs",
+      "name": "右下图区左侧蓝色栏签",
+      "bounds": [
+        9,
+        63,
+        74,
+        10
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "section-frames",
+        "section-tabs"
+      ],
+      "relationship": "按原图证据区、栏签与引导底的位置对齐。"
+    }
+  ],
+  "visual_balance": "主题蓝集中于可复用栏签，图片以独立矩形框留位。"
+}

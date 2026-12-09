@@ -1,0 +1,63 @@
+{
+  "id": "a126-03-cover",
+  "name": "深蓝标题带与双侧署名线",
+  "source_asset": "A126.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "title-field",
+      "name": "深蓝标题大色面",
+      "bounds": [
+        0,
+        0,
+        242,
+        94
+      ]
+    },
+    {
+      "id": "signature",
+      "name": "署名两侧浅色短线",
+      "bounds": [
+        68,
+        83,
+        105,
+        2
+      ]
+    },
+    {
+      "id": "labels",
+      "name": "左下两枚深蓝胶囊",
+      "bounds": [
+        13,
+        104,
+        31,
+        17
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-field",
+        "signature",
+        "labels"
+      ],
+      "relationship": "上部大面积深蓝建立标题焦点，中间署名由两侧短线定位，下部用两枚短签承接信息。"
+    }
+  ],
+  "visual_balance": "上部大面积深蓝建立标题焦点，中间署名由两侧短线定位，下部用两枚短签承接信息。"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "a050-02-bottleneck",
+  "name": "四组问题图配独立蓝签",
+  "source_asset": "A050.02",
+  "also_seen_in": [
+    "A050.01"
+  ],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "图集中对应子页归一化近似尺寸。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        15,
+        84,
+        53,
+        33
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        74,
+        84,
+        53,
+        33
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        133,
+        84,
+        54,
+        33
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        193,
+        84,
+        53,
+        33
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "title-rule",
+      "name": "页眉蓝色细线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ],
+      "reuse": {
+        "sample": "a049-06-materials",
+        "element": "title-rule"
+      }
+    },
+    {
+      "id": "section-frames",
+      "name": "主张细框及四张证据卡",
+      "bounds": [
+        9,
+        21,
+        242,
+        106
+      ]
+    },
+    {
+      "id": "section-tabs",
+      "name": "四枚深蓝题签",
+      "bounds": [
+        10,
+        69,
+        241,
+        13
+      ]
+    },
+    {
+      "id": "section-washes",
+      "name": "局部浅蓝收束底",
+      "bounds": [
+        10,
+        128,
+        241,
+        12
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "title-rule",
+        "section-frames",
+        "section-tabs",
+        "section-washes"
+      ],
+      "relationship": "按原图证据区、栏签与引导底的位置对齐。"
+    }
+  ],
+  "visual_balance": "主题蓝集中于可复用栏签，图片以独立矩形框留位。"
+}

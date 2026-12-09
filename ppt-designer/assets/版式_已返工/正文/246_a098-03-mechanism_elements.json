@@ -1,0 +1,181 @@
+{
+  "id": "a098-03-mechanism",
+  "name": "左竖签与红色粗箭",
+  "source_asset": "A098.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        23,
+        49,
+        41,
+        24
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        80,
+        51,
+        36,
+        12
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        124,
+        54,
+        38,
+        17
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        181,
+        48,
+        45,
+        21
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        181,
+        77,
+        45,
+        21
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉下深蓝细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅边提要框",
+      "bounds": [
+        8,
+        18,
+        226,
+        13
+      ]
+    },
+    {
+      "id": "main",
+      "name": "整页流程浅色外框",
+      "bounds": [
+        8,
+        34,
+        226,
+        74
+      ]
+    },
+    {
+      "id": "rail",
+      "name": "左端竖蓝签",
+      "bounds": [
+        8,
+        35,
+        10,
+        72
+      ]
+    },
+    {
+      "id": "node-0",
+      "name": "中央纵排深蓝条",
+      "bounds": [
+        76,
+        42,
+        45,
+        7
+      ]
+    },
+    {
+      "id": "node-1",
+      "name": "中央纵排深蓝条",
+      "bounds": [
+        76,
+        65,
+        45,
+        7
+      ]
+    },
+    {
+      "id": "node-2",
+      "name": "中央纵排深蓝条",
+      "bounds": [
+        76,
+        88,
+        45,
+        7
+      ]
+    },
+    {
+      "id": "right-header",
+      "name": "右边证据区浅蓝栏眉",
+      "bounds": [
+        177,
+        36,
+        52,
+        8
+      ]
+    },
+    {
+      "id": "arrow",
+      "name": "下部红色粗横箭",
+      "bounds": [
+        92,
+        109,
+        64,
+        11
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "main",
+        "rail",
+        "node-0",
+        "node-1",
+        "node-2",
+        "right-header",
+        "arrow"
+      ],
+      "relationship": "左侧竖签领起骨架，中央三条蓝色短签上下衔接，右端双图垂直排布。底部红箭集中引导到右侧说明。"
+    }
+  ],
+  "visual_balance": "左侧竖签领起骨架，中央三条蓝色短签上下衔接，右端双图垂直排布。底部红箭集中引导到右侧说明。",
+  "has_picture_slots": true
+}

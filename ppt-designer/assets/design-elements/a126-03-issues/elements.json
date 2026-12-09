@@ -1,0 +1,125 @@
+{
+  "id": "a126-03-issues",
+  "name": "左三联图与右侧双色签",
+  "source_asset": "A126.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        66,
+        38,
+        36
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        51,
+        66,
+        38,
+        36
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        91,
+        66,
+        38,
+        36
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        138,
+        81,
+        42,
+        31
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        187,
+        81,
+        42,
+        31
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "蓝色章节短签和页眉线",
+      "bounds": [
+        5,
+        3,
+        229,
+        12
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅蓝引导框",
+      "bounds": [
+        8,
+        19,
+        225,
+        16
+      ]
+    },
+    {
+      "id": "tags",
+      "name": "左红右蓝三枚局部签",
+      "bounds": [
+        10,
+        39,
+        213,
+        9
+      ]
+    },
+    {
+      "id": "split",
+      "name": "左右图组边缘细线和底部短线",
+      "bounds": [
+        8,
+        51,
+        225,
+        72
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "tags",
+        "split"
+      ],
+      "relationship": "左侧三联实物图从红签起读，右侧双图由两枚蓝色胶囊区分，底部短线统一收束。"
+    }
+  ],
+  "visual_balance": "左侧三联实物图从红签起读，右侧双图由两枚蓝色胶囊区分，底部短线统一收束。",
+  "has_picture_slots": true
+}

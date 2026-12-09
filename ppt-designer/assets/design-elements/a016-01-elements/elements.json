@@ -1,0 +1,115 @@
+{
+  "id": "a016-01-elements",
+  "name": "双层说明与左右证据图",
+  "source_asset": "A016.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集中改后页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        72,
+        132,
+        63
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        151,
+        73,
+        44,
+        49
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        198,
+        73,
+        51,
+        49
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "green-marker",
+      "name": "标题前深绿竖块",
+      "bounds": [
+        4,
+        0,
+        7,
+        16
+      ]
+    },
+    {
+      "id": "stacked-class-labels",
+      "name": "两枚纵向绿签",
+      "bounds": [
+        11,
+        24,
+        43,
+        42
+      ]
+    },
+    {
+      "id": "two-claim-rows",
+      "name": "两层说明薄框",
+      "bounds": [
+        10,
+        22,
+        242,
+        45
+      ]
+    },
+    {
+      "id": "evidence-area-outline",
+      "name": "大图组外框",
+      "bounds": [
+        10,
+        70,
+        242,
+        69
+      ]
+    },
+    {
+      "id": "right-claim-wash",
+      "name": "证据图下浅红底",
+      "bounds": [
+        149,
+        124,
+        101,
+        11
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "green-marker",
+        "stacked-class-labels",
+        "two-claim-rows",
+        "evidence-area-outline",
+        "right-claim-wash"
+      ],
+      "relationship": "按参考图对齐分组线、色块及占位框。"
+    }
+  ],
+  "visual_balance": "以主题色安排阅读层级。"
+}

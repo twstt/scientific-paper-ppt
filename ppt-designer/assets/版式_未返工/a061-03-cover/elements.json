@@ -1,0 +1,62 @@
+{
+  "id": "a061-03-cover",
+  "name": "白底绿色上扬弧",
+  "source_asset": "A061.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按合图子页估算位置。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        0,
+        0,
+        261,
+        148
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "curve",
+      "name": "绿色封面弧带",
+      "bounds": [
+        0,
+        85,
+        261,
+        28
+      ]
+    },
+    {
+      "id": "signer",
+      "name": "绿色署名胶囊",
+      "bounds": [
+        93,
+        91,
+        75,
+        12
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "curve",
+        "signer"
+      ],
+      "relationship": "细框标出资料分区，色签与对应栏对齐。"
+    }
+  ],
+  "visual_balance": "主题绿用于标题和分组，保留图位。"
+}

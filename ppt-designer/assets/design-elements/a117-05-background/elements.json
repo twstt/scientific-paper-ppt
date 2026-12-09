@@ -1,0 +1,223 @@
+{
+  "id": "a117-05-background",
+  "name": "左侧图阵与中央圆环",
+  "source_asset": "A117.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        46,
+        26,
+        23
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        41,
+        46,
+        26,
+        23
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        69,
+        46,
+        26,
+        23
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        13,
+        80,
+        26,
+        23
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        41,
+        80,
+        26,
+        23
+      ]
+    },
+    {
+      "id": "figure-6",
+      "kind": "picture",
+      "bounds": [
+        69,
+        80,
+        26,
+        23
+      ]
+    },
+    {
+      "id": "figure-7",
+      "kind": "picture",
+      "bounds": [
+        171,
+        80,
+        62,
+        33
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "蓝色斜切页签与浅蓝细横线",
+      "bounds": [
+        3,
+        2,
+        232,
+        14
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "通栏浅灰蓝导语底",
+      "bounds": [
+        7,
+        18,
+        228,
+        19
+      ]
+    },
+    {
+      "id": "grid",
+      "name": "左侧两排小图浅框",
+      "bounds": [
+        8,
+        41,
+        91,
+        74
+      ]
+    },
+    {
+      "id": "grid-top",
+      "name": "上排深蓝图签",
+      "bounds": [
+        11,
+        70,
+        84,
+        6
+      ]
+    },
+    {
+      "id": "grid-bottom",
+      "name": "下排深蓝图签",
+      "bounds": [
+        11,
+        104,
+        84,
+        7
+      ]
+    },
+    {
+      "id": "ring-mat",
+      "name": "中栏圆环浅蓝底",
+      "bounds": [
+        105,
+        41,
+        52,
+        74
+      ]
+    },
+    {
+      "id": "cycle",
+      "name": "四段环形箭头及中心留白",
+      "bounds": [
+        107,
+        51,
+        48,
+        48
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右侧说明及大图的浅框",
+      "bounds": [
+        163,
+        41,
+        72,
+        74
+      ]
+    },
+    {
+      "id": "right-title",
+      "name": "右边斜切的蓝色栏签",
+      "bounds": [
+        163,
+        41,
+        58,
+        8
+      ]
+    },
+    {
+      "id": "links",
+      "name": "图阵、圆环与右栏之间的箭头",
+      "bounds": [
+        98,
+        72,
+        68,
+        8
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "底部浅蓝归纳带",
+      "bounds": [
+        7,
+        117,
+        228,
+        11
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "grid",
+        "grid-top",
+        "grid-bottom",
+        "ring-mat",
+        "cycle",
+        "right",
+        "right-title",
+        "links",
+        "closing"
+      ],
+      "relationship": "左边两排小图各用一条深蓝底签，中间四色环组织信息，右边由蓝签引出大图。左右两枚箭头将三组连成一条阅读线。"
+    }
+  ],
+  "visual_balance": "左边两排小图各用一条深蓝底签，中间四色环组织信息，右边由蓝签引出大图。左右两枚箭头将三组连成一条阅读线。",
+  "has_picture_slots": true
+}

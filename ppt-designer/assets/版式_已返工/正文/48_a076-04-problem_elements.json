@@ -1,0 +1,151 @@
+{
+  "id": "a076-04-problem",
+  "name": "上方三行提示与双图",
+  "source_asset": "A076.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        64,
+        91,
+        58
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        131,
+        64,
+        96,
+        58
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "白底章节标记和蓝色细线",
+      "bounds": [
+        0,
+        0,
+        242,
+        15
+      ]
+    },
+    {
+      "id": "box-0",
+      "name": "浅蓝轮廓分区",
+      "bounds": [
+        7,
+        18,
+        228,
+        39
+      ]
+    },
+    {
+      "id": "box-1",
+      "name": "浅蓝轮廓分区",
+      "bounds": [
+        7,
+        59,
+        228,
+        66
+      ]
+    },
+    {
+      "id": "box-2",
+      "name": "浅蓝轮廓分区",
+      "bounds": [
+        18,
+        29,
+        24,
+        7
+      ]
+    },
+    {
+      "id": "box-3",
+      "name": "浅蓝轮廓分区",
+      "bounds": [
+        18,
+        37,
+        24,
+        7
+      ]
+    },
+    {
+      "id": "box-4",
+      "name": "浅蓝轮廓分区",
+      "bounds": [
+        18,
+        45,
+        24,
+        7
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "蓝色题签或底带",
+      "bounds": [
+        111,
+        65,
+        10,
+        56
+      ]
+    },
+    {
+      "id": "note-0",
+      "name": "说明行位置",
+      "bounds": [
+        10,
+        22,
+        217,
+        5
+      ]
+    },
+    {
+      "id": "note-1",
+      "name": "说明行位置",
+      "bounds": [
+        47,
+        32,
+        182,
+        24
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "box-0",
+        "box-1",
+        "box-2",
+        "box-3",
+        "box-4",
+        "tab-0",
+        "note-0",
+        "note-1"
+      ],
+      "relationship": "三行问题标签引出并列双场景图，中间用窄竖栏标记切换"
+    }
+  ],
+  "visual_balance": "三行问题标签引出并列双场景图，中间用窄竖栏标记切换",
+  "has_picture_slots": true
+}

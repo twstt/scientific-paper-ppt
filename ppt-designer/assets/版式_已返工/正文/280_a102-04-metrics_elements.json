@@ -1,0 +1,192 @@
+{
+  "id": "a102-04-metrics",
+  "name": "三列技术图与通栏结论",
+  "source_asset": "A102.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        10,
+        57,
+        57,
+        27
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        81,
+        56,
+        87,
+        55
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        177,
+        44,
+        53,
+        23
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        177,
+        71,
+        53,
+        20
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        177,
+        95,
+        53,
+        20
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉浅蓝细线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "双行通栏提要浅框",
+      "bounds": [
+        8,
+        18,
+        226,
+        16
+      ]
+    },
+    {
+      "id": "panel-0",
+      "name": "三栏各自的浅边外框",
+      "bounds": [
+        8,
+        38,
+        63,
+        79
+      ]
+    },
+    {
+      "id": "tab-0",
+      "name": "各栏深蓝栏眉",
+      "bounds": [
+        8,
+        38,
+        63,
+        6
+      ]
+    },
+    {
+      "id": "panel-1",
+      "name": "三栏各自的浅边外框",
+      "bounds": [
+        75,
+        38,
+        96,
+        79
+      ]
+    },
+    {
+      "id": "tab-1",
+      "name": "各栏深蓝栏眉",
+      "bounds": [
+        75,
+        38,
+        96,
+        6
+      ]
+    },
+    {
+      "id": "panel-2",
+      "name": "三栏各自的浅边外框",
+      "bounds": [
+        174,
+        38,
+        60,
+        79
+      ]
+    },
+    {
+      "id": "tab-2",
+      "name": "各栏深蓝栏眉",
+      "bounds": [
+        174,
+        38,
+        60,
+        6
+      ]
+    },
+    {
+      "id": "left-caption",
+      "name": "左图下浅蓝说明底",
+      "bounds": [
+        10,
+        88,
+        57,
+        7
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "深蓝通栏结语",
+      "bounds": [
+        8,
+        120,
+        226,
+        8
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "panel-0",
+        "tab-0",
+        "panel-1",
+        "tab-1",
+        "panel-2",
+        "tab-2",
+        "left-caption",
+        "closing"
+      ],
+      "relationship": "左窄栏和中宽栏分别组织说明及主图。右侧三幅等宽图沿竖向堆叠，深蓝结论带对齐三栏边线。"
+    }
+  ],
+  "visual_balance": "左窄栏和中宽栏分别组织说明及主图。右侧三幅等宽图沿竖向堆叠，深蓝结论带对齐三栏边线。",
+  "has_picture_slots": true
+}

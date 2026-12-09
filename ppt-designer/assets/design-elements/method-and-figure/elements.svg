@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="855" height="480" viewBox="0 0 855 480">
+  <title>研究方法与示意图 · 设计元素层</title>
+  <desc>从参考图手工描绘的可编辑矢量元素。透明区域为真实内容留位。</desc>
+  <defs>
+    <linearGradient id="header-fade" x1="0%" x2="100%">
+      <stop offset="0" stop-color="#0F584A"/>
+      <stop offset="43%" stop-color="#287265"/>
+      <stop offset="68%" stop-color="#4D847B"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="intro-fade" x1="0%" x2="100%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#FBF2F1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="methods-fade" x1="0%" x2="100%">
+      <stop offset="0" stop-color="#EBFCF9"/>
+      <stop offset="72%" stop-color="#F3FCFA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <g id="header-rule">
+    <path d="M24 49H832" fill="none" stroke="#185348" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="header-band">
+    <rect y="63" width="855" height="35" fill="url(#header-fade)"/>
+  </g>
+  <g id="double-chevron">
+    <path d="M27 72h9l6 8-6 8h-9l6-8z" fill="#9FC6BC" opacity=".46"/>
+    <path d="M39 72h7l6 8-6 8h-7l6-8z" fill="#B1D2CA" opacity=".69"/>
+  </g>
+  <g id="intro-band">
+    <rect y="102" width="855" height="29" fill="url(#intro-fade)"/>
+  </g>
+  <g id="method-outline">
+    <rect x="26.5" y="145.5" width="448" height="310" fill="none" stroke="#EDF0EE" stroke-width="1"/>
+  </g>
+  <g id="folded-tab">
+    <path d="M15 159h13v10l-13-6z" fill="#0A4036"/>
+    <path d="M15 132h88a18 18 0 0 1 18 18v13H15z" fill="#115B4B"/>
+  </g>
+  <g id="grouping-brackets" fill="none" stroke="#6A9A91" stroke-width="1">
+    <path d="M122 276h18m16-56h-16v113h16m63-113h16v113h-16"/>
+  </g>
+  <g id="input-tag">
+    <rect x="43" y="261" width="79" height="30" fill="#DEF9F4" stroke="#C3ECE3" stroke-width="1"/>
+  </g>
+  <g id="stacked-cards" fill="#FFFFFF" stroke="#EFF1EF" stroke-width="1">
+    <rect x="156" y="207" width="63" height="24"/>
+    <rect x="156" y="264" width="63" height="24"/>
+    <rect x="156" y="320" width="63" height="24"/>
+  </g>
+  <g id="paired-vertical-arrows" fill="#185D4F">
+    <path d="M180 258h2v-16h2l-3-5-3 5h2zM191 237h2v16h2l-3 5-3-5h2z"/>
+    <path d="M180 315h2v-16h2l-3-5-3 5h2zM191 294h2v16h2l-3 5-3-5h2z"/>
+  </g>
+  <g id="green-flow-arrows" fill="#185D4F">
+    <path d="M241 242h8v-4l8 7-8 7v-4h-8z"/>
+    <path d="M241 304h8v-4l8 7-8 7v-4h-8z"/>
+  </g>
+  <g id="dashed-boundary">
+    <rect x="259.5" y="215.5" width="91" height="121" fill="none" stroke="#C7423E" stroke-width="1" stroke-dasharray="3 2"/>
+  </g>
+  <g id="pink-cards" fill="#F9E5E6" stroke="#E9B0AE" stroke-width="1">
+    <rect x="267" y="230" width="76" height="30"/>
+    <rect x="267" y="291" width="76" height="30"/>
+  </g>
+  <g id="plus-marker">
+    <path d="M302 266h7v6h6v7h-6v6h-7v-6h-6v-7h6z" fill="#B9100E"/>
+  </g>
+  <g id="red-output-arrow">
+    <path d="M346 273h12v-5l7 8-7 8v-5h-12z" fill="#BD1916"/>
+  </g>
+  <g id="output-oval">
+    <ellipse cx="414" cy="276" rx="48" ry="26" fill="#0E5849"/>
+  </g>
+  <g id="methods-band">
+    <rect x="27" y="358" width="447" height="97" fill="url(#methods-fade)"/>
+  </g>
+  <g id="bullet-dots" fill="#112E29">
+    <circle cx="70" cy="378" r="4.3"/>
+    <circle cx="195" cy="378" r="4.3"/>
+    <circle cx="320" cy="378" r="4.3"/>
+  </g>
+</svg>

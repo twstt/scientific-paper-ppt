@@ -1,0 +1,109 @@
+{
+  "id": "a016-04-elements",
+  "name": "四段推进与三列证据",
+  "source_asset": "A016.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集中改后页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        100,
+        77,
+        79,
+        60
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        183,
+        76,
+        67,
+        34
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "green-marker",
+      "name": "标题前深绿竖块",
+      "bounds": [
+        4,
+        0,
+        7,
+        16
+      ],
+      "reuse": {
+        "sample": "a016-01-elements",
+        "element": "green-marker"
+      }
+    },
+    {
+      "id": "intro-chip",
+      "name": "浅绿底内白燕尾",
+      "bounds": [
+        12,
+        23,
+        11,
+        10
+      ]
+    },
+    {
+      "id": "four-phase-cards",
+      "name": "四枚阶段薄框",
+      "bounds": [
+        12,
+        48,
+        240,
+        25
+      ]
+    },
+    {
+      "id": "stage-connectors",
+      "name": "三枚阶段接续箭头",
+      "bounds": [
+        64,
+        57,
+        128,
+        8
+      ]
+    },
+    {
+      "id": "right-result-pills",
+      "name": "两枚绿色成果胶囊",
+      "bounds": [
+        184,
+        103,
+        66,
+        34
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "green-marker",
+        "intro-chip",
+        "four-phase-cards",
+        "stage-connectors",
+        "right-result-pills"
+      ],
+      "relationship": "按参考图对齐分组线、色块及占位框。"
+    }
+  ],
+  "visual_balance": "以主题色安排阅读层级。"
+}

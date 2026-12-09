@@ -1,0 +1,67 @@
+{
+  "id": "a060-04-risks",
+  "name": "四格风险说明与竖向蓝签",
+  "source_asset": "A060.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "依据改后页截图估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "headline-rule",
+      "name": "细页眉线",
+      "bounds": [
+        9,
+        16,
+        243,
+        1
+      ],
+      "reuse": {
+        "sample": "a060-01-basis",
+        "element": "header-line"
+      }
+    },
+    {
+      "id": "frames",
+      "name": "内容细框",
+      "bounds": [
+        10,
+        24,
+        241,
+        108
+      ]
+    },
+    {
+      "id": "bands",
+      "name": "主题色栏签",
+      "bounds": [
+        10,
+        55,
+        137,
+        77
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "headline-rule",
+        "frames",
+        "bands"
+      ],
+      "relationship": "色签贴近所属内容区，细框保持行列对齐。"
+    }
+  ],
+  "visual_balance": "以主题色限定层级，证据图使用空矩形。"
+}

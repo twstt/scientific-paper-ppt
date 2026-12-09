@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="title-rule"><path d="M9 16h243" stroke="#658DB1"/></g>
+  <g id="frames"><rect x="10" y="22" width="241" height="15" fill="none" stroke="#CADCE9" stroke-width=".7"/><rect x="10" y="42" width="140" height="94" fill="none" stroke="#CADCE9" stroke-width=".7"/><rect x="152" y="42" width="99" height="94" fill="none" stroke="#CADCE9" stroke-width=".7"/></g>
+  <g id="bands"><rect x="12" y="45" width="14" height="17" fill="#154A93"/><rect x="12" y="65" width="14" height="15" fill="#154A93"/></g>
+</svg>

@@ -1,0 +1,94 @@
+{
+  "id": "a024-06-planned-work",
+  "name": "上下证据图与要点说明",
+  "source_asset": "A024.06",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按合图中对应子页估算各区位置。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        14,
+        60,
+        64,
+        40
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        14,
+        105,
+        63,
+        34
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-title-rule",
+      "name": "通栏标题细线",
+      "bounds": [
+        10,
+        16,
+        241,
+        1
+      ]
+    },
+    {
+      "id": "light-intro",
+      "name": "开头浅蓝说明区",
+      "bounds": [
+        10,
+        22,
+        241,
+        28
+      ]
+    },
+    {
+      "id": "two-framed-rows",
+      "name": "上下两组证据薄框",
+      "bounds": [
+        10,
+        53,
+        241,
+        86
+      ]
+    },
+    {
+      "id": "paired-topic-ovals",
+      "name": "两枚蓝底圆角步骤标签",
+      "bounds": [
+        91,
+        108,
+        28,
+        27
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-title-rule",
+        "light-intro",
+        "two-framed-rows",
+        "paired-topic-ovals"
+      ],
+      "relationship": "各证据区保留原图左右、上下顺序与等距对齐。"
+    }
+  ],
+  "visual_balance": "用蓝色栏目和清晰的图位框建立主次。"
+}

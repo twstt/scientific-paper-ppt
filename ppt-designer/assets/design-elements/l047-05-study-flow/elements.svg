@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="127" viewBox="0 0 226 127">
+  <g id="number-tab"><rect width="23" height="16" fill="#2355A2"/></g>
+  <g id="vertical-nodes"><path d="M16 39v66" stroke="#3469A6"/><path d="M16 40h.01m0 32h.01" stroke="#2355A2" stroke-linecap="round" stroke-width="13"/><circle cx="16" cy="104" r="7" fill="#B41E25"/></g>
+  <g id="center-boundary"><rect x="90" y="30" width="70" height="96" fill="none" stroke="#CA8A8A" stroke-width=".6"/></g>
+  <g id="column-tabs"><path d="M34 37h58v10H34z M99 37h58v10H99z M164 37h58v10h-58z" fill="#EDF3FA"/></g>
+</svg>

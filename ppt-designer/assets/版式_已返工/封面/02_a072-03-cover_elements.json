@@ -1,0 +1,86 @@
+{
+  "id": "a072-03-cover",
+  "name": "蓝色封面与居中胶囊组",
+  "source_asset": "A072.03",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按对应子页预览估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "box-0",
+      "name": "浅蓝证据区",
+      "bounds": [
+        0,
+        103,
+        242,
+        31
+      ]
+    },
+    {
+      "id": "tag-0",
+      "name": "蓝色引导签",
+      "bounds": [
+        0,
+        0,
+        242,
+        103
+      ]
+    },
+    {
+      "id": "tag-1",
+      "name": "蓝色引导签",
+      "bounds": [
+        87,
+        83,
+        67,
+        10
+      ]
+    },
+    {
+      "id": "copy-0",
+      "name": "说明行位置",
+      "bounds": [
+        64,
+        108,
+        114,
+        18
+      ]
+    },
+    {
+      "id": "center",
+      "name": "标题层级和浅蓝内描边胶囊",
+      "bounds": [
+        22,
+        10,
+        198,
+        83
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "box-0",
+        "tag-0",
+        "tag-1",
+        "copy-0",
+        "center"
+      ],
+      "relationship": "蓝色大块承托居中双行标题和署名胶囊，下方白底放两行信息"
+    }
+  ],
+  "visual_balance": "蓝色大块承托居中双行标题和署名胶囊，下方白底放两行信息"
+}

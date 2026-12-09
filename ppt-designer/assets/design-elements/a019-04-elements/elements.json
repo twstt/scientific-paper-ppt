@@ -1,0 +1,108 @@
+{
+  "id": "a019-04-elements",
+  "name": "左栏双组与三联证据带",
+  "source_asset": "A019.04",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集中对应改后页或模板页估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        94,
+        64,
+        45
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        83,
+        95,
+        91,
+        45
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        180,
+        95,
+        68,
+        45
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "blue-title-rule",
+      "name": "蓝色页眉细线",
+      "bounds": [
+        9,
+        16,
+        244,
+        1
+      ],
+      "reuse": {
+        "sample": "a019-01-elements",
+        "element": "blue-title-rule"
+      }
+    },
+    {
+      "id": "blue-vertical-tags",
+      "name": "三枚竖向分组条",
+      "bounds": [
+        10,
+        22,
+        141,
+        62
+      ]
+    },
+    {
+      "id": "red-mini-caps",
+      "name": "中部上下浅红标签框",
+      "bounds": [
+        119,
+        26,
+        17,
+        50
+      ]
+    },
+    {
+      "id": "triptych-label-wash",
+      "name": "下部图带浅蓝题底",
+      "bounds": [
+        10,
+        82,
+        241,
+        11
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "blue-title-rule",
+        "blue-vertical-tags",
+        "red-mini-caps",
+        "triptych-label-wash"
+      ],
+      "relationship": "保持参考页的位置、栏框和色签关联。"
+    }
+  ],
+  "visual_balance": "主题色支持导航与分组，照片与图表使用空框。"
+}

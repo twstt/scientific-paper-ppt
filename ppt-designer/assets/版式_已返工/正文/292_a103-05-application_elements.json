@@ -1,0 +1,181 @@
+{
+  "id": "a103-05-application",
+  "name": "左右蓝板与四照组合",
+  "source_asset": "A103.05",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        11,
+        79,
+        49,
+        38
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        63,
+        79,
+        48,
+        38
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        129,
+        79,
+        30,
+        38
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        162,
+        79,
+        30,
+        38
+      ]
+    },
+    {
+      "id": "figure-5",
+      "kind": "picture",
+      "bounds": [
+        195,
+        79,
+        34,
+        38
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "斜切蓝角标和蓝色细线",
+      "bounds": [
+        4,
+        3,
+        230,
+        13
+      ]
+    },
+    {
+      "id": "brief",
+      "name": "通栏提要浅边框",
+      "bounds": [
+        8,
+        18,
+        226,
+        17
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "图组前浅蓝过渡带",
+      "bounds": [
+        8,
+        38,
+        226,
+        8
+      ]
+    },
+    {
+      "id": "panel-0",
+      "name": "案例图组浅边框",
+      "bounds": [
+        8,
+        49,
+        111,
+        79
+      ]
+    },
+    {
+      "id": "head-0",
+      "name": "案例板深蓝栏眉",
+      "bounds": [
+        8,
+        49,
+        111,
+        8
+      ]
+    },
+    {
+      "id": "cap-0",
+      "name": "图组下方浅红签",
+      "bounds": [
+        10,
+        119,
+        107,
+        6
+      ]
+    },
+    {
+      "id": "panel-1",
+      "name": "案例图组浅边框",
+      "bounds": [
+        123,
+        49,
+        111,
+        79
+      ]
+    },
+    {
+      "id": "head-1",
+      "name": "案例板深蓝栏眉",
+      "bounds": [
+        123,
+        49,
+        111,
+        8
+      ]
+    },
+    {
+      "id": "cap-1",
+      "name": "图组下方浅红签",
+      "bounds": [
+        125,
+        119,
+        107,
+        6
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "brief",
+        "bridge",
+        "panel-0",
+        "head-0",
+        "cap-0",
+        "panel-1",
+        "head-1",
+        "cap-1"
+      ],
+      "relationship": "两组案例用蓝色栏眉区分。左边两幅宽图、右边三幅窄图统一顶线和图高，图下浅红签承接各自说明。"
+    }
+  ],
+  "visual_balance": "两组案例用蓝色栏眉区分。左边两幅宽图、右边三幅窄图统一顶线和图高，图下浅红签承接各自说明。",
+  "has_picture_slots": true
+}

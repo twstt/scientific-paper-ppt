@@ -1,0 +1,84 @@
+{
+  "id": "a023-03-elements",
+  "name": "三点横轴与下部机制图",
+  "source_asset": "A023.03",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集对应参考页估算比例和颜色。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        77,
+        94,
+        140,
+        43
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "two-header-ticks",
+      "name": "页眉双竖块",
+      "bounds": [
+        7,
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "timeline-three-dots",
+      "name": "三点蓝色横轴",
+      "bounds": [
+        57,
+        34,
+        193,
+        8
+      ]
+    },
+    {
+      "id": "left-badges",
+      "name": "左列三枚浅底签",
+      "bounds": [
+        12,
+        44,
+        39,
+        36
+      ]
+    },
+    {
+      "id": "mechanism-section",
+      "name": "左下蓝色机制区签",
+      "bounds": [
+        12,
+        89,
+        68,
+        9
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "two-header-ticks",
+        "timeline-three-dots",
+        "left-badges",
+        "mechanism-section"
+      ],
+      "relationship": "按来源页的图文框对齐组签、色条和标注。"
+    }
+  ],
+  "visual_balance": "图片位置使用空心矩形框，色块强调栏目与结论。"
+}

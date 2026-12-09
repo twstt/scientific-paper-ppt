@@ -1,0 +1,93 @@
+{
+  "id": "a026-06-conditions",
+  "name": "保障条件三张照片",
+  "source_asset": "A026.06",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图集中对应子页的截图估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        12,
+        82,
+        75,
+        51
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        93,
+        82,
+        75,
+        51
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        175,
+        82,
+        75,
+        51
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "green-rail",
+      "name": "绿色标题竖块",
+      "bounds": [
+        8,
+        0,
+        6,
+        16
+      ]
+    },
+    {
+      "id": "left-oval-labels",
+      "name": "两枚绿色胶囊段签",
+      "bounds": [
+        11,
+        24,
+        46,
+        41
+      ]
+    },
+    {
+      "id": "three-photo-panes",
+      "name": "三联保障照片细框",
+      "bounds": [
+        10,
+        81,
+        242,
+        55
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "green-rail",
+        "left-oval-labels",
+        "three-photo-panes"
+      ],
+      "relationship": "按参考页复用同款栏签、分组框和标记，保留证据图位置。"
+    }
+  ],
+  "visual_balance": "图位是正文视觉重点，深色标记范围受限。"
+}

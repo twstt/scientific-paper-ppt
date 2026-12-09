@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="497" height="280" viewBox="0 0 497 280">
+  <defs><linearGradient id="blue-fade"><stop stop-color="#6DA4D7" stop-opacity="0"/><stop offset="1" stop-color="#1963AD"/></linearGradient><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#E4EDFB"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+  <g id="header"><rect width="497" height="30" fill="#104F9B"/></g>
+  <g id="panels"><path d="M14 67h250v201H14z M293 82h182v178H293z" fill="#FFF" stroke="#D7E4F3"/></g>
+  <g id="corner-ribbon"><path d="M456 81h9l10 10v10z" fill="#1464AA"/></g>
+  <g id="cross-column-arrows"><path id="arrow" d="M264 116l15-4v-6l13 11-13 11v-6l-15-3z" fill="url(#blue-fade)"/><use href="#arrow" y="34"/><use href="#arrow" y="69"/><use href="#arrow" y="103"/></g>
+  <g id="number-discs"><path d="M312 120h.01m0 22h.01m0 23h.01m0 26h.01m0 30h.01" stroke="#1262B1" stroke-linecap="round" stroke-width="13"/></g>
+</svg>

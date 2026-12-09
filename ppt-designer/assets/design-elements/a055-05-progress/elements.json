@@ -1,0 +1,52 @@
+{
+  "id": "a055-05-progress",
+  "name": "分阶段进度条",
+  "source_asset": "A055.05",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按图对应页的相对位置估算。",
+  "slots": [],
+  "has_picture_slots": false,
+  "elements": [
+    {
+      "id": "panes",
+      "name": "信息分区细框",
+      "bounds": [
+        10,
+        24,
+        241,
+        114
+      ]
+    },
+    {
+      "id": "accents",
+      "name": "蓝色栏头及阶段标记",
+      "bounds": [
+        20,
+        24,
+        231,
+        107
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "panes",
+        "accents"
+      ],
+      "relationship": "将蓝色标记贴合对应分区和阅读次序。"
+    }
+  ],
+  "visual_balance": "用蓝色对齐信息组，图片用矩形框占位。"
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="148" viewBox="0 0 261 148">
+  <g id="title-rule"><rect x="8" y="16" width="245" height="1" fill="#245D98"/></g>
+  <g id="evidence-boxes"><rect x="10" y="49" width="114" height="87" fill="none" stroke="#D5DEE4" stroke-width=".6"/><rect x="128" y="49" width="123" height="87" fill="none" stroke="#D5DEE4" stroke-width=".6"/></g>
+  <g id="blue-local-tag"><rect x="10" y="41" width="34" height="11" fill="#245D98"/></g>
+  <g id="indicator-grid"><rect x="12" y="121" width="34" height="14" fill="none" stroke="#D5DEE4" stroke-width=".6"/><rect x="50" y="121" width="34" height="14" fill="none" stroke="#D5DEE4" stroke-width=".6"/><rect x="88" y="121" width="35" height="14" fill="none" stroke="#D5DEE4" stroke-width=".6"/></g>
+</svg>

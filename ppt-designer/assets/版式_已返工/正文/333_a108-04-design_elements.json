@@ -1,0 +1,161 @@
+{
+  "id": "a108-04-design",
+  "name": "左大图与右侧上下分图",
+  "source_asset": "A108.04",
+  "also_seen_in": [],
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 242,
+    "height": 134,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按改后子页预览估算。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        69,
+        99,
+        44
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        130,
+        47,
+        100,
+        32
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        130,
+        85,
+        100,
+        30
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "header",
+      "name": "页眉细蓝线",
+      "bounds": [
+        8,
+        14,
+        226,
+        1
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "通栏浅蓝导语底",
+      "bounds": [
+        8,
+        18,
+        226,
+        17
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左宽图与说明的共用浅框",
+      "bounds": [
+        8,
+        39,
+        107,
+        82
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右侧双图证据栏",
+      "bounds": [
+        126,
+        39,
+        108,
+        82
+      ]
+    },
+    {
+      "id": "section",
+      "name": "图证组上方浅蓝横签",
+      "bounds": [
+        46,
+        39,
+        150,
+        7
+      ]
+    },
+    {
+      "id": "node-0",
+      "name": "中缝红色节点底",
+      "bounds": [
+        116,
+        53,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "node-1",
+      "name": "中缝红色节点底",
+      "bounds": [
+        116,
+        90,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "left-caption",
+      "name": "左图下浅蓝注释底",
+      "bounds": [
+        10,
+        115,
+        103,
+        5
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "底部通栏深蓝结论面",
+      "bounds": [
+        0,
+        122,
+        242,
+        10
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "header",
+        "intro",
+        "left",
+        "right",
+        "section",
+        "node-0",
+        "node-1",
+        "left-caption",
+        "closing"
+      ],
+      "relationship": "左侧上文下图，右侧两幅图分居浅蓝边框内。窄色签和两枚红色编号沿中缝引导视线。"
+    }
+  ],
+  "visual_balance": "左侧上文下图，右侧两幅图分居浅蓝边框内。窄色签和两枚红色编号沿中缝引导视线。",
+  "has_picture_slots": true
+}

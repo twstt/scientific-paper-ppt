@@ -1,0 +1,114 @@
+{
+  "id": "a021-01-elements",
+  "name": "政策背景四图带",
+  "source_asset": "A021.01",
+  "asset": "elements.svg",
+  "canvas": {
+    "width": 261,
+    "height": 148,
+    "unit": "px"
+  },
+  "bounds_order": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "bounds_note": "按来源图改后页近似取值。",
+  "slots": [
+    {
+      "id": "figure-1",
+      "kind": "picture",
+      "bounds": [
+        13,
+        65,
+        55,
+        38
+      ]
+    },
+    {
+      "id": "figure-2",
+      "kind": "picture",
+      "bounds": [
+        70,
+        65,
+        52,
+        38
+      ]
+    },
+    {
+      "id": "figure-3",
+      "kind": "picture",
+      "bounds": [
+        133,
+        65,
+        58,
+        38
+      ]
+    },
+    {
+      "id": "figure-4",
+      "kind": "picture",
+      "bounds": [
+        194,
+        65,
+        52,
+        38
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "chapter-chip",
+      "name": "左上蓝章节块",
+      "bounds": [
+        10,
+        0,
+        17,
+        17
+      ]
+    },
+    {
+      "id": "blue-rule",
+      "name": "页眉浅蓝线",
+      "bounds": [
+        9,
+        16,
+        244,
+        1
+      ]
+    },
+    {
+      "id": "split-gallery-frames",
+      "name": "两组并排资料框",
+      "bounds": [
+        9,
+        48,
+        243,
+        63
+      ]
+    },
+    {
+      "id": "claim-summary-field",
+      "name": "横跨全页的浅灰底",
+      "bounds": [
+        9,
+        113,
+        243,
+        25
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "elements": [
+        "chapter-chip",
+        "blue-rule",
+        "split-gallery-frames",
+        "claim-summary-field"
+      ],
+      "relationship": "分组色板和图位按原页的栏宽及基线对齐。"
+    }
+  ],
+  "visual_balance": "主题色用于定位，图文证据区留位。"
+}
