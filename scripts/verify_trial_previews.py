@@ -29,9 +29,10 @@ def inline_images(path, project):
                  and p.is_file(),"只能渲染项目内静态图件")
             e.set(k,f"data:{mt};base64,"+base64.b64encode(p.read_bytes()).decode())
     ET.register_namespace("","http://www.w3.org/2000/svg")
+    ET.register_namespace("xlink","http://www.w3.org/1999/xlink")
     return ET.tostring(tree.getroot(),encoding="unicode")
 
-def verify(path, channel="msedge", render_dir=None):
+def verify(path, channel="msedge", render_dir=None, on_layout=None):
     from PIL import Image, ImageChops
     try:
         from playwright.sync_api import Error, sync_playwright
@@ -49,6 +50,10 @@ def verify(path, channel="msedge", render_dir=None):
         page=browser.new_page(viewport={"width":1280,"height":720},device_scale_factor=1,
                               java_script_enabled=False)
         page.route("**/*",lambda route:route.abort())
+        source_page = None
+        if on_layout is not None:
+            source_page = browser.new_page(viewport={"width":1280,"height":720},java_script_enabled=False)
+            source_page.route("**/*",lambda route:route.abort())
         if render_dir is not None:
             render_dir.mkdir(exist_ok=False)
         for row in d["slides"]:
@@ -65,7 +70,43 @@ def verify(path, channel="msedge", render_dir=None):
                 diff=ImageChops.difference(rendered.convert("RGB"),actual.convert("RGB"))
                 mae=sum((k%256)*n for k,n in enumerate(diff.histogram()))/(3*rendered.width*rendered.height)
                 need(mae<=.25,f"P{row['page']:02} PNG 与同源 SVG 实际画面不一致（MAE {mae:.3f}）")
+                if on_layout is not None:
+                    on_layout(page,source_page,row["page"])
                 print(f"P{row['page']:02} 复渲染通过，MAE={mae:.4f}")
+        browser.close()
+
+
+def verify_composition_layout(path, evidence, reference_path, references, boxes):
+    """Check actual source-to-trial geometry while rendering the same review pages."""
+    from composition_proof import (browser_geometry, validate_page, source_geometry,
+                                   validate_background_section, pdf_geometry, BODY_EXCLUDED)
+    from stage_contract import sha
+    d=read(path)
+    need(d.get("references_sha256")==sha(reference_path) and references.get("source")==evidence.get("source")
+         and len(d["slides"])==len(evidence["slides"])==len(references["slides"]),
+         "第 3 步试排必须绑定本版第 2 步 SVG 选型记录")
+    validate_background_section(evidence,d)
+
+    def check(n,texts,source_page):
+        src=evidence["slides"][n-1]
+        if src.get("kind") in BODY_EXCLUDED: return
+        row=d["slides"][n-1]
+        basis=references["slides"][n-1]["basis"]
+        regions=source_geometry(source_page,reference_path,basis,row["trial_review"])
+        validate_page(src,row,basis,texts,boxes[n],regions)
+
+    if d.get("trial_mode")=="svg":
+        verify(path, on_layout=lambda page,source_page,n:
+               check(n,browser_geometry(page)["texts"],source_page))
+        return
+    import pymupdf
+    from playwright.sync_api import sync_playwright
+    pdf=bound(path.parent,d["trial_pdf"])
+    with pymupdf.open(pdf) as doc, sync_playwright() as pw:
+        browser=pw.chromium.launch(channel="msedge",headless=True,timeout=20000)
+        page=browser.new_page(java_script_enabled=False)
+        page.route("**/*",lambda route:route.abort())
+        for n,pg in enumerate(doc,1):check(n,pdf_geometry(pg),page)
         browser.close()
 
 def main():

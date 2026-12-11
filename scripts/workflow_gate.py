@@ -146,6 +146,8 @@ def main():
         if not historic:
             state = require_open(steps, 5 if a.stage == "prepare" else 7)
             stages = manifests(state, steps, 4 if a.stage == "prepare" else 6)
+            from workflow_steps import require_composition_proof
+            require_composition_proof(state,stages[1][1])
         result = ready(a.plan, stages)
         if a.stage == "prepare":
             if a.receipt.resolve() == a.plan.resolve() or a.receipt.suffix.lower() != ".json":

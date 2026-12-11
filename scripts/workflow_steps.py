@@ -50,6 +50,13 @@ def manifests(state, path, through):
         out[i] = (f, check_manifest(i, f))
     return out
 
+def require_composition_proof(state, evidence):
+    if evidence.get("layout_profile") != "proposal-svg":
+        from composition_proof import VERSION
+        if state.get("3",{}).get("composition_proof_version") != VERSION:
+            raise ValueError("第 3 步须用现行正文构图检查重新核验；不要沿用旧放行")
+
+
 def act(path,action,step,artifacts=(),review=""):
     state=load(path); key=str(step)
     if action!="hold":
@@ -59,7 +66,10 @@ def act(path,action,step,artifacts=(),review=""):
             check_manifest(2,Path(state["2"]["artifacts"][0]["file"]))
         if step==4:
             from draft_first import actual_boxes
-            actual_boxes(Path(state["3"]["artifacts"][0]["file"]),Path(state["1"]["artifacts"][0]["file"]))
+            from stage_contract import read
+            ep=Path(state["1"]["artifacts"][0]["file"])
+            require_composition_proof(state,read(ep))
+            actual_boxes(Path(state["3"]["artifacts"][0]["file"]),ep)
         if state.get(key,{}).get("status")=="pass" or any(int(k)>step for k in state):
             raise ValueError("此步或后续已处理，先标记 hold 再回退")
         state[key]={"status":"in_progress"}
@@ -90,6 +100,7 @@ def act(path,action,step,artifacts=(),review=""):
             from stage_contract import read
             from on_screen import text_plan
             text_plan(record_path,read(record_path))
+        composition_proof_version=None
         if step==3:
             from draft_first import actual_boxes
             boxes = actual_boxes(record_path,Path(state["1"]["artifacts"][0]["file"]))
@@ -101,7 +112,14 @@ def act(path,action,step,artifacts=(),review=""):
             from layout_route import validate_visual_route
             validate_visual_route(evidence,comp,boxes)
             draft_texts(record_path,comp,text_plan(ev_file,evidence))
-            if comp.get("trial_mode") == "svg":
+            if evidence.get("layout_profile") != "proposal-svg":
+                from composition_proof import VERSION
+                from verify_trial_previews import verify_composition_layout
+                rp=Path(state["2"]["artifacts"][0]["file"])
+                refs=check_manifest(2,rp)
+                verify_composition_layout(record_path,evidence,rp,refs,boxes)
+                composition_proof_version=VERSION
+            elif comp.get("trial_mode") == "svg":
                 from verify_trial_previews import verify
                 verify(record_path)
         if step == 7:
@@ -125,6 +143,8 @@ def act(path,action,step,artifacts=(),review=""):
         if len({v["file"] for v in values})!=len(values):
             raise ValueError("同一产物不可重复计入")
         state[key]={"status":"pass","review":review.strip(),"artifacts":values}
+        if composition_proof_version is not None:
+            state[key]["composition_proof_version"]=composition_proof_version
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(path)

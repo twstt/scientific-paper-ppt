@@ -25,7 +25,7 @@
 |---|---|
 | 1 `evidence` | `paper` 锁定原文；`mode:"new"` 或 `"revision"`。修订额外填 `baseline`、`changed_pages`、`preserve_media`（仅改排版时 true）。`slides[]` 每页 `claim, source, reading_order`，在最终计划对应 `page_claim, page_source, evidence_order`。 |
 | 2 `references` | `contact_sheet` 锁定总览，`library_root` 可显式配置已返工库；confirm 在本步绑定同会话的 stage1、selection、stage2、result、session 及 source、confirmation_ref。`slides[].basis` 与最终计划完全一致。`basis` 有 `id, svg, observation, observation_file, observation_line, structure`。svg、CSV 路径相对 PLAN；行号含表头。无合适的库内候选时用 `mode:"custom", candidates:[实际核查项], reason, structure`，不填假 SVG。 |
-| 3 `composition` | `slides[].nature` 与最终计划一致，第 3 步默认 trial_mode=svg，逐页 trial_svg 与 trial_render；可选 PPTX 模式。 |
+| 3 `composition` | `slides[].nature` 与最终计划一致，第 3 步默认 trial_mode=svg，逐页 trial_svg 与 trial_render；可选 PPTX 模式。普通文献结果页按 [Nature 模块](../modules/nature-visual/MODULE.md) 登记逐组图文、排法取舍和元素落点，步骤 3 与最终计划绑定时均检查。 |
 | 4 `construction` | `slides[].pptmaster` 与最终计划一致；design_spec、spec_lock 绑定文件；不再提供 confirm，第 2 步回执继续生效。 |
 | 5 `drawing` | `method:"ppt-master-native"`，`prepare, pptx, svg_report, build_log` 由 `native_build.py` 生成。原生局部编辑使用 `method:"native-revision"`，`svg_report` 写实际比对 JSON（类型 `native-revision-report`；见下），日志真实记录修改和必要的文字修正。 |
 | 6 `screening` | `qa, montage` 为同版逐页验收与总览文件的引用；另加 measurement 绑定下节测量输出。QA 根字段 `pptx_sha256, slides`；每页 `page, render, render_sha256, status:"pass", review`，正文另加 `blank_pct, max_single_image_pct, navigation, reading_order_review`。 |
@@ -73,3 +73,16 @@
 **独立反馈记忆（必走）：** 执行[反馈登记 → 项目召回 → 画前校验 → 放映复核](../modules/style-memory/MODULE.md)。以现有风格库为基础，新要求提交给结构化记忆脚本，按范围复用；不能只在聊天里答应，也不能把单稿要求写成全局规则。
 
 第 2 步放行时就核对实际 SVG 与观察 CSV 行、论文和页数，所选原件和 CSV 的指纹纳入阶段总账。不等到开画前才发现选错或被换版；如果其间变动，从第 2 步重验。
+
+## 第 3 步正文实物检查（普通文献，不改开题分支）
+
+第 2 步仍先选合适的整页 SVG 和观察行，不固定原框、原比例与配色。第 3 步 `composition.references_sha256` 必须是同版第 2 步参考清单的 SHA-256。每张非封面/目录的正文页，使用已返工 SVG 时在 `trial_review.basis_links` 记录至少一条真正沿用的区域关系。例：
+
+```json
+{"source_ids":["main","side"],"relation":"left_of","targets":[{"panel":"Fig. 2i"},{"text_row":5}]}
+```
+
+- 两个源 ID 必须在打开的已返工 SVG 中唯一且有实际渲染几何。选原有区域的 ID，不改素材。两个落点只能是该页真实原图（同版已核图号）或第 1 步 `on_screen` 中有原文出处的文字（1 起算）；不能用装饰或空容器当证据。支持左/右 `left_of` 和上/下 `above`，比较的是实际分区，不检查像不像固定模板。有其他布局先找一个真正继承的主关系作为锚点。实无合适基底，回第 2 步按原有自设计分支记录看过的候选与理由，不填假 ID。
+- 结果页原有 `figure_text_pairs` 仍逐组覆盖图件；为每组补 `visual_role`（`comparison` 或 `support`，每页至少一个比较组）。每个比较组补 `screen_comparison`，如 `{"rows":[6,7],"test":"联合组","control":"抗 PD-L1 单药","finding":"终点重量低于"}`。三项必须在这些实际配文中出现；不把图注、测量名称或全页标题当每组结论。程序检查被绑定配文与本组实际距离、是否覆盖原图、是否更近别组，以及跨比较组重复使用同一句。辅助图可以从属于同一主结论，不强制补数值或逐图另配一句。确属原文没有对应对照的直接观察，可用 `visual_role:"observation"`，沿用 `screen_comparison.rows`，填 `observed`、`finding` 对应实际文字及 `why_no_comparator`；不可用它跳过作者已做的对照。结果页至少有一个比较组或直接观察组；措辞不得把相关性或观察夸成因果。
+- 背景页加 `trial_review.background_flow`，如 `{"gap":[3],"prior":[4,5],"question":[6]}`。同一页或连续背景页要完整呈现原文的研究缺口、已有依据、本文问题，不能同一句占三个位置。程序查真实上屏与分区顺序；人工核对作者有没有给出这条联系，不为了填字段造“已知机制”。
+- SVG 路线借用本来就要运行的同源复渲染，读取画面文字框；可编辑 PPTX 试排路线从同版放映 PDF 读取文字位置。所有科学比较仍需实际读图核对。自动通过不保证视觉美观、文字准确或语义充分；看不懂仍在第 3 步改。既有已交付文件不改；未完成项目若只有旧第 3 步回执，应保留原记录或备份，再回第 3 步复验，不沿用旧放行。
