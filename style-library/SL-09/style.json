@@ -1,0 +1,200 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#054F74",
+    "accent": "#054F74",
+    "text": "#000000",
+    "band": "#054F74",
+    "band_text": "#FFFFFF",
+    "line": "#D9D9D9",
+    "muted": "#6B6B6B",
+    "paper": "#F2F2F2",
+    "secondary_accent": "#E3C388"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 48,
+      "title": 32,
+      "heading": 19,
+      "body": 16,
+      "caption": 14
+    }
+  },
+  "components": [
+    {
+      "name": "一级导航带",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 58
+      },
+      "rules": [
+        "#054F74 通栏，5 个等宽 tab，tab 间留 1–2px 白竖线",
+        "当前 tab 底色换金色 #E3C388、文字转深色",
+        "当前 tab 下沿加一个小三角指向第二行"
+      ]
+    },
+    {
+      "name": "二级导航带",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 58,
+        "w": 1280,
+        "h": 39
+      },
+      "rules": [
+        "#F2F2F2 浅灰通栏，只放当前 tab 下的一个子项名",
+        "它是当前子项的单格显示，不是子项列表，新增小节要手改",
+        "与目录不同步"
+      ]
+    },
+    {
+      "name": "四列色块",
+      "role": "panel",
+      "geometry": {
+        "x": 125.6,
+        "y": 291.6,
+        "w": 235.1,
+        "h": 295
+      },
+      "rules": [
+        "四列等宽 235.1，teal #054F74 与金 #E3C388 交替",
+        "每列一条标题条＋同色正文块，块底放线图标",
+        "金色底上必须用深色字，禁止白字"
+      ]
+    },
+    {
+      "name": "封面弧顶色块",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 200
+      },
+      "rules": [
+        "#054F74 弧顶色块，下沿为下凸弧线（两端止于 y≈181、中间约 201）",
+        "块内放白色校徽与校名",
+        "右边缘挖白方块，内放深蓝线描书本图标"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "弧顶色块封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "弧顶色块内的校徽与校名",
+        "白底上的近黑色主标题",
+        "英文副标题",
+        "底部指导老师与答辩人"
+      ],
+      "notes": "主标题落在白底上、不压色块，是这套模板与其它蓝模板的区别"
+    },
+    {
+      "name": "五张竖卡目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "顶部「目录 / CONTENTS」",
+        "从左到右扫 5 张卡的图标与章节名",
+        "每卡下方 3–5 条子项"
+      ],
+      "notes": "卡宽约 230，卡内分图标块／章节名／子项三段"
+    },
+    {
+      "name": "左文右图＋金色当前项",
+      "applies_to": [
+        "results",
+        "background"
+      ],
+      "reading_order": [
+        "顶部金色当前 tab 与第二行子项名",
+        "左侧深蓝标签块",
+        "左栏文字（前置大引号）",
+        "右栏大图"
+      ],
+      "notes": "左右栏之间一条浅灰竖分隔线"
+    },
+    {
+      "name": "地图＋编号定位",
+      "applies_to": [
+        "methods",
+        "summary"
+      ],
+      "reading_order": [
+        "左侧地图与 3 枚定位针",
+        "右侧第一个 01 标签及文字",
+        "按 01→03 读完右栏"
+      ],
+      "notes": "金色小标签 01–03 与深蓝小标签交替，保持 01 在上"
+    }
+  ],
+  "rules": [
+    "主色 #054F74；金色 #E3C388 是第二层标签色，只作底与标签，不写成长篇文字",
+    "accent 与 primary 同值，金色放在 secondary_accent",
+    "双导航把正文上界压到 y≈97，可用高度约 610px，四列长文容易溢出",
+    "字号偏小：正文 12pt（16px）是模板原值，套用建议不低于 14pt",
+    "金色块上只能用深色字；白字压金色会失读"
+  ],
+  "tags": [
+    "论文答辩",
+    "深蓝",
+    "顶部双导航",
+    "金色标签"
+  ],
+  "evidence": {
+    "note": "按 H126-深蓝稳重顶部双导航论文答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H126-深蓝稳重顶部双导航论文答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "596507a10de98ebfe3ae786665aeac81c47357787d688668ce8fad09abb0b31e"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "1cfd32bcb2e26d289db69d5313b56ddc435934fa682bbd177d23af05984d76da"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "267576e4d51d004a930f22fc3ec295e85d3c552f7eac59b955825a94a48d5cb8"
+      },
+      {
+        "file": "refs/slide-05.png",
+        "sha256": "55268649af46d518ffdf72076ca24993ad0ddb7041d71e08c451019e8805e5f1"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "b2c49a5066d0d0901f03335e9b89ddc50c65c8553af1a7ed0e20a2c90be9d925"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-09",
+  "name": "答辩·深蓝顶部双导航（金标签）",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:54+08:00",
+  "updated": "2026-12-16T15:25:33+08:00"
+}

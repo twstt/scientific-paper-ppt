@@ -1,0 +1,199 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#6C397F",
+    "accent": "#6C397F",
+    "text": "#000000",
+    "band": "#FFFFFF",
+    "band_text": "#6C397F",
+    "line": "#D9D9D9",
+    "muted": "#808080",
+    "paper": "#F2F2F2"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 72,
+      "title": 48,
+      "heading": 37,
+      "body": 29,
+      "caption": 21
+    }
+  },
+  "components": [
+    {
+      "name": "顶部导航条",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 66
+      },
+      "rules": [
+        "正文页顶部 66 高白底条，只放 5 个 tab，不占实色带",
+        "选中项是一块顶到 y=0 的紫色实心矩形＋白粗体",
+        "其余 tab 为灰粗体无底"
+      ]
+    },
+    {
+      "name": "渐变照片带",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 132.2,
+        "w": 1280,
+        "h": 455.6
+      },
+      "rules": [
+        "封面与章节页用全幅照片带（y132–588）",
+        "照片上叠左深紫→右透明的线性渐变蒙版",
+        "照片下留白条放答辩人／指导老师／日期"
+      ]
+    },
+    {
+      "name": "紫色时间轴带",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 349.3,
+        "w": 1280,
+        "h": 64.4
+      },
+      "rules": [
+        "中部横贯的紫色带（y349–414），内放 5 个白色箭头形年份块",
+        "文字块上下交错，用虚线竖箭头连到年份块",
+        "带两端各一个小白箭头"
+      ]
+    },
+    {
+      "name": "图像占位块",
+      "role": "panel",
+      "geometry": {
+        "x": 0,
+        "y": 407,
+        "w": 514.8,
+        "h": 232.3
+      },
+      "rules": [
+        "内容页图片出血贴页边：右图贴右、左图贴左",
+        "换图必然裁切，构图要留可裁的余量",
+        "文字块在图的另一侧，不压图"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "照片渐变带封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "右上校徽与字标",
+        "照片带内左对齐两行白色主标题",
+        "英文副标题与 6 个进度方块",
+        "照片下白条的答辩人／指导老师／日期"
+      ],
+      "notes": "主标题约 60px 白字两行左对齐，压在左深紫渐变上"
+    },
+    {
+      "name": "左照片＋单列目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "左侧大照片块",
+        "右侧 01 起逐项往下到 05",
+        "每项先灰数字后章名"
+      ],
+      "notes": "照片块 x0–492、y132–565；目录项不排编号圆"
+    },
+    {
+      "name": "Z 形图文交替",
+      "applies_to": [
+        "results",
+        "background"
+      ],
+      "reading_order": [
+        "右上风景图",
+        "左侧标题与正文",
+        "左下水景图",
+        "右下正文"
+      ],
+      "notes": "上下两段方向相反，图片出血贴页边"
+    },
+    {
+      "name": "箭头年份时间轴",
+      "applies_to": [
+        "methods",
+        "summary"
+      ],
+      "reading_order": [
+        "横带上的年份 1996→2022",
+        "上方两组文字",
+        "下方三组文字"
+      ],
+      "notes": "年份块是白色箭头形，文字用虚线竖箭头连到带"
+    }
+  ],
+  "rules": [
+    "主色 #6C397F；导航条本身是白底，紫块只作当前项，不能整条铺紫",
+    "accent 与 primary 同值",
+    "照片带与出血图必须留可裁余量；裁切后仍要看出主体",
+    "正文 22pt（29px）是模板原值，可到 16pt（21px）作图注",
+    "目录 5 项、章节页大数字 1–5、导航 5 个 tab 是三处独立文案，增删章节要同时改"
+  ],
+  "tags": [
+    "毕业答辩",
+    "紫色",
+    "渐变",
+    "顶部导航"
+  ],
+  "evidence": {
+    "note": "按 H142-紫色-渐变风顶部导航栏毕业答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H142-紫色-渐变风顶部导航栏毕业答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "b6bc5ac04b0120ed92cd2666ec625ece4a07c44036b242324f68893c80ca5bc4"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "a39b5f2cd1709b01174a895df6c9f3cd636324eec17109e5f20bb5726b939694"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "97801a5526020f0de43e282979c1668ae2c96f3f41a79c066639949a7901d2c4"
+      },
+      {
+        "file": "refs/slide-05.png",
+        "sha256": "ec6a9cb2e5b307dade926d24af7e7838746abcb070a73546bf25e20d2d59df81"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "7e59ce23af38ccde44a4aeed65918a4dc728a9c109afb7b1f6ee629b503e7c18"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-13",
+  "name": "答辩·紫韵渐变风顶部导航",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:54+08:00",
+  "updated": "2026-12-16T15:25:34+08:00"
+}

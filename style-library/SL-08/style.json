@@ -1,0 +1,198 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#4A66AC",
+    "accent": "#4A66AC",
+    "text": "#000000",
+    "band": "#4A66AC",
+    "band_text": "#FFFFFF",
+    "line": "#D9D9D9",
+    "muted": "#6B6B6B",
+    "paper": "#E6E6E6"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 64,
+      "title": 32,
+      "heading": 27,
+      "body": 21,
+      "caption": 16
+    }
+  },
+  "components": [
+    {
+      "name": "左侧导航栏",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 253.4,
+        "h": 720
+      },
+      "rules": [
+        "左侧 253.4 宽、#E6E6E6 浅灰全高竖栏",
+        "当前章为蓝色 #4A66AC 平行四边形旗标＋白字与白色线图标",
+        "旗标右端斜切并伸出侧栏到 x≈291",
+        "浅灰与白底明度接近，投影时侧栏几乎消失，靠旗标定位"
+      ]
+    },
+    {
+      "name": "白色圆角内容卡",
+      "role": "panel",
+      "geometry": {
+        "x": 353,
+        "y": 169.4,
+        "w": 835.4,
+        "h": 428.2
+      },
+      "rules": [
+        "835.4×428.2 白圆角卡，卡内居中蓝色小标题＋三条蓝色短下划线",
+        "卡内正文 6 行以内，超过就拆页",
+        "卡右侧另有两条渐隐蓝色竖线作收边"
+      ]
+    },
+    {
+      "name": "橙色三角页码位",
+      "role": "page_number",
+      "geometry": {
+        "x": 1257,
+        "y": 655,
+        "w": 23,
+        "h": 65
+      },
+      "rules": [
+        "右下角橙色直角三角，内放白色数字",
+        "封面、目录页与分区页不放页码",
+        "换配色时三角与数字要同时改"
+      ]
+    },
+    {
+      "name": "封面蓝带",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 192,
+        "w": 1280,
+        "h": 259
+      },
+      "rules": [
+        "封面与分区页用全宽 #4A66AC 蓝带（y192–451）",
+        "带左右两端各压一条橙色短横条（宽约 90）",
+        "带下白区放三枚实心蓝色胶囊"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "蓝带＋三胶囊封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "顶部校徽与字标",
+        "蓝带内白色主标题",
+        "带下三枚胶囊（答辩人／指导老师／答辩时间）",
+        "四角细双线折角"
+      ],
+      "notes": "橙色短横条只压在蓝带两端，是配色对位而不是装饰堆叠"
+    },
+    {
+      "name": "左栏旗标目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "左侧蓝块里的「目录」",
+        "右侧 01→05 菱形编号与标题",
+        "超大浅蓝 CONTENTS 只作背景"
+      ],
+      "notes": "原模板「CONTENTS」与「目录」叠在一起，套用时只留一层"
+    },
+    {
+      "name": "白卡居中正文",
+      "applies_to": [
+        "results",
+        "background"
+      ],
+      "reading_order": [
+        "左上蓝色「01. 研究背景」标题",
+        "白卡内居中的蓝色小标题与短下划线",
+        "卡内正文"
+      ],
+      "notes": "白卡占版心 835 宽，左右两侧留给样式收边"
+    },
+    {
+      "name": "横向时间轴",
+      "applies_to": [
+        "methods"
+      ],
+      "reading_order": [
+        "中间蓝线、圆点与年份",
+        "上方两个描边框的标题",
+        "下方两个描边框的标题"
+      ],
+      "notes": "年份 2019–2022 蓝色粗体在线上/线下交替，框用竖线连到圆点"
+    }
+  ],
+  "rules": [
+    "主色 #4A66AC；橙色只出现在页码三角与蓝带两端短条，不当文字色",
+    "accent 与 primary 同值",
+    "左栏 253.4 宽固定，正文从 x≈353 起；侧栏浅灰对比弱，不能只靠它表示当前章",
+    "正文 16pt（21px）；卡内 6 行是上限",
+    "目录页的叠加大字（CONTENTS 与目录）不照抄，只保留一层"
+  ],
+  "tags": [
+    "毕业答辩",
+    "蓝色",
+    "渐变",
+    "左侧导航"
+  ],
+  "evidence": {
+    "note": "按 H124-蓝色渐变左侧导航栏毕业答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H124-蓝色渐变左侧导航栏毕业答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "73cc05c9e14e1e9f997daca4ec3be5e4b1e41b0c9c43cf65b66828821341fee1"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "fbc9fffefa2a06cc1e5ac375f7975caca4e029372661aeeaf801acf5d163a19f"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "0f7159cfad7b06146dcb0ad68b2436bfa83ae1109a134b927474c7b4168740e9"
+      },
+      {
+        "file": "refs/slide-06.png",
+        "sha256": "82b3b387376625f219ade5b38d8c0c4a265d854391108c00145e16e3a1d1d7c2"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "ffbd69c0aa739102eea898b41520ef9b0028673626d32450b902868bfc8628a1"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-08",
+  "name": "答辩·蓝灰渐变左导航",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:54+08:00",
+  "updated": "2026-12-16T15:25:33+08:00"
+}

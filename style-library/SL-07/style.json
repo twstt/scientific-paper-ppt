@@ -1,0 +1,197 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#203A6B",
+    "accent": "#203A6B",
+    "text": "#000000",
+    "band": "#203A6B",
+    "band_text": "#FFFFFF",
+    "line": "#D9D9D9",
+    "muted": "#6B6B6B",
+    "paper": "#D9D9D9"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 72,
+      "title": 32,
+      "heading": 27,
+      "body": 21,
+      "caption": 19
+    }
+  },
+  "components": [
+    {
+      "name": "右侧章节竖带",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 165.4,
+        "h": 720
+      },
+      "rules": [
+        "右侧 x=1114.6–1280 全高 #203A6B 竖带，宽 165.4",
+        "当前章为白色加粗，其余半透明灰蓝",
+        "当前章在靠正文一侧凸出一个向左的三角缺口",
+        "正文可用宽度只剩约 1100px"
+      ]
+    },
+    {
+      "name": "灰底引文块",
+      "role": "panel",
+      "geometry": {
+        "x": 0,
+        "y": 219.4,
+        "w": 888.7,
+        "h": 328.9
+      },
+      "rules": [
+        "浅灰 #D9D9D9 大块贴左页边，x0–889",
+        "块右侧与下侧各错位一条 navy 细条（x≈889–905）",
+        "块右下角放一个收尾大引号"
+      ]
+    },
+    {
+      "name": "封面 navy 横带",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 186,
+        "w": 1280,
+        "h": 293
+      },
+      "rules": [
+        "封面用全宽 #203A6B 横带（y186–479）",
+        "带内下半部用两条细白横线夹住学院名",
+        "带下两枚实心胶囊放答辩人与导师"
+      ]
+    },
+    {
+      "name": "分区页水印",
+      "role": "divider",
+      "geometry": {
+        "x": 0,
+        "y": 238.9,
+        "w": 1280,
+        "h": 224.1
+      },
+      "rules": [
+        "分区页背后放超大浅灰「PART 01」水印字",
+        "标题与英文副标题压在中间，不加水印描边"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "navy 横带封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "顶部校徽与字标",
+        "横带内白色主标题与英文副标题",
+        "两条细白线夹住的学院名",
+        "带下两枚实心胶囊"
+      ],
+      "notes": "主标题 54pt 白字居中；学院名夹线是这套模板的识别位"
+    },
+    {
+      "name": "左 navy 块目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "右上方框里的「目录」与学士帽图标",
+        "自上而下 5 条 ★ 条目",
+        "左侧 navy 块与底部署训"
+      ],
+      "notes": "目录块是 440×720 的全高实块，只出现在目录页"
+    },
+    {
+      "name": "标题编号＋灰块引文",
+      "applies_to": [
+        "results",
+        "background"
+      ],
+      "reading_order": [
+        "左上图标与「1.1 选题背景」编号标题",
+        "整块灰底引文的段落",
+        "灰块右下角的收尾引号"
+      ],
+      "notes": "编号是纯文本，增删页要手改，目录不联动"
+    },
+    {
+      "name": "四瓣图＋四角文字",
+      "applies_to": [
+        "methods",
+        "summary"
+      ],
+      "reading_order": [
+        "中央四瓣图与 01–04 编号",
+        "按右上→右下→左下→左上读四组文字",
+        "每组小标题下的深蓝短横线"
+      ],
+      "notes": "两瓣 navy、两瓣灰，中心放线图标"
+    }
+  ],
+  "rules": [
+    "主色只有 #203A6B 与灰阶；灰 #A5A5A5 只作图形底，不当文字色",
+    "accent 与 primary 同值",
+    "右带 165.4 宽必须留出，宽表与宽图按 1100px 可用宽度重排",
+    "正文 16pt（21px）；14pt 的说明文字可作图注，12pt 以下不用",
+    "灰块右侧那条错位 navy 条是独立形状，复制页面后要跟着灰块一起动"
+  ],
+  "tags": [
+    "毕业答辩",
+    "学术蓝",
+    "右侧导航"
+  ],
+  "evidence": {
+    "note": "按 H146-学术蓝右侧导航栏毕业答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H146-学术蓝右侧导航栏毕业答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "eca7c68abd67ef5fbadfef0d2e8e79e0d467820cfebe8530030220eb2ae58d26"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "1d76605ca5d3e7e5f3c5d3a8be8d266208331db1d04b81a5247a02114b80d4ea"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "66337fa0e9c96606367fcf1b3241ba2806441b4bbbf3c019fb0632286c3f7c91"
+      },
+      {
+        "file": "refs/slide-05.png",
+        "sha256": "83f1c8283c84483d1021aa3b6385e49fca59956aa4fd3553ecdca3a8b45cc0c3"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "eabeb7c5a0311f683206a2891b1e1fcc083d8c5a7da105de8172d026b8185a1c"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-07",
+  "name": "答辩·学术蓝右导航",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:54+08:00",
+  "updated": "2026-12-16T15:25:33+08:00"
+}

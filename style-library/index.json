@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style-library",
+  "generated": "2026-12-16T15:26:02+08:00",
+  "styles": [
+    {
+      "id": "SL-01",
+      "name": "答辩汇报·深蓝单色",
+      "status": "approved",
+      "version": 3,
+      "tags": [
+        "答辩汇报",
+        "深蓝单色"
+      ],
+      "updated": "2026-12-16T15:26:02+08:00",
+      "file": "SL-01/style.json"
+    },
+    {
+      "id": "SL-02",
+      "name": "组会文献汇报·墨绿双导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "组会文献汇报",
+        "墨绿",
+        "顶部双导航"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-02/style.json"
+    },
+    {
+      "id": "SL-03",
+      "name": "答辩·灰蓝左导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "灰蓝",
+        "左侧导航"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-03/style.json"
+    },
+    {
+      "id": "SL-04",
+      "name": "组会汇报·深蓝页眉带（占位符版）",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "组会汇报",
+        "深蓝",
+        "顶部页眉带",
+        "占位符版"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-04/style.json"
+    },
+    {
+      "id": "SL-05",
+      "name": "组会文献汇报·宝蓝左导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "组会文献汇报",
+        "宝蓝",
+        "左侧导航"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-05/style.json"
+    },
+    {
+      "id": "SL-06",
+      "name": "答辩·紫灰左导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "紫色",
+        "左侧导航"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-06/style.json"
+    },
+    {
+      "id": "SL-07",
+      "name": "答辩·学术蓝右导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "学术蓝",
+        "右侧导航"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-07/style.json"
+    },
+    {
+      "id": "SL-08",
+      "name": "答辩·蓝灰渐变左导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "蓝色",
+        "渐变",
+        "左侧导航"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-08/style.json"
+    },
+    {
+      "id": "SL-09",
+      "name": "答辩·深蓝顶部双导航（金标签）",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "论文答辩",
+        "深蓝",
+        "顶部双导航",
+        "金色标签"
+      ],
+      "updated": "2026-12-16T15:25:33+08:00",
+      "file": "SL-09/style.json"
+    },
+    {
+      "id": "SL-10",
+      "name": "答辩·紫罗兰顶部导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "紫色",
+        "顶部导航"
+      ],
+      "updated": "2026-12-16T15:25:34+08:00",
+      "file": "SL-10/style.json"
+    },
+    {
+      "id": "SL-11",
+      "name": "答辩·清华紫底部导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "清华紫",
+        "底部导航"
+      ],
+      "updated": "2026-12-16T15:25:34+08:00",
+      "file": "SL-11/style.json"
+    },
+    {
+      "id": "SL-12",
+      "name": "答辩·酒紫顶部导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "酒紫",
+        "顶部导航"
+      ],
+      "updated": "2026-12-16T15:25:34+08:00",
+      "file": "SL-12/style.json"
+    },
+    {
+      "id": "SL-13",
+      "name": "答辩·紫韵渐变风顶部导航",
+      "status": "approved",
+      "version": 1,
+      "tags": [
+        "毕业答辩",
+        "紫色",
+        "渐变",
+        "顶部导航"
+      ],
+      "updated": "2026-12-16T15:25:34+08:00",
+      "file": "SL-13/style.json"
+    }
+  ]
+}

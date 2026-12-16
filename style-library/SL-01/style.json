@@ -1,0 +1,279 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "band": "#0C4994",
+    "band_text": "#FFFFFF",
+    "primary": "#0C4994",
+    "accent": "#2F528F",
+    "text": "#000000",
+    "line": "#DEE2EB",
+    "paper": "#FAF9F4",
+    "label": "#7DB3F5"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 48,
+      "toc_heading": 37,
+      "toc_item": 37,
+      "title": 29,
+      "heading": 27,
+      "caption_large": 25,
+      "body_large": 24,
+      "body": 21,
+      "annotation": 21,
+      "caption": 19
+    }
+  },
+  "components": [
+    {
+      "name": "深蓝页眉带",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 71.8
+      },
+      "rules": [
+        "整条实底主色，高 71.8px，通栏到画布两侧",
+        "左侧留 29.3,6.6 的 58.7×58.7 标志位，正文页不放第二个大标题",
+        "章名 20pt 粗体；当前章用白底矩形反白、文字改回主色，未选章白字",
+        "文献汇报按 STYLE-14 只留当前章名，几何与配色不变"
+      ]
+    },
+    {
+      "name": "页面标题",
+      "role": "title",
+      "geometry": {
+        "x": 77.2,
+        "y": 99.1,
+        "w": 374.8,
+        "h": 41.7
+      },
+      "rules": [
+        "22pt 粗体主色，左对齐，单行",
+        "写本页结论，不复述章节名",
+        "标题宽度按字数放宽，不为了对齐固定 374.8"
+      ]
+    },
+    {
+      "name": "图文区暖白纸底",
+      "role": "panel",
+      "geometry": {
+        "x": 155,
+        "y": 177,
+        "w": 915,
+        "h": 431
+      },
+      "rules": [
+        "暖白 #FAF9F4 纸底，压住原图的标题与图注区",
+        "原模板此区是纹理图填充（blipFill），按实测色改为纯色",
+        "图片与文字压在纸底上；白卡片再压在纸底上，不反过来",
+        "纸底不是必选项：满幅图或纯文字页可以不铺"
+      ]
+    },
+    {
+      "name": "底部结论条",
+      "role": "band",
+      "geometry": {
+        "x": 65.3,
+        "y": 634.2,
+        "w": 1136.8,
+        "h": 74.4
+      },
+      "rules": [
+        "深蓝实底，白字 20pt 粗体，单行居中",
+        "只在需要一句结论的页出现，不是每页必备",
+        "与页眉带同色，构成上下呼应的实色条"
+      ]
+    },
+    {
+      "name": "页码",
+      "role": "page_number",
+      "geometry": {
+        "x": 992,
+        "y": 681.7,
+        "w": 288,
+        "h": 38.3
+      },
+      "rules": [
+        "16pt 粗体，用 accent 蓝 #2F528F，右对齐到 1280",
+        "压在结论条右上时留给条 40px 内边距",
+        "封面与结尾页不显示页码"
+      ]
+    },
+    {
+      "name": "白底圆角卡片",
+      "role": "panel",
+      "geometry": {
+        "x": 66.1,
+        "y": 172.3,
+        "w": 366.2,
+        "h": 485.2
+      },
+      "rules": [
+        "白底＋投影区分于纸底，不加彩色描边",
+        "底部 4.8px 渐变条（主色→#DEE2EB）作为卡脚",
+        "卡内标题 19pt 粗体黑字，正文 16pt，行距不压缩"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "中部蓝带封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "上方白底放汇报性质",
+        "中段蓝带压主标题",
+        "带下写出处与汇报人"
+      ],
+      "notes": "蓝带 y=197.5–496.2，主标题 36pt Times New Roman 白字居中；汇报性质用浅蓝 label #7DB3F5"
+    },
+    {
+      "name": "编号方块目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "左侧编号方块",
+        "右侧章名条目",
+        "行间右栏说明文字"
+      ],
+      "notes": "编号 28pt 粗体白字压实底方块，章名 28pt 粗体蓝字"
+    },
+    {
+      "name": "中心图＋四角说明",
+      "applies_to": [
+        "background"
+      ],
+      "reading_order": [
+        "中心图示",
+        "左上与左下说明",
+        "右上与右下说明"
+      ],
+      "notes": "四块说明围绕同一中心，不排成等宽四栏"
+    },
+    {
+      "name": "暖白纸底＋内容",
+      "applies_to": [
+        "background",
+        "methods",
+        "results"
+      ],
+      "reading_order": [
+        "纸底上的主图或文字",
+        "纸底边缘的图注",
+        "纸底外的结论条"
+      ],
+      "notes": "纸底约 x155–1070 / y177–608，不铺满整页，四周留白给标题与结论"
+    },
+    {
+      "name": "左文右图＋底部结论条",
+      "applies_to": [
+        "results"
+      ],
+      "reading_order": [
+        "左侧文字要点",
+        "右侧原图",
+        "底部一句结论"
+      ],
+      "notes": "图文区 51.7–1228，结论条固定在 y=634"
+    },
+    {
+      "name": "时间线节点",
+      "applies_to": [
+        "summary"
+      ],
+      "reading_order": [
+        "时间轴主线",
+        "各节点标题",
+        "节点下的说明"
+      ],
+      "notes": "节点间距随内容量变化，不强行等距"
+    },
+    {
+      "name": "三栏卡片",
+      "applies_to": [
+        "methods"
+      ],
+      "reading_order": [
+        "第一张卡标题",
+        "卡内要点",
+        "卡底渐变条"
+      ],
+      "notes": "仅用于答辩与研究进展；文献精读页不得照搬等分三卡（STYLE-22）"
+    }
+  ],
+  "rules": [
+    "强调色只有主色 #0C4994 一种；#2F528F 只用于目录标题与页码，不当第二种强调色",
+    "页眉带顶到 0，正文区从 y≈168 起，页面标题基线固定在 99.1",
+    "正文一律微软雅黑；Times New Roman 只用于封面主标题与结尾英文句",
+    "图文区用暖白纸底 #FAF9F4（原模板为纹理图，取实测色纯色替代），白卡片压在纸底上",
+    "卡片靠白底、投影与底部渐变条区分，禁止彩色描边与图标堆叠",
+    "封面小标签用浅蓝 #7DB3F5，只压在深蓝带上，不当正文色",
+    "模板原生的 72pt 大编号在实渲染里几乎不可见，不照抄成大数字装饰",
+    "文献汇报页不得照搬四章并列 tab（STYLE-14）与等分卡片（STYLE-22）"
+  ],
+  "tags": [
+    "答辩汇报",
+    "深蓝单色"
+  ],
+  "evidence": {
+    "note": "补入暖白纸底 #FAF9F4 与封面标签 #7DB3F5",
+    "source": "C:\\Users\\lenovo\\Desktop\\答辩汇报模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "7872b0497f03085493270cd9265443621b18da241343c11237bda4974e08ae3f"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "ae105a220bc313e0374c1d0beade00c17c0ffa1a7eddefda82c3daea07437c6a"
+      },
+      {
+        "file": "refs/slide-03.png",
+        "sha256": "904cbb8fd5798a7ad310d49e702860b4910300a43c2628aee130ff7d7ca28b5c"
+      },
+      {
+        "file": "refs/slide-05.png",
+        "sha256": "b56406a1b0dec59db1be0387b262a0112cb681a0d14e9f5462c16448848dbeed"
+      },
+      {
+        "file": "refs/slide-07.png",
+        "sha256": "69b404393d39fc41dc4ea0d37dcb52f22b5fc97000fc10f6611ce473ee52d35f"
+      },
+      {
+        "file": "refs/slide-10.png",
+        "sha256": "c98682b0808e9d56a190d81062471a7d799c54b24b1ae4b0c05e5d0df72ba71f"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "8fbf623a6ba56d2fd7f9f064a91762898bf03ba9a4678c01b2c9834fe9aa8f14"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-01",
+  "name": "答辩汇报·深蓝单色",
+  "version": 3,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-15T21:36:15+08:00",
+  "updated": "2026-12-16T15:26:02+08:00"
+}

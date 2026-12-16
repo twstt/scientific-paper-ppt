@@ -1,0 +1,197 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#455D7A",
+    "accent": "#455D7A",
+    "text": "#000000",
+    "band": "#455D7A",
+    "band_text": "#FFFFFF",
+    "line": "#D9D9D9",
+    "muted": "#767171",
+    "paper": "#F2F2F2"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 59,
+      "title": 48,
+      "heading": 35,
+      "body": 27,
+      "caption": 13
+    }
+  },
+  "components": [
+    {
+      "name": "左侧章节竖栏",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 178,
+        "h": 720
+      },
+      "rules": [
+        "浅灰 #F2F2F2 竖栏占满全高，格子间以白缝分隔，每项约 178×80",
+        "当前章整条填 #455D7A、白字，其余深灰字",
+        "只放 4–5 字的章名，五字以上会换行"
+      ]
+    },
+    {
+      "name": "封面三段式色块",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 209,
+        "w": 1280,
+        "h": 302
+      },
+      "rules": [
+        "主块 y221–498 为 #455D7A，上下各压一条约 10px 同色窄条",
+        "窄条与主块之间各留 2px 白缝",
+        "主块正中放白色主标题，宽约占版面 55%"
+      ]
+    },
+    {
+      "name": "深蓝五边形页码",
+      "role": "page_number",
+      "geometry": {
+        "x": 1176,
+        "y": 645,
+        "w": 104,
+        "h": 55
+      },
+      "rules": [
+        "右下角左端带尖角的深蓝五边形，内放白色数字",
+        "右对齐到 1280，压住页脚约 20px",
+        "封面、目录页与章节页不显示页码"
+      ]
+    },
+    {
+      "name": "目录左蓝块",
+      "role": "panel",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 415.7,
+        "h": 720
+      },
+      "rules": [
+        "目录页左侧 415.7×720 的 #455D7A 实心块",
+        "块内白色「目录」字距拉开，其下一条约 200px 白横线，左下角白校徽",
+        "距块右缘 6px 处还有一条 2px 白细线"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "三段式色块封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "左上校徽与中英文校名",
+        "三段式色块内的白色标题",
+        "标题下的指导老师／答辩人／答辩日期",
+        "底部学院与专业"
+      ],
+      "notes": "meta 三项横向分散在 x≈230/565/850，不居中堆叠"
+    },
+    {
+      "name": "左蓝块目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "左蓝块里的白色「目录」",
+        "右上角 CONTENTS",
+        "右侧 1→4 逐行：细体数字＋细竖线＋粗体标题"
+      ],
+      "notes": "每行标题下的英文小字是占位语，套用必须替换"
+    },
+    {
+      "name": "单栏纵向结论页",
+      "applies_to": [
+        "background",
+        "results"
+      ],
+      "reading_order": [
+        "左侧激活的章节条",
+        "正文区大标题及其下横贯细线",
+        "●加粗小标题与缩进正文，按虚线分组的顺序读"
+      ],
+      "notes": "整页不放图，适合只讲一个判断的背景页"
+    },
+    {
+      "name": "表格式四行对照",
+      "applies_to": [
+        "methods",
+        "results"
+      ],
+      "reading_order": [
+        "最右侧竖排灰条先交代整页主题",
+        "从上到下扫四个深蓝标签格",
+        "最后读每行「内容／问题」两行"
+      ],
+      "notes": "深蓝标签格 #455D7A、右侧浅灰格，行高约 78"
+    }
+  ],
+  "rules": [
+    "主色只有 #455D7A；灰色 #767171 只用于辅助说明，不当第二种强调色",
+    "accent 与 primary 同值，不引入第二强调色",
+    "左侧竖栏固定 178 宽，正文可用宽度约 1080px，宽表与宽图会被裁切",
+    "正文 20pt（27px）；模板自带约 18px 的宋体说明在投影上偏细，不放正文级信息",
+    "目录/章节页的英文占位句必须替换，不要随标题一起复制"
+  ],
+  "tags": [
+    "毕业答辩",
+    "灰蓝",
+    "左侧导航"
+  ],
+  "evidence": {
+    "note": "按 H92-蓝色左侧导航式毕业答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H92-蓝色左侧导航式毕业答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "8ed159f94f6c6bd176e3bcf78d6b3193c412f45957f18fed8f61e61648e4aa42"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "3704a33a31afb15e4a6e7ce518326455258516d2d2bf8fc3aa8a06e100676472"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "105d5981ba8f0e9dad8ddde867056fe6ff42ae204b391205253b57437d79e665"
+      },
+      {
+        "file": "refs/slide-06.png",
+        "sha256": "22702f2545272fb590ced3f47c8dc0e65408f379e30e6be4bf831f8cdd036f75"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "4d4b1fe0bea93732e1c4b860540f08891900200cf85cbb8dae08952b20a1391d"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-03",
+  "name": "答辩·灰蓝左导航",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:53+08:00",
+  "updated": "2026-12-16T15:25:33+08:00"
+}

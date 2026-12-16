@@ -1,0 +1,197 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#520576",
+    "accent": "#520576",
+    "text": "#000000",
+    "band": "#FFFFFF",
+    "band_text": "#520576",
+    "line": "#D9D9D9",
+    "muted": "#6B6B6B"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 80,
+      "title": 37,
+      "heading": 27,
+      "body": 21,
+      "caption": 16
+    }
+  },
+  "components": [
+    {
+      "name": "底部导航栏",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 616,
+        "w": 1280,
+        "h": 80.5
+      },
+      "rules": [
+        "白底横栏，上缘压 1–2px 紫色细线",
+        "6 个等宽 tab：论文摘要／选题背景／研究内容／研究成果／总结展望／参考文献",
+        "当前项为紫色实心圆角矩形＋白粗体，其余灰粗体无底",
+        "目录页与章节分隔页没有这条栏，插页时容易漏"
+      ]
+    },
+    {
+      "name": "页面标题区",
+      "role": "title",
+      "geometry": {
+        "x": 108.1,
+        "y": 54.6,
+        "w": 453.5,
+        "h": 54.9
+      },
+      "rules": [
+        "28pt 粗体左对齐，前置紫色三角或竖条",
+        "标题宽度按字数放宽，不固定 453.5",
+        "标题下从 y≈190 起放正文"
+      ]
+    },
+    {
+      "name": "章节页紫矩形",
+      "role": "band",
+      "geometry": {
+        "x": 190.2,
+        "y": 178,
+        "w": 899.6,
+        "h": 364
+      },
+      "rules": [
+        "章节页用两块同尺寸紫色实矩形夹住标题",
+        "上下夹、左右夹、斜切三种摆法每章不同，不能统一复制",
+        "背后叠超大浅紫英文单词与编号作底纹"
+      ]
+    },
+    {
+      "name": "关键词胶囊",
+      "role": "badge",
+      "geometry": {
+        "x": 96.2,
+        "y": 470.2,
+        "w": 268,
+        "h": 45.4
+      },
+      "rules": [
+        "紫色描边胶囊，内放 3–4 个关键词，用「，」分隔",
+        "只放关键词，不放句子"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "超大黑标题封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "右上校徽与字标",
+        "中上小标签与短紫下划线",
+        "超大黑色主标题（左侧紫色 »）",
+        "灰英文副标题",
+        "紫描边胶囊"
+      ],
+      "notes": "主标题约 80px、白底不压色块，靠字重而不是色块取胜"
+    },
+    {
+      "name": "左竖排目录＋圆数字",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "左侧竖排「目录」与 contents",
+        "右上 01/02",
+        "逐行 03/04、05/06，先数字后章名"
+      ],
+      "notes": "右侧 3 行×2 列，圆形实色数字，无缩略图"
+    },
+    {
+      "name": "两段缩进长文",
+      "applies_to": [
+        "results",
+        "background"
+      ],
+      "reading_order": [
+        "左上三角与二级标题",
+        "右上校徽做定位",
+        "自上而下读两段正文",
+        "左下关键词胶囊与底部导航"
+      ],
+      "notes": "正文两段各带首行缩进，段间不加装饰线"
+    },
+    {
+      "name": "图标＋双线两列",
+      "applies_to": [
+        "methods"
+      ],
+      "reading_order": [
+        "两个圆形图标",
+        "两列段落标题",
+        "两段正文（左→右）"
+      ],
+      "notes": "图标一实一空交替，双细线压在标题下"
+    }
+  ],
+  "rules": [
+    "主色只有 #520576 与灰阶；浅紫三角/同心圆弧只作装饰，不当文字底",
+    "accent 与 primary 同值",
+    "底部导航 80.5 高必须留出，正文下界到 y≈600",
+    "正文 16pt（21px）；24pt 的字只用于章节名与导航",
+    "章节页紫矩形三种摆法按章重摆，不能一页复制到底"
+  ],
+  "tags": [
+    "毕业答辩",
+    "清华紫",
+    "底部导航"
+  ],
+  "evidence": {
+    "note": "按 H138-清华紫底部导航栏毕业答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H138-清华紫底部导航栏毕业答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "52c2390f1d332ac30992fd40fc9a2d9e9640b7e71d874238a68fbd9bea7751cd"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "40e01b0dc45fd734ebd8396bdfd39a49ef15011531eaec79159332c2da7ff566"
+      },
+      {
+        "file": "refs/slide-03.png",
+        "sha256": "1397bf14d48a02e49f790fa5b147ea6e26529d6a37662aab6913fae85c2b9609"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "7f1cb48b1aedcdf2f84a8a9afa29d1dff8b1e40e70c6d1b100c1c9027bbfecb0"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "8b024a89e817995b642e257b92cadd554f4ef516c6e49d985906b82bb2fb6f92"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-11",
+  "name": "答辩·清华紫底部导航",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:54+08:00",
+  "updated": "2026-12-16T15:25:34+08:00"
+}

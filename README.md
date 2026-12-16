@@ -43,6 +43,7 @@
 - [版式与观察记录索引](ppt-designer/references/版式观察索引.csv)：已返工 40 份，未返工 25 份。后者仅供观察，正式设计仍先选已返工库。
 - 附精选的 50 份可拆 SVG 组合、PPT Master 与小贝副本，以及 [PIONEER 第 3 页真实复盘](examples/PIONEER-页面复盘/README.md)。
 - 默认优先用本仓库 ppt-designer 下的工具与素材；也支持环境变量覆盖。安装 PowerPoint 仍需自行完成。
+- [style-library/](style-library/README.md)：个人视觉风格库备份（SL-01–SL-13）。运行时读的是本机默认库（`%LOCALAPPDATA%\scientific-paper-ppt\style-library`，可用 `SCIENTIFIC_PPT_STYLE_HOME` 覆盖），换电脑时按该目录的 README 拷回去即可。
 
 ## 发布前
 这是拟放公开仓库的**待审候选**，未上传 GitHub。先读 [素材权属与发布清单](PUBLICATION-REVIEW.md)，确认所有目录都能公开分发，并选项目许可证。

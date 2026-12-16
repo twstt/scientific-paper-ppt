@@ -1,0 +1,195 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#69075A",
+    "accent": "#69075A",
+    "text": "#000000",
+    "band": "#69075A",
+    "band_text": "#FFFFFF",
+    "line": "#D9D9D9",
+    "muted": "#6B6B6B",
+    "paper": "#E7E6E6"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 53,
+      "title": 37,
+      "heading": 32,
+      "body": 27,
+      "caption": 15
+    }
+  },
+  "components": [
+    {
+      "name": "顶部导航带",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 90
+      },
+      "rules": [
+        "#69075A 满宽实色带，高 90px，6 个 tab 居中均分",
+        "选中项外套 1.5px 白色描边圆角胶囊，其余为浅紫字无底",
+        "只有正文页有 6 个 tab；目录页与章节页没有"
+      ]
+    },
+    {
+      "name": "目录页头带",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 140
+      },
+      "rules": [
+        "目录页用 140 高的紫页头带，居中写「目录 / Content」",
+        "正文页的带只有 90 高；两套头不能混用"
+      ]
+    },
+    {
+      "name": "灰面板",
+      "role": "panel",
+      "geometry": {
+        "x": 278.1,
+        "y": 297.3,
+        "w": 953.7,
+        "h": 197.9
+      },
+      "rules": [
+        "#E7E6E6 灰面板，内放按语或引文",
+        "面板宽度随内容，953.7 是满栏值",
+        "面板上不加描边与投影"
+      ]
+    },
+    {
+      "name": "紫引号色块",
+      "role": "badge",
+      "geometry": {
+        "x": 0,
+        "y": 290,
+        "w": 90,
+        "h": 90
+      },
+      "rules": [
+        "正文左侧 90×90 的紫色引号色块作视觉锚点",
+        "引号只用一次，不重复出现"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "带内白标题封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "顶部居中小学士帽线图标",
+        "带内届别与类型小字",
+        "白色主标题与单位名",
+        "带下两个实心紫胶囊"
+      ],
+      "notes": "主标题约 55px 白字压在整块紫带上，没有英文副标题"
+    },
+    {
+      "name": "140 页头带目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "顶部「目录」",
+        "左上 01、右上 02",
+        "按行读到 06（先圆内数字后章名）"
+      ],
+      "notes": "2 列×3 行，实心紫圆内白色数字＋黑体章名＋灰英文"
+    },
+    {
+      "name": "引号色块＋正文",
+      "applies_to": [
+        "results",
+        "background"
+      ],
+      "reading_order": [
+        "顶部导航定位当前章",
+        "左侧紫色引号色块",
+        "右侧缩进段落",
+        "页脚粉色细线"
+      ],
+      "notes": "页脚粉线约 960 宽，是收边不是分隔线"
+    },
+    {
+      "name": "双栏竖虚线对照",
+      "applies_to": [
+        "methods"
+      ],
+      "reading_order": [
+        "左栏紫色小标题",
+        "左栏正文",
+        "右栏小标题与正文"
+      ],
+      "notes": "两栏之间一条灰色竖虚线，栏宽各约 400"
+    }
+  ],
+  "rules": [
+    "主色只有 #69075A 与灰阶；页脚粉色 #F56AE0 对比度不足，只作细线",
+    "accent 与 primary 同值",
+    "正文页顶带 90 高、目录页 140 高，两套页头分开记",
+    "正文 20pt（27px）；11pt 的英文标注只作副标题",
+    "正文页下半页大面积留白，文字量大的内容直接套会溢出"
+  ],
+  "tags": [
+    "毕业答辩",
+    "酒紫",
+    "顶部导航"
+  ],
+  "evidence": {
+    "note": "按 H141-紫色-简约顶部导航栏毕业答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H141-紫色-简约顶部导航栏毕业答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "9b32463d44ab1e7b520e6810f31808498de0f3b7d29967ec2d9b0ded9a885a2e"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "25efd93c5d375189e25977b4aa8ea09dc5fd50be6d24e4cc86412e26446e43e0"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "72ad2d79d752b8bd4085462721a9baad564cc97012113ecd7282f78ef811451f"
+      },
+      {
+        "file": "refs/slide-05.png",
+        "sha256": "edb3c8f9321d0324012ee6858dbdb3007aa7c6e724f154e7335161f6dd947a29"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "2d82af3a4ad4d3feb090327d2c16f7b0982754bb918a7646fdcea5d771a841ff"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-12",
+  "name": "答辩·酒紫顶部导航",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:54+08:00",
+  "updated": "2026-12-16T15:25:34+08:00"
+}

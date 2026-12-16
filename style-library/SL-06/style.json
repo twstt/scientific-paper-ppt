@@ -1,0 +1,196 @@
+{
+  "canvas": {
+    "format": "ppt169",
+    "width": 1280,
+    "height": 720,
+    "viewBox": "0 0 1280 720"
+  },
+  "colors": {
+    "bg": "#FFFFFF",
+    "primary": "#6C397F",
+    "accent": "#6C397F",
+    "text": "#000000",
+    "band": "#6C397F",
+    "band_text": "#FFFFFF",
+    "line": "#D9D9D9",
+    "muted": "#6B6B6B",
+    "paper": "#E7E6E6"
+  },
+  "typography": {
+    "fonts": {
+      "title": "微软雅黑",
+      "body": "微软雅黑",
+      "fallback": "Arial"
+    },
+    "sizes": {
+      "display": 64,
+      "title": 37,
+      "heading": 32,
+      "body": 27,
+      "caption": 16
+    }
+  },
+  "components": [
+    {
+      "name": "左侧章节栏",
+      "role": "header_nav",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 254,
+        "h": 720
+      },
+      "rules": [
+        "左侧 254 宽、近白浅紫 #FAF6FB 底，没有实色块",
+        "当前章为紫色圆角实心块＋白字，块右外侧伸一个同色小三角指向正文",
+        "其余章名为深灰文字，无底色"
+      ]
+    },
+    {
+      "name": "灰底引文卡",
+      "role": "panel",
+      "geometry": {
+        "x": 305,
+        "y": 176,
+        "w": 917,
+        "h": 434
+      },
+      "rules": [
+        "#E7E6E6 圆角大卡占满版心，左上与右下各一个大号紫色引号",
+        "卡内 4 行正文，行距不压缩",
+        "卡宽 917、起始 x=305，右侧留约 55px 给样式收边"
+      ]
+    },
+    {
+      "name": "封面紫带",
+      "role": "band",
+      "geometry": {
+        "x": 0,
+        "y": 145,
+        "w": 1280,
+        "h": 313
+      },
+      "rules": [
+        "封面用全宽紫带 #6C397F（y145–458）",
+        "白色圆形校徽压在带上沿，跨 y≈60–190",
+        "带下两枚紫色描边胶囊放答辩人与导师"
+      ]
+    },
+    {
+      "name": "卡片彩色标题条",
+      "role": "divider",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "w": 370,
+        "h": 48
+      },
+      "rules": [
+        "左右两张 370×370 卡，卡顶一条纯色标题条（左紫右橙）",
+        "标题条与卡身之间不加描边，只靠投影分界"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "name": "全宽紫带封面",
+      "applies_to": [
+        "cover"
+      ],
+      "reading_order": [
+        "压在带上沿的白校徽",
+        "带内白色主标题与英文副标题",
+        "带下两枚描边胶囊",
+        "页面底部学院名"
+      ],
+      "notes": "主标题 48pt 白字居中；英文副标题字距拉开"
+    },
+    {
+      "name": "左紫块目录",
+      "applies_to": [
+        "toc"
+      ],
+      "reading_order": [
+        "左侧 352×720 紫块上的「目录 / CONTENT」",
+        "右侧自上而下 01→05 的灰数字与中文标题",
+        "英文副标题最后看"
+      ],
+      "notes": "目录页紫块是全高实块，与正文页的浅紫栏不是同一构件"
+    },
+    {
+      "name": "引文卡正文页",
+      "applies_to": [
+        "results",
+        "background"
+      ],
+      "reading_order": [
+        "左上紫色粗体标题（须改写成结论句）",
+        "左上大引号带出的整段引文",
+        "右下收尾引号"
+      ],
+      "notes": "适合只讲一段论证的页；标题写成结论，不要写「请输入总结性语句」"
+    },
+    {
+      "name": "双卡对照",
+      "applies_to": [
+        "methods",
+        "summary"
+      ],
+      "reading_order": [
+        "两张卡顶部的彩色标题条（紫→橙）",
+        "左卡正文",
+        "右卡正文"
+      ],
+      "notes": "两卡间留约 90px，靠标题条颜色区分而不是描边"
+    }
+  ],
+  "rules": [
+    "主色 #6C397F，橙 #C0504D 系列只作卡片标题条，不当第二种强调色",
+    "accent 与 primary 同值",
+    "正文页左侧留 254 宽，正文从 x≈305 起；标题行到右上校徽只余约 40px，长标题会撞",
+    "正文 20pt（27px）；引文卡的 18pt 文字只用于成段引用",
+    "封面/目录/章节页残留的红色「校徽批量替换」说明框与红箭头必须删除"
+  ],
+  "tags": [
+    "毕业答辩",
+    "紫色",
+    "左侧导航"
+  ],
+  "evidence": {
+    "note": "按 H143-紫色-左侧导航栏毕业答辩PPT模板 的主题色、形状几何与放映图实测得出；字号为模板原 pt 值换算成 px（×4/3）",
+    "source": "C:\\Users\\lenovo\\Desktop\\H143-紫色-左侧导航栏毕业答辩PPT模板.pptx",
+    "refs": [
+      {
+        "file": "refs/slide-01.png",
+        "sha256": "93a3f64e6c62e1037ddb0d4e5a0e7c0c23f34bafe9b03b751a95742ce3ed7877"
+      },
+      {
+        "file": "refs/slide-02.png",
+        "sha256": "cebacc2a445a618d6874bde9c16d63fcb9fa9eeed0ed0ae18da7262ce71af7ea"
+      },
+      {
+        "file": "refs/slide-04.png",
+        "sha256": "b1afb46974d3ef8641a6555e0bf2fcf007bd07da572ced9c34611227edf13886"
+      },
+      {
+        "file": "refs/slide-06.png",
+        "sha256": "22676d5856ab46e027a7cfce53a73a28740ec2787684df64c7718384b3b6135a"
+      }
+    ],
+    "previews": [
+      {
+        "file": "previews/montage.png",
+        "sha256": "c7bc9d4b026c6f35b6fb3b2656a6e3428470fdea6d6e96cc0952b2cdaab9d00a"
+      }
+    ]
+  },
+  "schema": 1,
+  "kind": "scientific-ppt-visual-style",
+  "id": "SL-06",
+  "name": "答辩·紫灰左导航",
+  "version": 1,
+  "status": "approved",
+  "approved_by": "用户 2026-12-16 会话内确认（全部批准）",
+  "created": "2026-12-16T14:32:54+08:00",
+  "updated": "2026-12-16T15:25:33+08:00"
+}
