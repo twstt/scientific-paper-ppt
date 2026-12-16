@@ -1,65 +1,90 @@
 ---
 name: scientific-paper-ppt
-description: 制作或修改科研论文组会、文献汇报和研究进展的可编辑 PPTX。用于需要按原文归纳、按结论分组展示论文原始图件，以及按需在 PowerPoint 中实时绘制的科研汇报。不用于一般商务或课堂幻灯片。
+description: 制作或修改科研论文组会、文献汇报、研究进展的可编辑 PPTX。按原文归纳、按结论分组展示论文原始图件，七步放行；命令可直接复制，适合小参数模型在 DSH 中执行。用于做PPT、文献汇报、组会汇报、进展汇报、改版、可编辑PPTX。不用于一般商务或课堂幻灯片。
 ---
 
-# 科研汇报 PPT
+# 科研汇报 PPT（DSH 入口）
 
-以科研原文为文字依据，以真实图证为版面主体。复用现有 ppt-designer 的 SVG 库、PPT Master 导出流程和可选小贝现场绘制，不复制、不修改通用 Skill。
+以科研原文为文字依据，以真实图件为版面主体。本文件只给路径、命令和硬边界；
+规则本体只在 [风格基线 STYLE-01–26](references/user-style-library.md) 定义一次，
+这里和步骤卡只引编号，不重复长文。
 
-## 硬要求
+## 开工先做三件事
 
-**STYLE-23（逐步放行）：** 现有流程按 1→7 顺序执行。每步产物和复核结果必须记录并通过，才准进入下一步。未完成、无验收、验收失败或当前版本证据失效均停止；修好后回原步重验，之后各步的放行作废。禁止跳步、补签或把“已生成”当“已通过”。
+1. `python -X utf8 scripts/pd.py doctor --plain`
+   确认依赖与路径：PowerPoint、Edge、PPT Master scripts、SVG 参考库、`.venv` Python。
+2. `python -X utf8 scripts/pd.py init --source "<DOI 或标题>" --paper paper.pdf --pages 12`
+   建立 `pages/`、`assets/`、`svg_output/`、`trials/`、`render/`、`output/` 与 `deck.json`。
+3. 逐页**只**写 `pages/pNN.json`。`pd.py merge` 自动派生 `evidence.json`、
+   `references.json`、`composition.json`、`construction.json`、`plan.json` 并计算哈希；
+   不要手写 sha256，也不要在五份清单里重复同一页字段。
 
-使用 [逐步放行检查](scripts/workflow_steps.py)；画前、交付前检查会核对同版记录。
+## 五条铁律
 
-**STYLE-22（禁止先定框）：** 先确定主证据、对照、最短结论和讲述顺序，再在画面上摆图文，通过大小、相邻、对齐和留白建立主辅。禁止预设等分栏、卡片或框位后再把内容塞进去。已返工 SVG 只借排版方向和关系，不复制框和比例；没有合适样本时可自主设计，并注明。仅当组界不易辨认时，才在证据摆好之后补分隔线或边界；同组可共用结论，不强制逐图配字。
+1. **逐步放行（STYLE-23）**：按 1→7 执行；`pd.py check --step N` 过了再
+   `pd.py pass N --review "具体依据"`。产物改动后回最早受影响步重验，禁止跳步与补签。
+2. **文案只出自原文（STYLE-09）**：每页 `on_screen` 逐条登记实际上屏文字
+   （`label` 或 `quote/translation/paraphrase` + 原文页 + ≥12 字可检索短引）。
+3. **真图作证据（STYLE-04/13/25）**：原图按页裁切并登记坐标，保留轴、单位、
+   图例、组名、统计标记；单幅原图占页小于 50%，不用整页截图冒充可编辑页。
+4. **导航统一（STYLE-14）**：正文页复用同一导航构件；第 6 步先跑 `pd.py nav` 早检。
+5. **确认才定稿（STYLE-16）**：先发审阅稿；用户对**同一版本**明确确认后才写
+   `final`，才允许放桌面。程序通过不等于用户确认。
 
-**STYLE-18：** 结果页内容标题优先复用作者的总结性小标题或主图标题，可忠实翻译或缩短；只在本页图证足以支撑时使用。若原题涵盖未展示的实验，仅保留本页证据支持的部分。作者的组别、对照、读数与实验设计按原文，禁止自写解说式标题；页顶章节导航不变。
+## 七步
 
-**STYLE-17：** 总结和讨论分别写论文创新点与阅读启发，不要求单列或逐条写「证据边界」。创新点说明相较原文交代的既有研究新增了什么，并以图号或段落支持；阅读启发只归纳论文自身可核的研究设计和证据组织。选图时核对主张对应的主证据、辅助证据与对照，呈现作者从发现到验证的研究顺序。缺关键实验或对照则补原图或收窄结论，不用装饰和图量代替证据。
+| 步 | 做什么 | 步骤卡 | 命令（项目目录内） |
+|---|---|---|---|
+| 1 | 锁原文、页主张、主证/对照、上屏文字、裁图 | [01-evidence](steps/01-evidence.md) | `pd.py check --step 1` → `pd.py pass 1 --review "…"` |
+| 2 | 画前两阶段确认；整页基底或 `custom` 记录 | [02-basis](steps/02-basis.md) | `pd.py confirm answers.json` → `pd.py check --step 2` |
+| 3 | 真实图文试排（逐页 SVG + 同源预览） | [03-compose](steps/03-compose.md) | `pd.py trial` → `pd.py check --step 3` |
+| 4 | Nature 构图 + PPT Master 可编辑图元 | [04-elements](steps/04-elements.md) | `pd.py check --step 4` |
+| 5 | 开画检查 + 原生导出 PPTX | [05-build](steps/05-build.md) | `pd.py build` → `pd.py check --step 5` |
+| 6 | 放映渲染、导航、空白率、逐页 5 问 | [06-screen](steps/06-screen.md) | `pd.py render` → `pd.py qa --answers qa_answers.json` |
+| 7 | 交付检查、审阅稿、确认后定稿 | [07-deliver](steps/07-deliver.md) | `pd.py release` → `pd.py deliver --turn-ref …` |
 
-**STYLE-16：** 交付位置硬规则：只有用户明确确认的定稿才放桌面。草稿、试排、预览、源图、中间输出与验收记录放非桌面的项目工作目录；需要用户审阅时在聊天内交付副本。导出成功或局部确认不等于定稿。
+随时用 `pd.py status` 看当前步与缺项（≤30 行），`pd.py next` 只打印下一步命令。
 
-**封面信息硬规则（STYLE-15）：** 科研文献汇报封面保留已有书目信息，并明确列出正式发表日期与期刊两年影响因子。日期按出版社正式发表记录标注，优先正式在线发表日，尽量精确到年月日，不用投稿、接收或预印本日期替代。**IF 必须独立查证：** 第 1 步按论文实际发表的期刊全名或 ISSN 主动检索 Clarivate JCR，或打开出版社／期刊官网的指标页，核实交付时最新可确认的两年 Journal Impact Factor。即使原稿、旧 PPT、模板、搜索摘要或用户材料已有 IF，也不能直接沿用。记录期刊名、IF 数值、JCR 指标年份、直接来源链接和核查日期；指标年份不等于论文发表年份或 JCR 发布年份。不要用 CiteScore、五年 IF 或同系列其他期刊的数值代替。第 6 步核对实际放映封面与该记录一致；无来源或有冲突而未解决的数值不放行，按下述缺失口径处理。无官方 IF 时标注“暂无官方 IF”，暂无法核实时标注“IF 待核实”，不填估值；日期和 IF 的来源记入备注或验收记录。封面标签固定写“发表日期”和“IF:”，不写“在线发表”或“期刊 IF”；日期核对口径和 IF 年份不变。硬规则只约束封面必备信息及其标注，不固定构图、位置、配色或字级。当前 apCAF 封面仅作为未获用户确认的默认版式；不得登记为用户已认可样式，也不要求后续沿用，可按主题重新设计。
+## DSH 交互约定
 
-**统一导航硬规则（STYLE-14）：** 同一份科研文献汇报的所有正文页复用同一个顶部章节导航组件，位置、高度、底色、字体、字号、字重和对齐一致。默认只替换当前章节名，不显示其他章节，也不把内容标题塞进导航栏；封面和目录不套正文导航。统一导航不等于正文构图统一。交付前逐页对照渲染，不允许深色整栏和白底细线混用。
+- **画前确认**：用 `ask_user_question` 问画布、模板模式、页数与设计方向，把答案写成
+  `answers.json`，再 `pd.py confirm answers.json`。它生成与 PPT Master 同结构的五件回执
+  （`channel:"dsh"`，带 `question_ids`/`asked_at`），不启浏览器。原 `confirm_ui` 网页
+  回执仍可用，作为 `channel:"web"` 备选。
+- **审阅与交付**：用 `present` 发文件卡 + 总览图；用户回复即按页意见，下一回合改稿。
+  第 7 步清单用 `presented{turn_ref, files}`，不需要 Codex 式 `message_id`。
+- **长任务**：把七步镜像到 `todo_write`；状态以 `workflow_steps.json` 为准，上下文被
+  压缩后仍用 `pd.py status` 重述，不靠回忆。
+- **子代理**：只在独立、可结构化的产物上用 `subagent`/`workflow`（逐页证据抽取、
+  逐页 QA 打分）；绘制与导航一致性保持串行，避免并行写出不一致页面。
 
-**文案禁令（STYLE-09）：** 所有陈述性文案只能用可追溯的原文内容、忠实翻译或忠实总结。禁止自行补写描述或推断；逐条对照原文段落、图号或图注，找不到直接依据就不写。章节名、图号和客观组名不属于陈述。
+## 规则边界与冲突
 
-- 文献汇报四章名称和顺序固定：**研究背景和意义 → 研究方法和内容 → 研究结果 → 总结和讨论**。目录仅列四章；正文页顶只显示当前章，不并排再放一个大标题。证据组可用简短科学主题词。封面和总页数服从用户要求。7 页 / 3 页结果是已认可的短篇示例，不是所有论文的固定页数。
-- 正文和备注只保留原文短引、忠实翻译，或有原文定位的概括。已有文字先逐条对照再决定是否留。不要另写讲解、过渡、提问、推定机制或“如何理解此图”等描述。章节名、图号、客观分组名、表头不算作者外的解读。用户自己的研究汇报以其提交的稿件、报告或数据为依据，未经来源确认的结果不写入。
-- 结果图用论文原始面板或用户提供的真实图件。保留坐标、单位、比例尺、图例、组名、标号和统计标记。只裁掉无关页面边缘；不能重绘统计结果、给原图补数据、用生成图代证据。原图不够清楚时找高清来源或换排法，不用想象补齐。
-- 逐页先定证据和读序，再打开已返工 SVG 样本及对应观察记录，从其主辅、并列或分区关系中选合适的思路。记录实际查看的样本和具体采用点；如自主设计，也记录理由，不假报样本编号。
+- **唯一出处**：STYLE 规则只在 [user-style-library.md](references/user-style-library.md)；
+  其他文件出现编号即为引用。
+- **优先级**：机器门（`scripts/`） > 本文件与步骤卡 > `ppt-designer/` 及其 vendor 文档。
+  例：vendor 要求"库内无基底就不放行"，而本 Skill 的机器门允许有据的
+  `basis.mode="custom"`（`reason`/`structure`/`candidates` 齐全）；以机器门为准。
+- **vendor 只读**：`ppt-designer/`（含 `vendor/ppt-master`、`vendor/xiaobei-swarm`）不修改；
+  现场绘制只在用户明确要求时按 [live.md](references/live.md) 执行。
 
-## 强制执行：固定绘制流程（STYLE-19）
+## 依赖定位
 
-所有科研 PPT 制作都走 [固定绘制流程](references/drawing-workflow.md)，不把这套流程当可选建议。新建、重做或涉及版式的改稿必须按 1→7 执行：先定原文内容和读序 → 打开用户 SVG 核观察计划 → Nature 定构图 → PPT Master 定可编辑图元 → 计划放行后正式绘制 → 导出后逐页渲染复查 → 验收交付。画前、交付前均使用同一 [执行检查](scripts/workflow_gate.py) 的不同阶段；没通过不进入下一步，变更后按受影响步骤重验。没有必要使用组合元素时，仍记录执行过 PPT Master 模块及不用组合的理由。固定流程不等于固定版式。
+`pd.py doctor --plain` 会打印解析后的真实路径；解析顺序为
+`SCIENTIFIC_PPT_SVG_LIBRARY` / `SCIENTIFIC_PPT_PPTMASTER_SCRIPTS` 环境变量 →
+技能目录内 `ppt-designer/`。`ppt-designer/SKILL.md` 是 vendor 文档，不是 DSH 技能：
+DSH 只发现 `<root>/<name>/SKILL.md` 一级，不要假设存在"同级的 ppt-designer 技能"。
 
-**默认按[一套真实图文稿](references/actual-workflow.md)执行。** 第 1 步锁原文、核说法和按 PDF 核裁图；第 2 步实际确认方向；第 3 步逐页摆真图、看实际稿并从中读坐标。同一套图文稿进入原生导出及最终放映复查。灰框不能放行；不要求额外做全套试排 PPTX 或 2–3 页样片。逐页主次、科学结论由实际读图判断，程序校验证据与输出一致，不替代判断。
+## 按需深读
 
-**执行契约（STYLE-24）：** 必读[跨 Agent 执行契约](references/execution-contract.md)。七步用不同结构的实物记录，绑定论文、真实两阶段浏览器回执、逐页 SVG／观察与草图、原生构建报告、逐页成片和交付版本。默认只放行审阅稿，收到同版用户确认后才能标记定稿。缺文件、版本不匹配、单幅原图占正文半页或更多均停止；不能用套模板或空白率代替主辅与读序复核。
+- 证据与裁图：[evidence.md](references/evidence.md)；版式验收：[layout.md](references/layout.md)
+- 密度与读序：[density-and-reading-order.md](references/density-and-reading-order.md)
+- 跨 Agent 契约与全部字段：[execution-contract.md](references/execution-contract.md)（`pd.py` 是它的门面）
+- 外观风格库：[visual-style-library.md](references/visual-style-library.md)；反馈记忆：[style-memory](modules/style-memory/MODULE.md)
+- 旧版入口（Codex 原文）：[archive/SKILL.codex.md](archive/SKILL.codex.md)
 
-**浏览器顺序（STYLE-20）：** 开画前保留 PPT Master 原版两阶段设计选择；初稿导出、逐页渲染并交给用户预览后，才开「评审设计规范」，作为按页修改入口。技术检查和视觉验收不通过均回排。参见[固定绘制流程](references/drawing-workflow.md)。
+## 失败即停
 
-**输入与延续：** 开工先读[科研 PPT 风格基线（STYLE-01–24）](references/user-style-library.md)、[证据和文案](references/evidence.md)与[排版验收](references/layout.md)。锁定论文正文、图注及必要补充材料、原文版本、听众与页数；原证缺失不得编造。逐页计划标注适用的风格规则编号，画前和交付前逐条复核。用户提出修改先登记到本地风格记忆再改稿；明确限制到当前稿件的意见不泛化。只改指定页保留其余页；只改文字不强制重排。保持同一稿件各正文导航一致、证据组可读，不改已定的封面信息和桌面交付规则。
-
-**视觉外观先查个人风格库（VS-01–10）：** 开工时 `python -X utf8 scripts/style_library.py list` 看有没有可用样式，再读[个人视觉风格库](references/visual-style-library.md)。库里有 `approved` 样式时，用它的令牌开工，并在逐页计划登记 `visual_style` 的编号、版本和快照 SHA-256；库为空或都不合适时，按 VS-06 用参考图新建一条，或如实记录本稿自主设计。样式只管外观：选图、结论、文案出处、单图面积与导航一致性仍按 STYLE 规则验收；交付前 `check` 该稿 `spec_lock.md` 与声明样式一致。
-
-**现场绘制只在用户要求时做：** 正式版通过；保存并另建副本，再按批准的内容和布局演示重画，默认三个可见模拟光标。按[现场绘制](references/live.md)确认逐页完成和副本实际保存。不得清空正式稿或用演示替代验收。
-
-## 新 Agent 上手
-
-先读 [页面设计决策](references/page-design-decisions.md)，再对照 [合成改前改后示例](examples/background-comparison/README.md)。流程相同不等于构图固定。评审用自己的原文、原生文件与真实回执。
-
-## 定位通用 Skill
-
-依次使用用户明确指定的目录、同级的 ppt-designer、环境变量 PPT_DESIGNER_HOME 指向的目录、当前项目或注册目录中的副本。可运行 python scripts/doctor.py 核对配置。读取该目录内的 SKILL.md 及相关程序说明。通用 Skill 不可用时可先交付原文证据表、逐页计划与待选版式，不冒称完成基底核对、正式导出或现场绘制。
-
-- **STYLE-21：** 科研 PPT 逐页选版式使用用户指定的「版式_已返工」SVG 候选库。先定内容读序，再挑能承载该页证据的原 SVG，留候选和最终选择，不把全套统一套模板。已确认页不自动改。见固定绘制流程。
-
-放行时必须逐条锁定原文与实际上屏文字、逐页同源渲染、按实际图片框复算面积，及比对本次验收与交付的文件。命令和字段见[执行契约补充](references/execution-contract.md#放映硬检查补充)。
-
-第 3 步按[真实排版决策和双读序验收](references/ecDNA-layout-replay.md)核对本页讲述顺序、实际看图顺序和必要的换组；第 6 步复核同一顺序。不是新增样稿。
-
-**独立反馈记忆（必走）：** 执行[反馈登记 → 项目召回 → 画前校验 → 放映复核](modules/style-memory/MODULE.md)。以现有风格库为基础，新要求提交给结构化记忆脚本，按范围复用；不能只在聊天里答应，也不能把单稿要求写成全局规则。
+机器检查失败时读 `[P03.layout.regions[2].box] …` 这样的字段路径，只改该字段再重跑；
+不要绕过检查、改旧记录或把"已生成"当"已通过"。连续两次同一字段失败，回 `pd.py status`
+确认当前步，再决定补证据还是收窄结论。

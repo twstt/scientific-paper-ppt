@@ -98,6 +98,15 @@ def validate_delivery(pptx, qa, kinds, historic=False):
                      f"第 {i} 页缺统一导航或主辅读序核查")
         paths.add(f)
 
+def draft_ref(obj):
+    """Initial-draft delivery reference: chat message id or DSH presented turn."""
+    if isinstance(obj.get("draft_turn_ref"), str) and obj["draft_turn_ref"].strip():
+        return ("turn", obj["draft_turn_ref"].strip())
+    if isinstance(obj.get("draft_message_id"), str) and obj["draft_message_id"].strip():
+        return ("message", obj["draft_message_id"].strip())
+    return (None, None)
+
+
 def verify_final(path, pptx, source):
     data = read(path)
     need(data.get("pptx_sha256") == digest(pptx)
@@ -106,15 +115,16 @@ def verify_final(path, pptx, source):
          "定稿须有用户对该版本的明确确认")
     original = bound(path.parent, data.get("draft_release"))
     draft = read(original)
+    kind, ref = draft_ref(data)
     need(draft.get("source") == source and draft.get("status") == "draft-cleared"
          and data.get("draft_pptx_sha256") == draft.get("pptx_sha256")
          and data.get("preview_sha256") == draft.get("preview_sha256")
-         and isinstance(data.get("draft_message_id"),str) and data["draft_message_id"].strip(),
+         and kind is not None,
          "缺同项目初稿回执和已发预览记录")
     review = bound(path.parent, data.get("review_log"))
     report = read(review)
-    need(report.get("mode") in {"spec_review", "chat_fallback"}
-         and report.get("draft_message_id") == data["draft_message_id"]
+    need(report.get("mode") in {"spec_review", "chat_fallback", "dsh_review"}
+         and draft_ref(report) == (kind, ref)
          and report.get("draft_pptx_sha256") == draft["pptx_sha256"]
          and report.get("preview_sha256") == draft["preview_sha256"]
          and type(report.get("opened_after_delivery")) is bool and report["opened_after_delivery"]

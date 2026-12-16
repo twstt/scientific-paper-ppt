@@ -2,6 +2,13 @@
 
 把科研论文做成可编辑的 PowerPoint。先组织证据与讲述顺序，再做真实图文试排；不把论文塞入固定卡片，也不把整页截图伪装成可编辑 PPT。
 
+## DSH / 小参数模型快速入口
+
+- 入口：[SKILL.md](SKILL.md) 只给命令与硬边界；逐页写 `pages/pNN.json`，`pd.py merge` 派生五份清单。
+- 门面命令：`python -X utf8 scripts/pd.py doctor --plain`、`status`、`next`、`check --step N`、`pass N`、`confirm`、`build`、`render`、`qa`、`release`、`deliver`、`final`。
+- 画前确认走 `ask_user_question`（`channel:"dsh"`），审阅交付走 `present`；网页 `confirm_ui`/`spec_review` 仍作备选。
+- 旧版 Codex 入口原文归档在 [archive/SKILL.codex.md](archive/SKILL.codex.md)。
+
 ## 给新 Dot / Agent
 
 1. 把整个 `scientific-paper-ppt` 文件夹提供给 Agent，指定它先读 [SKILL.md](SKILL.md)。不要求它知道任何过去的对话。
