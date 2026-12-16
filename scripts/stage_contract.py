@@ -117,7 +117,17 @@ def check_manifest(stage, path):
     if stage == 7:
         for k in ("pptx", "preview", "release"):
             bound(base, data.get(k))
-        need(nonempty(data.get("destination")) and nonempty(data.get("message_id")), "缺真实交付记录")
+        need(nonempty(data.get("destination")), "缺真实交付位置")
+        presented = data.get("presented")
+        if presented is not None:
+            need(isinstance(presented, dict) and nonempty(presented.get("turn_ref")),
+                 "presented 需记录 turn_ref（交付发生的回合）")
+            files = presented.get("files")
+            need(isinstance(files, list) and bool(files), "presented.files 需列出实际交付文件")
+            for ref in files:
+                bound(base, ref)
+        need(nonempty(data.get("message_id")) or presented is not None,
+             "缺真实交付记录：message_id 或 presented{files,turn_ref}")
     return data
 
 def browser(data, base, count):
@@ -143,6 +153,12 @@ def browser(data, base, count):
     need(str(result.get("page_count")) == str(count) and result.get("refine_spec") is False
          and nonempty(confirm.get("confirmation_ref"))
          and confirm.get("source") == data["source"], "回执范围、页数或画前评审设置不符合当前项目")
+    channel = result.get("channel") or "web"
+    need(channel in {"web", "dsh"}, "画前确认通道只能是 web 或 dsh")
+    if channel == "dsh":
+        need(isinstance(result.get("question_ids"), list) and result["question_ids"]
+             and all(map(nonempty, result["question_ids"])) and nonempty(result.get("asked_at")),
+             "DSH 通道需在 result.json 记录 question_ids 与 asked_at")
 
 def svg_inventory(root):
     """Support the current nested catalog plus original per-album Junctions."""
@@ -276,4 +292,3 @@ def revision(intake_path, intake, drawing, pptx):
                 m = re.fullmatch(r"ppt/(?:slides|notesSlides)/(?:_rels/)?(?:slide|notesSlide)(\d+)\.xml(?:\.rels)?", n)
                 if shared(n) or (m and int(m.group(1)) not in allowed):
                     need(n in sa and n in sb and a.read(n) == b.read(n), f"越出局部修改范围：{n}")
-

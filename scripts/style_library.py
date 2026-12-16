@@ -64,7 +64,9 @@ def write_json(path, data):
             json.dump(data, handle, ensure_ascii=False, indent=2)
             handle.write("\n")
             tmp = Path(handle.name)
-        tmp.replace(path)
+        from fsutil import replace_with_retry
+        replace_with_retry(tmp, path)
+        tmp = None
     finally:
         if tmp is not None and tmp.exists():
             tmp.unlink()

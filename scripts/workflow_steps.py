@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 from stage_contract import check_manifest
+from fsutil import replace_with_retry
 
 NAMES = ("原文证据与读序","SVG 与观察计划","Nature 构图","PPT Master 图元与计划","放行与绘制","放映复核","验收交付")
 
@@ -147,7 +148,7 @@ def act(path,action,step,artifacts=(),review=""):
             state[key]["composition_proof_version"]=composition_proof_version
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    tmp.replace(path)
+    replace_with_retry(tmp,path)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -166,4 +167,3 @@ def main():
 
 if __name__=="__main__":
     main()
-
