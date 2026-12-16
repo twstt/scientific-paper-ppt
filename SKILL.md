@@ -81,6 +81,7 @@ DSH 只发现 `<root>/<name>/SKILL.md` 一级，不要假设存在"同级的 ppt
 - 密度与读序：[density-and-reading-order.md](references/density-and-reading-order.md)
 - 跨 Agent 契约与全部字段：[execution-contract.md](references/execution-contract.md)（`pd.py` 是它的门面）
 - 外观风格库：[visual-style-library.md](references/visual-style-library.md)；反馈记忆：[style-memory](modules/style-memory/MODULE.md)
+- 随包参考样式：[style-library/README.md](style-library/README.md)（SL-01–SL-13，含色板、字号、页眉页码几何）。**默认不启用**：脚本只读本机库，需把 `style-library/SL-*` 与 `index.json` 拷进默认库，或设 `SCIENTIFIC_PPT_STYLE_HOME` 指向该目录后 `style_library.py list` 才可见；已有自建样式时只拷 `SL-*` 再 `style_library.py index` 重建索引。选定时用 `show SL-xx` 读定义、`export SL-xx --out <项目目录>` 出令牌并入 `spec_lock.md`
 - 旧版入口（Codex 原文）：[archive/SKILL.codex.md](archive/SKILL.codex.md)
 
 ## 失败即停
