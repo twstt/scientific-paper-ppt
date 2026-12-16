@@ -31,7 +31,7 @@ PRIORITIES = ("primary", "support", "optional")
 ALLOWED = {
     "page", "kind", "chapter", "claim", "source", "reading_order", "source_review",
     "on_screen", "figures", "groups", "layout", "basis", "nature", "pptmaster",
-    "trial_svg", "trial_render", "trial_review", "focal_panels",
+    "trial_svg", "trial_render", "trial_review", "focal_panels", "chapters",
 }
 
 
@@ -343,6 +343,13 @@ def check(data, stage=7, project=None):
             errors.append(issue(f"P{page:02}.chapter", f"当前章节名应为「{CHAPTER_FOR[kind]}」"))
     elif nonempty(data.get("chapter")):
         errors.append(issue(f"P{page:02}.chapter", "封面/目录/附录不填章节名"))
+    if kind == "toc":
+        chapters = data.get("chapters")
+        if chapters != list(CHAPTER_FOR.values()):
+            errors.append(issue(
+                f"P{page:02}.chapters",
+                "目录页须登记 chapters = ['研究背景和意义','研究方法和内容','研究结果','总结和讨论']",
+            ))
     if stage >= 1:
         _check_evidence(page, data, kind, errors)
     if stage >= 2:
@@ -509,6 +516,8 @@ def merge(project, check_gates=False):
         plan["navigation_bottom"] = deck["navigation_bottom"]
     if deck.get("expected_result_pages") is not None:
         plan["expected_result_pages"] = deck["expected_result_pages"]
+    if isinstance(deck.get("style_memory"), dict):
+        plan["style_memory"] = deck["style_memory"]
     for data in dataset:
         slide = {
             "page": data["page"], "kind": data["kind"], "basis": data.get("basis"),
@@ -519,6 +528,8 @@ def merge(project, check_gates=False):
         }
         if data["kind"] in CHAPTER_FOR:
             slide["chapter"] = CHAPTER_FOR[data["kind"]]
+        if data["kind"] == "toc" and data.get("chapters") is not None:
+            slide["chapters"] = data["chapters"]
         plan["slides"].append(slide)
     plan_path = project / "plan.json"
     write_json(plan_path, plan)
