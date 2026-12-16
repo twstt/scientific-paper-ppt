@@ -88,6 +88,18 @@ def bind(project, ref, label):
     return {"file": str(ref["file"]), "sha256": digest}
 
 
+def optional_bind(project, ref, label):
+    """Bind a file only when it already exists; later steps add it."""
+    if isinstance(ref, str):
+        ref = {"file": ref}
+    if not isinstance(ref, dict) or not nonempty(ref.get("file")):
+        return None
+    path = target(project, ref["file"])
+    if not path.is_file() or path.stat().st_size == 0:
+        return None
+    return bind(project, ref, label)
+
+
 def _check_basis(page, basis, errors):
     if not isinstance(basis, dict):
         errors.append(issue(f"P{page:02}.basis", "缺版式基底：写成 {'mode':'custom',...} 或库内 SVG 记录"))
@@ -453,7 +465,9 @@ def merge(project, check_gates=False):
     if isinstance(confirm, dict):
         references["confirm"] = confirm
     if deck.get("contact_sheet"):
-        references["contact_sheet"] = bind(project, deck["contact_sheet"], "deck.contact_sheet")
+        bound_sheet = optional_bind(project, deck["contact_sheet"], "deck.contact_sheet")
+        if bound_sheet:
+            references["contact_sheet"] = bound_sheet
     if deck.get("library_root"):
         references["library_root"] = deck["library_root"]
     references_path = project / "references.json"
@@ -480,9 +494,13 @@ def merge(project, check_gates=False):
     construction = {"schema": 1, "kind": "construction", "source": source,
                     "slides": [{"page": data["page"], "pptmaster": data.get("pptmaster")} for data in dataset]}
     if deck.get("design_spec"):
-        construction["design_spec"] = bind(project, deck["design_spec"], "deck.design_spec")
+        bound_spec = optional_bind(project, deck["design_spec"], "deck.design_spec")
+        if bound_spec:
+            construction["design_spec"] = bound_spec
     if deck.get("spec_lock"):
-        construction["spec_lock"] = bind(project, deck["spec_lock"], "deck.spec_lock")
+        bound_lock = optional_bind(project, deck["spec_lock"], "deck.spec_lock")
+        if bound_lock:
+            construction["spec_lock"] = bound_lock
     construction_path = project / "construction.json"
     write_json(construction_path, construction)
 

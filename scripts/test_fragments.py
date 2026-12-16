@@ -82,6 +82,17 @@ class FragmentTests(unittest.TestCase):
         plan = json.loads((self.project / "plan.json").read_text(encoding="utf-8"))
         self.assertEqual(len(plan["slides"]), 2)
 
+    def test_missing_later_step_files_do_not_block_early_merge(self):
+        dump(self.project / "deck.json", {"source": "DOI 10.1/test", "mode": "new", "pages": 2,
+                                          "contact_sheet": "assets/contact_sheet.png",
+                                          "design_spec": "design_spec.md",
+                                          "spec_lock": "spec_lock.md"})
+        merge(self.project)
+        references = json.loads((self.project / "references.json").read_text(encoding="utf-8"))
+        self.assertNotIn("contact_sheet", references)
+        construction = json.loads((self.project / "construction.json").read_text(encoding="utf-8"))
+        self.assertNotIn("design_spec", construction)
+
 
 if __name__ == "__main__":
     unittest.main()
